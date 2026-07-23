@@ -1,0 +1,168 @@
+{
+  "patient_id": "CG-0001",
+  "plain_language_summary": "The available record is described as high confidence and includes labs, vital signs, symptoms, medications, lifestyle context, family history category information, medical history, and wearable information. Two lab patterns are highlighted: A1c is increasing across 3 measurements, and fasting glucose is increasing across 3 measurements. The record also flags one specific context item to add or confirm if available: family history of diabetes. These findings describe patterns in the available data only and do not diagnose any condition.",
+  "priority_findings": [
+    {
+      "finding_id": "finding_1",
+      "title": "A1c is increasing across the available measurements",
+      "plain_language_explanation": "The record shows that A1c appears to be increasing over 3 available measurements. The latest available A1c value is 6.5% on 2025-01-08.",
+      "why_it_matters": "The evidence explains that A1c summarizes average blood-glucose exposure over the preceding few months. This pattern may be useful to review with a qualified healthcare professional.",
+      "priority": "high",
+      "confidence": "high",
+      "evidence_source_keys": [
+        "trend:0:a1c",
+        "clinician_review:0:longitudinal_trend"
+      ]
+    },
+    {
+      "finding_id": "finding_2",
+      "title": "Fasting glucose is increasing across the available measurements",
+      "plain_language_explanation": "The record shows that fasting glucose appears to be increasing over 3 available measurements. The latest available fasting glucose value is 112.0 mg/dL on 2025-01-01.",
+      "why_it_matters": "The evidence explains that fasting glucose measures blood glucose after a period without food. This pattern may be useful to review with a qualified healthcare professional.",
+      "priority": "high",
+      "confidence": "high",
+      "evidence_source_keys": [
+        "trend:1:fasting_glucose",
+        "clinician_review:1:longitudinal_trend"
+      ]
+    },
+    {
+      "finding_id": "finding_3",
+      "title": "Family history of diabetes should be added or confirmed if available",
+      "plain_language_explanation": "The record flags family history of diabetes as context to add or confirm if it is available. This does not mean the information is unavailable; it means the record identified it as needing clarification.",
+      "why_it_matters": "The evidence states that relevant family history may help a clinician understand inherited or shared risk context.",
+      "priority": "high",
+      "confidence": "high",
+      "evidence_source_keys": [
+        "missing_context:0:family_history_diabetes",
+        "clinician_review:2:missing_context"
+      ]
+    }
+  ],
+  "how_findings_connect": [
+    "Both A1c and fasting glucose are described as increasing across the available measurements, so they are related patterns to review together.",
+    "The family history diabetes item may help provide context for interpreting the blood-glucose-related trends.",
+    "The record includes several data categories, but interpretation of changing lab patterns may still need medical history, physical findings, medications, and other clinical context."
+  ],
+  "suggested_next_steps": [
+    {
+      "step_id": "step_1",
+      "category": "care_navigation",
+      "suggestion": "Consider reviewing the observed changes in A1c and fasting glucose with a qualified healthcare professional, especially if the pattern continues or is accompanied by symptoms.",
+      "rationale": "The supplied recommendation says changing laboratory patterns may require medical history, physical findings, medications, and other clinical context.",
+      "priority": "medium",
+      "evidence_source_keys": [
+        "recommendation:1:care_navigation",
+        "trend:0:a1c",
+        "trend:1:fasting_glucose"
+      ]
+    },
+    {
+      "step_id": "step_2",
+      "category": "information_gathering",
+      "suggestion": "Add or confirm family history of diabetes if it is available.",
+      "rationale": "Relevant family history may help a clinician understand inherited or shared risk context.",
+      "priority": "high",
+      "evidence_source_keys": [
+        "recommendation:0:information_gathering",
+        "missing_context:0:family_history_diabetes"
+      ]
+    },
+    {
+      "step_id": "step_3",
+      "category": "monitoring",
+      "suggestion": "Continue preserving dated A1c results using consistent units when possible.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "evidence_source_keys": [
+        "recommendation:2:monitoring",
+        "trend:0:a1c"
+      ]
+    },
+    {
+      "step_id": "step_4",
+      "category": "monitoring",
+      "suggestion": "Continue preserving dated fasting glucose results using consistent units when possible.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "evidence_source_keys": [
+        "recommendation:3:monitoring",
+        "trend:1:fasting_glucose"
+      ]
+    }
+  ],
+  "questions_for_clinician": [
+    "How should the increasing A1c and fasting glucose patterns be interpreted in the context of the full record?",
+    "Is family history of diabetes relevant to interpreting these lab trends for this patient?",
+    "What other clinical context from the existing record should be considered when reviewing these changing lab patterns?"
+  ],
+  "limits_and_uncertainty": [
+    "This synthesis organizes the supplied CareGraph evidence only. It does not provide a diagnosis, prescribe treatment, or replace review by a qualified healthcare professional.",
+    "The A1c and fasting glucose findings are based on 3 available measurements each. The evidence describes increasing trends, but does not establish a diagnosis.",
+    "The family history diabetes item is flagged for add-or-confirm context. The evidence does not support saying whether that family history is present or absent.",
+    "The graph evidence includes examples such as reported symptoms and a listed medication, but the supplied trend recommendations do not provide enough detail to interpret those items further here."
+  ],
+  "evidence_references": [
+    {
+      "source_key": "health_summary:0",
+      "source_type": "health_summary",
+      "source_summary": "The record summary says the available record contains 6 laboratory measurements across 2 lab types, includes multiple context categories, has 2 longitudinal trend results, and identified 1 missing-context item."
+    },
+    {
+      "source_key": "trend:0:a1c",
+      "source_type": "trend",
+      "source_summary": "A1c appears to increase across 3 available measurements; latest value 6.5% on 2025-01-08; confidence high."
+    },
+    {
+      "source_key": "trend:1:fasting_glucose",
+      "source_type": "trend",
+      "source_summary": "Fasting glucose appears to increase across 3 available measurements; latest value 112.0 mg/dL on 2025-01-01; confidence high."
+    },
+    {
+      "source_key": "missing_context:0:family_history_diabetes",
+      "source_type": "missing_context",
+      "source_summary": "Family history diabetes is flagged as context to add or confirm if available because it may help interpret inherited metabolic risk."
+    },
+    {
+      "source_key": "recommendation:0:information_gathering",
+      "source_type": "recommendation",
+      "source_summary": "Recommendation to add or confirm family history diabetes if available."
+    },
+    {
+      "source_key": "recommendation:1:care_navigation",
+      "source_type": "recommendation",
+      "source_summary": "Recommendation to consider reviewing observed A1c and fasting glucose changes with a qualified healthcare professional."
+    },
+    {
+      "source_key": "recommendation:2:monitoring",
+      "source_type": "recommendation",
+      "source_summary": "Recommendation to preserve dated A1c results using consistent units when possible."
+    },
+    {
+      "source_key": "recommendation:3:monitoring",
+      "source_type": "recommendation",
+      "source_summary": "Recommendation to preserve dated fasting glucose results using consistent units when possible."
+    },
+    {
+      "source_key": "clinician_review:0:longitudinal_trend",
+      "source_type": "clinician_review",
+      "source_summary": "Clinician review item for the increasing A1c trend."
+    },
+    {
+      "source_key": "clinician_review:1:longitudinal_trend",
+      "source_type": "clinician_review",
+      "source_summary": "Clinician review item for the increasing fasting glucose trend."
+    },
+    {
+      "source_key": "clinician_review:2:missing_context",
+      "source_type": "clinician_review",
+      "source_summary": "Clinician review item to clarify family history diabetes."
+    },
+    {
+      "source_key": "graph_evidence:0",
+      "source_type": "graph_evidence",
+      "source_summary": "Graph evidence summarizes record relationships and examples, including increasing A1c and fasting glucose trends, family history context, reported symptoms, and a listed medication."
+    }
+  ],
+  "requires_safety_review": true
+}

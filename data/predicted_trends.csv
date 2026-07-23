@@ -1,0 +1,1530 @@
+patient_id,lab_name,predicted_trend
+CG-0001,A1c,increasing
+CG-0001,Fasting glucose,increasing
+CG-0002,A1c,stable
+CG-0002,Fasting glucose,decreasing
+CG-0003,A1c,increasing
+CG-0003,Fasting glucose,increasing
+CG-0004,A1c,increasing
+CG-0004,Fasting glucose,increasing
+CG-0005,A1c,decreasing
+CG-0005,Fasting glucose,increasing
+CG-0006,A1c,stable
+CG-0006,Fasting glucose,increasing
+CG-0007,A1c,increasing
+CG-0007,Fasting glucose,stable
+CG-0008,A1c,increasing
+CG-0008,Fasting glucose,increasing
+CG-0009,A1c,decreasing
+CG-0009,Fasting glucose,increasing
+CG-0010,A1c,stable
+CG-0010,Fasting glucose,increasing
+CG-0011,A1c,increasing
+CG-0011,Fasting glucose,decreasing
+CG-0012,A1c,stable
+CG-0012,Fasting glucose,stable
+CG-0013,A1c,increasing
+CG-0013,Fasting glucose,increasing
+CG-0014,A1c,stable
+CG-0014,Fasting glucose,stable
+CG-0015,A1c,stable
+CG-0015,Fasting glucose,increasing
+CG-0016,A1c,increasing
+CG-0016,Fasting glucose,decreasing
+CG-0017,A1c,increasing
+CG-0017,Fasting glucose,insufficient_data
+CG-0018,A1c,stable
+CG-0018,Fasting glucose,stable
+CG-0019,A1c,stable
+CG-0019,Fasting glucose,stable
+CG-0020,A1c,increasing
+CG-0020,Fasting glucose,increasing
+CG-0021,A1c,increasing
+CG-0021,Fasting glucose,stable
+CG-0022,A1c,increasing
+CG-0022,Fasting glucose,increasing
+CG-0023,A1c,increasing
+CG-0023,Fasting glucose,increasing
+CG-0024,A1c,stable
+CG-0024,Fasting glucose,stable
+CG-0025,A1c,stable
+CG-0025,Fasting glucose,increasing
+CG-0026,A1c,increasing
+CG-0026,Fasting glucose,insufficient_data
+CG-0027,A1c,decreasing
+CG-0027,Fasting glucose,increasing
+CG-0028,A1c,increasing
+CG-0028,Fasting glucose,stable
+CG-0029,A1c,increasing
+CG-0029,Fasting glucose,stable
+CG-0030,A1c,increasing
+CG-0030,Fasting glucose,increasing
+CG-0031,A1c,stable
+CG-0031,Fasting glucose,increasing
+CG-0032,A1c,stable
+CG-0032,Fasting glucose,stable
+CG-0033,A1c,stable
+CG-0033,Fasting glucose,decreasing
+CG-0034,A1c,increasing
+CG-0034,Fasting glucose,stable
+CG-0035,A1c,stable
+CG-0035,Fasting glucose,stable
+CG-0036,A1c,stable
+CG-0036,Fasting glucose,increasing
+CG-0037,A1c,stable
+CG-0037,Fasting glucose,stable
+CG-0038,A1c,decreasing
+CG-0038,Fasting glucose,stable
+CG-0039,A1c,stable
+CG-0039,Fasting glucose,stable
+CG-0040,A1c,insufficient_data
+CG-0040,Fasting glucose,increasing
+CG-0041,A1c,increasing
+CG-0041,Fasting glucose,increasing
+CG-0042,A1c,increasing
+CG-0042,Fasting glucose,increasing
+CG-0043,A1c,increasing
+CG-0043,Fasting glucose,decreasing
+CG-0044,A1c,decreasing
+CG-0044,Fasting glucose,increasing
+CG-0045,A1c,stable
+CG-0045,Fasting glucose,stable
+CG-0046,A1c,increasing
+CG-0046,Fasting glucose,stable
+CG-0047,A1c,decreasing
+CG-0047,Fasting glucose,increasing
+CG-0048,A1c,increasing
+CG-0048,Fasting glucose,stable
+CG-0049,A1c,stable
+CG-0049,Fasting glucose,increasing
+CG-0050,A1c,stable
+CG-0050,Fasting glucose,stable
+CG-0051,ApoB,increasing
+CG-0051,HDL,stable
+CG-0051,LDL,decreasing
+CG-0051,Total cholesterol,stable
+CG-0051,Triglycerides,decreasing
+CG-0052,ApoB,increasing
+CG-0052,HDL,decreasing
+CG-0052,LDL,stable
+CG-0052,Total cholesterol,stable
+CG-0052,Triglycerides,increasing
+CG-0053,HDL,stable
+CG-0053,LDL,increasing
+CG-0053,Total cholesterol,stable
+CG-0053,Triglycerides,increasing
+CG-0054,HDL,stable
+CG-0054,LDL,increasing
+CG-0054,Lp(a),decreasing
+CG-0054,Total cholesterol,stable
+CG-0054,Triglycerides,stable
+CG-0055,ApoB,stable
+CG-0055,HDL,increasing
+CG-0055,LDL,stable
+CG-0055,Lp(a),stable
+CG-0055,Total cholesterol,stable
+CG-0055,Triglycerides,increasing
+CG-0056,ApoB,increasing
+CG-0056,HDL,stable
+CG-0056,LDL,stable
+CG-0056,Lp(a),stable
+CG-0056,Total cholesterol,decreasing
+CG-0056,Triglycerides,insufficient_data
+CG-0057,ApoB,decreasing
+CG-0057,HDL,increasing
+CG-0057,LDL,stable
+CG-0057,Lp(a),decreasing
+CG-0057,Total cholesterol,increasing
+CG-0057,Triglycerides,decreasing
+CG-0058,HDL,stable
+CG-0058,LDL,insufficient_data
+CG-0058,Total cholesterol,stable
+CG-0058,Triglycerides,increasing
+CG-0059,HDL,decreasing
+CG-0059,LDL,stable
+CG-0059,Lp(a),increasing
+CG-0059,Total cholesterol,increasing
+CG-0059,Triglycerides,increasing
+CG-0060,HDL,decreasing
+CG-0060,LDL,stable
+CG-0060,Lp(a),stable
+CG-0060,Total cholesterol,increasing
+CG-0060,Triglycerides,increasing
+CG-0061,ApoB,decreasing
+CG-0061,HDL,decreasing
+CG-0061,LDL,decreasing
+CG-0061,Total cholesterol,increasing
+CG-0061,Triglycerides,stable
+CG-0062,HDL,stable
+CG-0062,LDL,increasing
+CG-0062,Total cholesterol,decreasing
+CG-0062,Triglycerides,decreasing
+CG-0063,HDL,increasing
+CG-0063,LDL,increasing
+CG-0063,Total cholesterol,stable
+CG-0063,Triglycerides,decreasing
+CG-0064,ApoB,stable
+CG-0064,HDL,stable
+CG-0064,LDL,increasing
+CG-0064,Lp(a),stable
+CG-0064,Total cholesterol,increasing
+CG-0064,Triglycerides,decreasing
+CG-0065,ApoB,stable
+CG-0065,HDL,increasing
+CG-0065,LDL,stable
+CG-0065,Lp(a),increasing
+CG-0065,Total cholesterol,stable
+CG-0065,Triglycerides,stable
+CG-0066,HDL,decreasing
+CG-0066,LDL,increasing
+CG-0066,Lp(a),increasing
+CG-0066,Total cholesterol,decreasing
+CG-0066,Triglycerides,stable
+CG-0067,HDL,decreasing
+CG-0067,LDL,stable
+CG-0067,Lp(a),stable
+CG-0067,Total cholesterol,decreasing
+CG-0067,Triglycerides,decreasing
+CG-0068,HDL,stable
+CG-0068,LDL,decreasing
+CG-0068,Lp(a),decreasing
+CG-0068,Total cholesterol,stable
+CG-0068,Triglycerides,decreasing
+CG-0069,HDL,decreasing
+CG-0069,LDL,increasing
+CG-0069,Total cholesterol,increasing
+CG-0069,Triglycerides,stable
+CG-0070,ApoB,increasing
+CG-0070,HDL,decreasing
+CG-0070,LDL,stable
+CG-0070,Lp(a),stable
+CG-0070,Total cholesterol,decreasing
+CG-0070,Triglycerides,stable
+CG-0071,HDL,stable
+CG-0071,LDL,decreasing
+CG-0071,Lp(a),increasing
+CG-0071,Total cholesterol,stable
+CG-0071,Triglycerides,increasing
+CG-0072,HDL,stable
+CG-0072,LDL,increasing
+CG-0072,Total cholesterol,increasing
+CG-0072,Triglycerides,decreasing
+CG-0073,HDL,stable
+CG-0073,LDL,stable
+CG-0073,Total cholesterol,increasing
+CG-0073,Triglycerides,increasing
+CG-0074,ApoB,increasing
+CG-0074,HDL,stable
+CG-0074,LDL,decreasing
+CG-0074,Lp(a),stable
+CG-0074,Total cholesterol,decreasing
+CG-0074,Triglycerides,stable
+CG-0075,HDL,stable
+CG-0075,LDL,increasing
+CG-0075,Total cholesterol,increasing
+CG-0075,Triglycerides,increasing
+CG-0076,ApoB,increasing
+CG-0076,HDL,stable
+CG-0076,LDL,stable
+CG-0076,Lp(a),stable
+CG-0076,Total cholesterol,increasing
+CG-0076,Triglycerides,increasing
+CG-0077,ApoB,increasing
+CG-0077,HDL,stable
+CG-0077,LDL,decreasing
+CG-0077,Total cholesterol,stable
+CG-0077,Triglycerides,decreasing
+CG-0078,ApoB,stable
+CG-0078,HDL,increasing
+CG-0078,LDL,increasing
+CG-0078,Total cholesterol,insufficient_data
+CG-0078,Triglycerides,increasing
+CG-0079,HDL,stable
+CG-0079,LDL,increasing
+CG-0079,Total cholesterol,decreasing
+CG-0079,Triglycerides,increasing
+CG-0080,HDL,stable
+CG-0080,LDL,decreasing
+CG-0080,Total cholesterol,increasing
+CG-0080,Triglycerides,increasing
+CG-0081,ApoB,increasing
+CG-0081,HDL,decreasing
+CG-0081,LDL,decreasing
+CG-0081,Total cholesterol,increasing
+CG-0081,Triglycerides,stable
+CG-0082,ApoB,stable
+CG-0082,HDL,decreasing
+CG-0082,LDL,decreasing
+CG-0082,Lp(a),stable
+CG-0082,Total cholesterol,increasing
+CG-0082,Triglycerides,increasing
+CG-0083,HDL,increasing
+CG-0083,LDL,stable
+CG-0083,Total cholesterol,stable
+CG-0083,Triglycerides,decreasing
+CG-0084,HDL,increasing
+CG-0084,LDL,decreasing
+CG-0084,Total cholesterol,stable
+CG-0084,Triglycerides,decreasing
+CG-0085,HDL,stable
+CG-0085,LDL,increasing
+CG-0085,Total cholesterol,stable
+CG-0085,Triglycerides,decreasing
+CG-0086,ApoB,increasing
+CG-0086,HDL,decreasing
+CG-0086,LDL,stable
+CG-0086,Total cholesterol,decreasing
+CG-0086,Triglycerides,increasing
+CG-0087,ApoB,decreasing
+CG-0087,HDL,stable
+CG-0087,LDL,stable
+CG-0087,Total cholesterol,decreasing
+CG-0087,Triglycerides,increasing
+CG-0088,ApoB,increasing
+CG-0088,HDL,decreasing
+CG-0088,LDL,decreasing
+CG-0088,Lp(a),stable
+CG-0088,Total cholesterol,stable
+CG-0088,Triglycerides,increasing
+CG-0089,HDL,stable
+CG-0089,LDL,increasing
+CG-0089,Total cholesterol,decreasing
+CG-0089,Triglycerides,decreasing
+CG-0090,HDL,decreasing
+CG-0090,LDL,stable
+CG-0090,Total cholesterol,decreasing
+CG-0090,Triglycerides,increasing
+CG-0091,HDL,stable
+CG-0091,LDL,insufficient_data
+CG-0091,Lp(a),stable
+CG-0091,Total cholesterol,stable
+CG-0091,Triglycerides,decreasing
+CG-0092,HDL,increasing
+CG-0092,LDL,increasing
+CG-0092,Lp(a),decreasing
+CG-0092,Total cholesterol,stable
+CG-0092,Triglycerides,insufficient_data
+CG-0093,ApoB,increasing
+CG-0093,HDL,stable
+CG-0093,LDL,increasing
+CG-0093,Total cholesterol,increasing
+CG-0093,Triglycerides,increasing
+CG-0094,ApoB,increasing
+CG-0094,HDL,stable
+CG-0094,LDL,stable
+CG-0094,Lp(a),increasing
+CG-0094,Total cholesterol,stable
+CG-0094,Triglycerides,stable
+CG-0095,HDL,stable
+CG-0095,LDL,stable
+CG-0095,Total cholesterol,stable
+CG-0095,Triglycerides,decreasing
+CG-0096,HDL,stable
+CG-0096,LDL,decreasing
+CG-0096,Lp(a),stable
+CG-0096,Total cholesterol,increasing
+CG-0096,Triglycerides,stable
+CG-0097,ApoB,stable
+CG-0097,HDL,stable
+CG-0097,LDL,increasing
+CG-0097,Total cholesterol,increasing
+CG-0097,Triglycerides,increasing
+CG-0098,HDL,stable
+CG-0098,LDL,stable
+CG-0098,Total cholesterol,stable
+CG-0098,Triglycerides,decreasing
+CG-0099,ApoB,stable
+CG-0099,HDL,stable
+CG-0099,LDL,increasing
+CG-0099,Lp(a),stable
+CG-0099,Total cholesterol,stable
+CG-0099,Triglycerides,increasing
+CG-0100,HDL,increasing
+CG-0100,LDL,increasing
+CG-0100,Total cholesterol,stable
+CG-0100,Triglycerides,increasing
+CG-0101,BUN,increasing
+CG-0101,Creatinine,stable
+CG-0101,Urine Albumin,increasing
+CG-0101,eGFR,stable
+CG-0102,BUN,increasing
+CG-0102,Creatinine,decreasing
+CG-0102,eGFR,decreasing
+CG-0103,BUN,decreasing
+CG-0103,Creatinine,stable
+CG-0103,eGFR,stable
+CG-0104,BUN,increasing
+CG-0104,Creatinine,stable
+CG-0104,Urine Albumin,decreasing
+CG-0104,eGFR,decreasing
+CG-0105,BUN,increasing
+CG-0105,Creatinine,stable
+CG-0105,eGFR,stable
+CG-0106,BUN,stable
+CG-0106,Creatinine,increasing
+CG-0106,Urine Albumin,increasing
+CG-0106,eGFR,increasing
+CG-0107,BUN,decreasing
+CG-0107,Creatinine,increasing
+CG-0107,Urine Albumin,decreasing
+CG-0107,eGFR,stable
+CG-0108,BUN,stable
+CG-0108,Creatinine,stable
+CG-0108,Urine Albumin,decreasing
+CG-0108,eGFR,stable
+CG-0109,BUN,increasing
+CG-0109,Creatinine,increasing
+CG-0109,eGFR,decreasing
+CG-0110,BUN,increasing
+CG-0110,Creatinine,increasing
+CG-0110,Urine Albumin,increasing
+CG-0110,eGFR,decreasing
+CG-0111,BUN,increasing
+CG-0111,Creatinine,increasing
+CG-0111,Urine Albumin,increasing
+CG-0111,eGFR,stable
+CG-0112,BUN,decreasing
+CG-0112,Creatinine,increasing
+CG-0112,Urine Albumin,stable
+CG-0112,eGFR,increasing
+CG-0113,BUN,insufficient_data
+CG-0113,Creatinine,stable
+CG-0113,eGFR,increasing
+CG-0114,BUN,increasing
+CG-0114,Creatinine,stable
+CG-0114,eGFR,decreasing
+CG-0115,BUN,increasing
+CG-0115,Creatinine,increasing
+CG-0115,Urine Albumin,increasing
+CG-0115,eGFR,stable
+CG-0116,BUN,stable
+CG-0116,Creatinine,decreasing
+CG-0116,eGFR,increasing
+CG-0117,BUN,insufficient_data
+CG-0117,Creatinine,increasing
+CG-0117,Urine Albumin,decreasing
+CG-0117,eGFR,stable
+CG-0118,BUN,increasing
+CG-0118,Creatinine,increasing
+CG-0118,eGFR,decreasing
+CG-0119,BUN,decreasing
+CG-0119,Creatinine,stable
+CG-0119,eGFR,increasing
+CG-0120,BUN,increasing
+CG-0120,Creatinine,decreasing
+CG-0120,eGFR,stable
+CG-0121,BUN,increasing
+CG-0121,Creatinine,stable
+CG-0121,eGFR,stable
+CG-0122,BUN,stable
+CG-0122,Creatinine,increasing
+CG-0122,eGFR,increasing
+CG-0123,BUN,increasing
+CG-0123,Creatinine,stable
+CG-0123,eGFR,stable
+CG-0124,BUN,increasing
+CG-0124,Creatinine,stable
+CG-0124,Urine Albumin,increasing
+CG-0124,eGFR,stable
+CG-0125,BUN,increasing
+CG-0125,Creatinine,stable
+CG-0125,eGFR,decreasing
+CG-0126,BUN,stable
+CG-0126,Creatinine,decreasing
+CG-0126,Urine Albumin,decreasing
+CG-0126,eGFR,stable
+CG-0127,BUN,increasing
+CG-0127,Creatinine,stable
+CG-0127,eGFR,decreasing
+CG-0128,BUN,stable
+CG-0128,Creatinine,stable
+CG-0128,eGFR,stable
+CG-0129,BUN,decreasing
+CG-0129,Creatinine,decreasing
+CG-0129,eGFR,decreasing
+CG-0130,BUN,stable
+CG-0130,Creatinine,increasing
+CG-0130,Urine Albumin,stable
+CG-0130,eGFR,stable
+CG-0131,BUN,increasing
+CG-0131,Creatinine,increasing
+CG-0131,Urine Albumin,decreasing
+CG-0131,eGFR,increasing
+CG-0132,BUN,stable
+CG-0132,Creatinine,stable
+CG-0132,Urine Albumin,stable
+CG-0132,eGFR,stable
+CG-0133,BUN,decreasing
+CG-0133,Creatinine,stable
+CG-0133,Urine Albumin,increasing
+CG-0133,eGFR,stable
+CG-0134,BUN,decreasing
+CG-0134,Creatinine,increasing
+CG-0134,Urine Albumin,increasing
+CG-0134,eGFR,stable
+CG-0135,BUN,decreasing
+CG-0135,Creatinine,increasing
+CG-0135,Urine Albumin,decreasing
+CG-0135,eGFR,increasing
+CG-0136,BUN,decreasing
+CG-0136,Creatinine,decreasing
+CG-0136,eGFR,stable
+CG-0137,BUN,increasing
+CG-0137,Creatinine,increasing
+CG-0137,eGFR,decreasing
+CG-0138,BUN,increasing
+CG-0138,Creatinine,increasing
+CG-0138,Urine Albumin,increasing
+CG-0138,eGFR,decreasing
+CG-0139,BUN,decreasing
+CG-0139,Creatinine,increasing
+CG-0139,eGFR,stable
+CG-0140,BUN,stable
+CG-0140,Creatinine,stable
+CG-0140,Urine Albumin,increasing
+CG-0140,eGFR,decreasing
+CG-0141,BUN,decreasing
+CG-0141,Creatinine,stable
+CG-0141,Urine Albumin,stable
+CG-0141,eGFR,stable
+CG-0142,BUN,stable
+CG-0142,Creatinine,increasing
+CG-0142,eGFR,decreasing
+CG-0143,BUN,increasing
+CG-0143,Creatinine,increasing
+CG-0143,eGFR,stable
+CG-0144,BUN,stable
+CG-0144,Creatinine,increasing
+CG-0144,eGFR,decreasing
+CG-0145,BUN,decreasing
+CG-0145,Creatinine,increasing
+CG-0145,Urine Albumin,decreasing
+CG-0145,eGFR,stable
+CG-0146,BUN,stable
+CG-0146,Creatinine,increasing
+CG-0146,eGFR,stable
+CG-0147,BUN,increasing
+CG-0147,Creatinine,increasing
+CG-0147,eGFR,stable
+CG-0148,BUN,increasing
+CG-0148,Creatinine,stable
+CG-0148,Urine Albumin,increasing
+CG-0148,eGFR,decreasing
+CG-0149,BUN,increasing
+CG-0149,Creatinine,increasing
+CG-0149,eGFR,increasing
+CG-0150,BUN,increasing
+CG-0150,Creatinine,decreasing
+CG-0150,eGFR,decreasing
+CG-0151,ALP,decreasing
+CG-0151,ALT,increasing
+CG-0151,AST,stable
+CG-0151,Bilirubin,stable
+CG-0152,ALP,increasing
+CG-0152,ALT,decreasing
+CG-0152,AST,decreasing
+CG-0152,Bilirubin,stable
+CG-0153,ALP,stable
+CG-0153,ALT,increasing
+CG-0153,AST,increasing
+CG-0153,Bilirubin,increasing
+CG-0154,ALP,increasing
+CG-0154,ALT,increasing
+CG-0154,AST,decreasing
+CG-0154,Bilirubin,decreasing
+CG-0155,ALP,increasing
+CG-0155,ALT,decreasing
+CG-0155,AST,decreasing
+CG-0155,Bilirubin,increasing
+CG-0156,ALP,decreasing
+CG-0156,ALT,decreasing
+CG-0156,AST,stable
+CG-0156,Bilirubin,stable
+CG-0157,ALP,decreasing
+CG-0157,ALT,stable
+CG-0157,AST,stable
+CG-0157,Bilirubin,increasing
+CG-0158,ALP,decreasing
+CG-0158,ALT,increasing
+CG-0158,AST,increasing
+CG-0158,Bilirubin,increasing
+CG-0159,ALP,stable
+CG-0159,ALT,increasing
+CG-0159,AST,increasing
+CG-0159,Bilirubin,increasing
+CG-0160,ALP,decreasing
+CG-0160,ALT,stable
+CG-0160,AST,insufficient_data
+CG-0160,Bilirubin,increasing
+CG-0161,ALP,stable
+CG-0161,ALT,stable
+CG-0161,AST,stable
+CG-0161,Bilirubin,increasing
+CG-0162,ALP,decreasing
+CG-0162,ALT,decreasing
+CG-0162,AST,increasing
+CG-0162,Bilirubin,increasing
+CG-0163,ALP,stable
+CG-0163,ALT,stable
+CG-0163,AST,stable
+CG-0163,Bilirubin,increasing
+CG-0164,ALP,stable
+CG-0164,ALT,decreasing
+CG-0164,AST,increasing
+CG-0164,Bilirubin,increasing
+CG-0165,ALP,decreasing
+CG-0165,ALT,increasing
+CG-0165,AST,increasing
+CG-0165,Bilirubin,increasing
+CG-0166,ALP,stable
+CG-0166,ALT,increasing
+CG-0166,AST,increasing
+CG-0166,Bilirubin,stable
+CG-0167,ALP,increasing
+CG-0167,ALT,increasing
+CG-0167,AST,decreasing
+CG-0167,Bilirubin,increasing
+CG-0168,ALP,decreasing
+CG-0168,ALT,increasing
+CG-0168,AST,stable
+CG-0168,Bilirubin,decreasing
+CG-0169,ALP,insufficient_data
+CG-0169,ALT,increasing
+CG-0169,AST,insufficient_data
+CG-0169,Bilirubin,increasing
+CG-0170,ALP,stable
+CG-0170,ALT,stable
+CG-0170,AST,stable
+CG-0170,Bilirubin,decreasing
+CG-0171,ALP,stable
+CG-0171,ALT,decreasing
+CG-0171,AST,increasing
+CG-0171,Bilirubin,decreasing
+CG-0172,ALP,stable
+CG-0172,ALT,increasing
+CG-0172,AST,increasing
+CG-0172,Bilirubin,increasing
+CG-0173,ALP,stable
+CG-0173,ALT,decreasing
+CG-0173,AST,decreasing
+CG-0173,Bilirubin,increasing
+CG-0174,ALP,stable
+CG-0174,ALT,increasing
+CG-0174,AST,increasing
+CG-0174,Bilirubin,decreasing
+CG-0175,ALP,increasing
+CG-0175,ALT,decreasing
+CG-0175,AST,increasing
+CG-0175,Bilirubin,decreasing
+CG-0176,ALP,stable
+CG-0176,ALT,stable
+CG-0176,AST,increasing
+CG-0176,Bilirubin,increasing
+CG-0177,ALP,increasing
+CG-0177,ALT,increasing
+CG-0177,AST,increasing
+CG-0177,Bilirubin,stable
+CG-0178,ALP,increasing
+CG-0178,ALT,increasing
+CG-0178,AST,increasing
+CG-0178,Bilirubin,increasing
+CG-0179,ALP,increasing
+CG-0179,ALT,increasing
+CG-0179,AST,increasing
+CG-0179,Bilirubin,increasing
+CG-0180,ALP,stable
+CG-0180,ALT,decreasing
+CG-0180,AST,increasing
+CG-0180,Bilirubin,increasing
+CG-0181,ALP,decreasing
+CG-0181,ALT,decreasing
+CG-0181,AST,decreasing
+CG-0181,Bilirubin,stable
+CG-0182,ALP,stable
+CG-0182,ALT,increasing
+CG-0182,AST,increasing
+CG-0182,Bilirubin,decreasing
+CG-0183,ALP,increasing
+CG-0183,ALT,increasing
+CG-0183,AST,increasing
+CG-0183,Bilirubin,increasing
+CG-0184,ALP,stable
+CG-0184,ALT,increasing
+CG-0184,AST,increasing
+CG-0184,Bilirubin,increasing
+CG-0185,ALP,increasing
+CG-0185,ALT,increasing
+CG-0185,AST,increasing
+CG-0185,Bilirubin,increasing
+CG-0186,ALP,decreasing
+CG-0186,ALT,decreasing
+CG-0186,AST,increasing
+CG-0186,Bilirubin,stable
+CG-0187,ALP,increasing
+CG-0187,ALT,increasing
+CG-0187,AST,increasing
+CG-0187,Bilirubin,increasing
+CG-0188,ALP,increasing
+CG-0188,ALT,stable
+CG-0188,AST,increasing
+CG-0188,Bilirubin,increasing
+CG-0189,ALP,stable
+CG-0189,ALT,decreasing
+CG-0189,AST,increasing
+CG-0189,Bilirubin,increasing
+CG-0190,ALP,increasing
+CG-0190,ALT,increasing
+CG-0190,AST,increasing
+CG-0190,Bilirubin,stable
+CG-0191,ALP,decreasing
+CG-0191,ALT,decreasing
+CG-0191,AST,increasing
+CG-0191,Bilirubin,stable
+CG-0192,ALP,stable
+CG-0192,ALT,increasing
+CG-0192,AST,decreasing
+CG-0192,Bilirubin,increasing
+CG-0193,ALP,decreasing
+CG-0193,ALT,decreasing
+CG-0193,AST,increasing
+CG-0193,Bilirubin,increasing
+CG-0194,ALP,stable
+CG-0194,ALT,decreasing
+CG-0194,AST,increasing
+CG-0194,Bilirubin,stable
+CG-0195,ALP,stable
+CG-0195,ALT,increasing
+CG-0195,AST,increasing
+CG-0195,Bilirubin,decreasing
+CG-0196,ALP,increasing
+CG-0196,ALT,increasing
+CG-0196,AST,decreasing
+CG-0196,Bilirubin,increasing
+CG-0197,ALP,stable
+CG-0197,ALT,increasing
+CG-0197,AST,stable
+CG-0197,Bilirubin,increasing
+CG-0198,ALP,stable
+CG-0198,ALT,decreasing
+CG-0198,AST,decreasing
+CG-0198,Bilirubin,increasing
+CG-0199,ALP,increasing
+CG-0199,ALT,decreasing
+CG-0199,AST,increasing
+CG-0199,Bilirubin,increasing
+CG-0200,ALP,stable
+CG-0200,ALT,stable
+CG-0200,AST,increasing
+CG-0200,Bilirubin,increasing
+CG-0201,B12,stable
+CG-0201,Ferritin,stable
+CG-0201,Folate,increasing
+CG-0201,Hematocrit,decreasing
+CG-0201,Hemoglobin,stable
+CG-0201,Iron,decreasing
+CG-0201,MCV,increasing
+CG-0202,B12,decreasing
+CG-0202,Ferritin,decreasing
+CG-0202,Folate,increasing
+CG-0202,Hematocrit,stable
+CG-0202,Hemoglobin,stable
+CG-0202,Iron,stable
+CG-0202,MCV,stable
+CG-0203,B12,decreasing
+CG-0203,Ferritin,decreasing
+CG-0203,Folate,decreasing
+CG-0203,Hematocrit,decreasing
+CG-0203,Hemoglobin,stable
+CG-0203,Iron,decreasing
+CG-0203,MCV,stable
+CG-0204,B12,decreasing
+CG-0204,Ferritin,decreasing
+CG-0204,Folate,increasing
+CG-0204,Hematocrit,decreasing
+CG-0204,Hemoglobin,stable
+CG-0204,Iron,increasing
+CG-0204,MCV,stable
+CG-0205,B12,stable
+CG-0205,Ferritin,stable
+CG-0205,Folate,decreasing
+CG-0205,Hematocrit,stable
+CG-0205,Hemoglobin,stable
+CG-0205,Iron,decreasing
+CG-0205,MCV,stable
+CG-0206,B12,increasing
+CG-0206,Ferritin,decreasing
+CG-0206,Folate,stable
+CG-0206,Hematocrit,decreasing
+CG-0206,Hemoglobin,stable
+CG-0206,Iron,decreasing
+CG-0206,MCV,stable
+CG-0207,B12,stable
+CG-0207,Folate,increasing
+CG-0207,Hematocrit,increasing
+CG-0207,Hemoglobin,increasing
+CG-0207,Iron,decreasing
+CG-0207,MCV,stable
+CG-0208,B12,decreasing
+CG-0208,Ferritin,decreasing
+CG-0208,Folate,stable
+CG-0208,Hematocrit,stable
+CG-0208,Hemoglobin,increasing
+CG-0208,Iron,decreasing
+CG-0208,MCV,stable
+CG-0209,B12,stable
+CG-0209,Ferritin,stable
+CG-0209,Hematocrit,stable
+CG-0209,Hemoglobin,stable
+CG-0209,Iron,decreasing
+CG-0209,MCV,stable
+CG-0210,B12,increasing
+CG-0210,Hematocrit,decreasing
+CG-0210,Hemoglobin,stable
+CG-0210,Iron,increasing
+CG-0210,MCV,stable
+CG-0211,B12,decreasing
+CG-0211,Ferritin,decreasing
+CG-0211,Folate,stable
+CG-0211,Hematocrit,stable
+CG-0211,Hemoglobin,decreasing
+CG-0211,Iron,increasing
+CG-0211,MCV,stable
+CG-0212,B12,decreasing
+CG-0212,Ferritin,decreasing
+CG-0212,Folate,stable
+CG-0212,Hematocrit,insufficient_data
+CG-0212,Hemoglobin,decreasing
+CG-0212,Iron,decreasing
+CG-0212,MCV,stable
+CG-0213,B12,decreasing
+CG-0213,Folate,stable
+CG-0213,Hematocrit,stable
+CG-0213,Hemoglobin,decreasing
+CG-0213,Iron,decreasing
+CG-0213,MCV,stable
+CG-0214,B12,increasing
+CG-0214,Folate,stable
+CG-0214,Hematocrit,decreasing
+CG-0214,Hemoglobin,stable
+CG-0214,Iron,decreasing
+CG-0214,MCV,stable
+CG-0215,B12,stable
+CG-0215,Ferritin,decreasing
+CG-0215,Folate,stable
+CG-0215,Hematocrit,increasing
+CG-0215,Hemoglobin,stable
+CG-0215,Iron,stable
+CG-0215,MCV,stable
+CG-0216,B12,stable
+CG-0216,Ferritin,decreasing
+CG-0216,Folate,insufficient_data
+CG-0216,Hematocrit,increasing
+CG-0216,Hemoglobin,stable
+CG-0216,Iron,decreasing
+CG-0216,MCV,stable
+CG-0217,B12,decreasing
+CG-0217,Folate,increasing
+CG-0217,Hematocrit,stable
+CG-0217,Hemoglobin,stable
+CG-0217,Iron,insufficient_data
+CG-0217,MCV,stable
+CG-0218,B12,increasing
+CG-0218,Folate,stable
+CG-0218,Hematocrit,stable
+CG-0218,Hemoglobin,stable
+CG-0218,Iron,increasing
+CG-0218,MCV,stable
+CG-0219,B12,decreasing
+CG-0219,Ferritin,increasing
+CG-0219,Folate,decreasing
+CG-0219,Hematocrit,stable
+CG-0219,Hemoglobin,stable
+CG-0219,Iron,decreasing
+CG-0219,MCV,stable
+CG-0220,B12,decreasing
+CG-0220,Folate,decreasing
+CG-0220,Hematocrit,increasing
+CG-0220,Hemoglobin,insufficient_data
+CG-0220,Iron,decreasing
+CG-0220,MCV,stable
+CG-0221,B12,stable
+CG-0221,Folate,stable
+CG-0221,Hematocrit,stable
+CG-0221,Hemoglobin,stable
+CG-0221,Iron,decreasing
+CG-0221,MCV,stable
+CG-0222,B12,decreasing
+CG-0222,Ferritin,stable
+CG-0222,Folate,stable
+CG-0222,Hematocrit,decreasing
+CG-0222,Hemoglobin,stable
+CG-0222,Iron,stable
+CG-0222,MCV,stable
+CG-0223,B12,decreasing
+CG-0223,Ferritin,increasing
+CG-0223,Folate,decreasing
+CG-0223,Hematocrit,stable
+CG-0223,Hemoglobin,stable
+CG-0223,Iron,stable
+CG-0223,MCV,stable
+CG-0224,B12,decreasing
+CG-0224,Ferritin,increasing
+CG-0224,Hematocrit,decreasing
+CG-0224,Hemoglobin,stable
+CG-0224,Iron,decreasing
+CG-0224,MCV,stable
+CG-0225,B12,stable
+CG-0225,Ferritin,insufficient_data
+CG-0225,Folate,increasing
+CG-0225,Hematocrit,decreasing
+CG-0225,Hemoglobin,stable
+CG-0225,Iron,increasing
+CG-0225,MCV,stable
+CG-0226,B12,stable
+CG-0226,Ferritin,decreasing
+CG-0226,Folate,increasing
+CG-0226,Hematocrit,increasing
+CG-0226,Hemoglobin,decreasing
+CG-0226,Iron,stable
+CG-0226,MCV,stable
+CG-0227,B12,decreasing
+CG-0227,Folate,stable
+CG-0227,Hematocrit,increasing
+CG-0227,Hemoglobin,stable
+CG-0227,Iron,increasing
+CG-0227,MCV,stable
+CG-0228,B12,decreasing
+CG-0228,Ferritin,stable
+CG-0228,Folate,decreasing
+CG-0228,Hematocrit,stable
+CG-0228,Hemoglobin,stable
+CG-0228,Iron,increasing
+CG-0228,MCV,stable
+CG-0229,Ferritin,decreasing
+CG-0229,Hematocrit,stable
+CG-0229,Hemoglobin,decreasing
+CG-0229,Iron,decreasing
+CG-0229,MCV,stable
+CG-0230,B12,decreasing
+CG-0230,Ferritin,insufficient_data
+CG-0230,Folate,increasing
+CG-0230,Hematocrit,stable
+CG-0230,Hemoglobin,stable
+CG-0230,Iron,decreasing
+CG-0230,MCV,decreasing
+CG-0231,B12,decreasing
+CG-0231,Ferritin,stable
+CG-0231,Folate,insufficient_data
+CG-0231,Hematocrit,stable
+CG-0231,Hemoglobin,stable
+CG-0231,Iron,decreasing
+CG-0231,MCV,stable
+CG-0232,B12,decreasing
+CG-0232,Folate,stable
+CG-0232,Hematocrit,insufficient_data
+CG-0232,Hemoglobin,stable
+CG-0232,Iron,decreasing
+CG-0232,MCV,stable
+CG-0233,B12,decreasing
+CG-0233,Folate,increasing
+CG-0233,Hematocrit,stable
+CG-0233,Hemoglobin,stable
+CG-0233,Iron,stable
+CG-0233,MCV,stable
+CG-0234,B12,increasing
+CG-0234,Folate,decreasing
+CG-0234,Hematocrit,decreasing
+CG-0234,Hemoglobin,stable
+CG-0234,Iron,stable
+CG-0234,MCV,stable
+CG-0235,Hematocrit,stable
+CG-0235,Hemoglobin,stable
+CG-0235,Iron,stable
+CG-0235,MCV,stable
+CG-0236,B12,stable
+CG-0236,Ferritin,decreasing
+CG-0236,Folate,decreasing
+CG-0236,Hematocrit,insufficient_data
+CG-0236,Hemoglobin,stable
+CG-0236,Iron,decreasing
+CG-0236,MCV,stable
+CG-0237,B12,decreasing
+CG-0237,Folate,decreasing
+CG-0237,Hematocrit,stable
+CG-0237,Hemoglobin,stable
+CG-0237,Iron,stable
+CG-0237,MCV,stable
+CG-0238,B12,increasing
+CG-0238,Ferritin,insufficient_data
+CG-0238,Folate,decreasing
+CG-0238,Hematocrit,decreasing
+CG-0238,Hemoglobin,stable
+CG-0238,Iron,stable
+CG-0238,MCV,stable
+CG-0239,B12,stable
+CG-0239,Ferritin,decreasing
+CG-0239,Folate,stable
+CG-0239,Hematocrit,stable
+CG-0239,Hemoglobin,decreasing
+CG-0239,Iron,decreasing
+CG-0239,MCV,stable
+CG-0240,B12,stable
+CG-0240,Hematocrit,decreasing
+CG-0240,Hemoglobin,decreasing
+CG-0240,Iron,stable
+CG-0240,MCV,stable
+CG-0241,B12,decreasing
+CG-0241,Ferritin,increasing
+CG-0241,Folate,insufficient_data
+CG-0241,Hematocrit,decreasing
+CG-0241,Hemoglobin,stable
+CG-0241,Iron,decreasing
+CG-0241,MCV,stable
+CG-0242,Ferritin,stable
+CG-0242,Hematocrit,stable
+CG-0242,Hemoglobin,decreasing
+CG-0242,Iron,stable
+CG-0242,MCV,stable
+CG-0243,B12,increasing
+CG-0243,Ferritin,decreasing
+CG-0243,Folate,stable
+CG-0243,Hematocrit,stable
+CG-0243,Hemoglobin,stable
+CG-0243,Iron,stable
+CG-0243,MCV,decreasing
+CG-0244,B12,stable
+CG-0244,Ferritin,insufficient_data
+CG-0244,Folate,insufficient_data
+CG-0244,Hematocrit,stable
+CG-0244,Hemoglobin,increasing
+CG-0244,Iron,decreasing
+CG-0244,MCV,increasing
+CG-0245,B12,decreasing
+CG-0245,Folate,decreasing
+CG-0245,Hematocrit,stable
+CG-0245,Hemoglobin,stable
+CG-0245,Iron,increasing
+CG-0245,MCV,stable
+CG-0246,B12,stable
+CG-0246,Folate,insufficient_data
+CG-0246,Hematocrit,decreasing
+CG-0246,Hemoglobin,stable
+CG-0246,Iron,decreasing
+CG-0246,MCV,stable
+CG-0247,B12,decreasing
+CG-0247,Folate,decreasing
+CG-0247,Hematocrit,decreasing
+CG-0247,Hemoglobin,stable
+CG-0247,Iron,increasing
+CG-0247,MCV,stable
+CG-0248,B12,decreasing
+CG-0248,Ferritin,insufficient_data
+CG-0248,Folate,stable
+CG-0248,Hematocrit,decreasing
+CG-0248,Hemoglobin,stable
+CG-0248,Iron,increasing
+CG-0248,MCV,stable
+CG-0249,Ferritin,decreasing
+CG-0249,Hematocrit,stable
+CG-0249,Hemoglobin,increasing
+CG-0249,Iron,increasing
+CG-0249,MCV,decreasing
+CG-0250,B12,decreasing
+CG-0250,Folate,decreasing
+CG-0250,Hematocrit,decreasing
+CG-0250,Hemoglobin,stable
+CG-0250,Iron,increasing
+CG-0250,MCV,stable
+CG-0251,Free T3,stable
+CG-0251,Free T4,increasing
+CG-0251,TSH,increasing
+CG-0252,Free T3,stable
+CG-0252,Free T4,increasing
+CG-0252,TSH,decreasing
+CG-0253,Free T3,decreasing
+CG-0253,Free T4,increasing
+CG-0253,TSH,increasing
+CG-0254,Free T4,increasing
+CG-0254,TSH,increasing
+CG-0255,Free T4,increasing
+CG-0255,TSH,stable
+CG-0256,TSH,increasing
+CG-0257,Free T3,decreasing
+CG-0257,Free T4,decreasing
+CG-0257,TSH,increasing
+CG-0258,Free T3,stable
+CG-0258,Free T4,increasing
+CG-0258,TSH,stable
+CG-0259,Free T4,decreasing
+CG-0259,TSH,decreasing
+CG-0260,Free T4,stable
+CG-0260,TSH,increasing
+CG-0261,TSH,increasing
+CG-0262,Free T3,stable
+CG-0262,Free T4,increasing
+CG-0262,TSH,decreasing
+CG-0263,Free T3,stable
+CG-0263,Free T4,stable
+CG-0263,TSH,increasing
+CG-0264,Free T3,decreasing
+CG-0264,Free T4,decreasing
+CG-0264,TSH,increasing
+CG-0265,Free T3,stable
+CG-0265,Free T4,increasing
+CG-0265,TSH,increasing
+CG-0266,Free T4,increasing
+CG-0266,TSH,increasing
+CG-0267,Free T3,increasing
+CG-0267,TSH,increasing
+CG-0268,Free T4,decreasing
+CG-0268,TSH,stable
+CG-0269,Free T4,decreasing
+CG-0269,TSH,increasing
+CG-0270,Free T3,decreasing
+CG-0270,Free T4,decreasing
+CG-0270,TSH,decreasing
+CG-0271,Free T3,stable
+CG-0271,TSH,increasing
+CG-0272,Free T3,increasing
+CG-0272,Free T4,increasing
+CG-0272,TSH,stable
+CG-0273,TSH,stable
+CG-0274,Free T3,decreasing
+CG-0274,Free T4,increasing
+CG-0274,TSH,increasing
+CG-0275,Free T4,stable
+CG-0275,TSH,stable
+CG-0276,Free T3,increasing
+CG-0276,TSH,decreasing
+CG-0277,Free T3,decreasing
+CG-0277,TSH,stable
+CG-0278,Free T3,increasing
+CG-0278,Free T4,stable
+CG-0278,TSH,increasing
+CG-0279,Free T4,insufficient_data
+CG-0279,TSH,increasing
+CG-0280,TSH,increasing
+CG-0281,Free T3,stable
+CG-0281,Free T4,decreasing
+CG-0281,TSH,decreasing
+CG-0282,Free T4,decreasing
+CG-0282,TSH,decreasing
+CG-0283,Free T4,insufficient_data
+CG-0283,TSH,increasing
+CG-0284,Free T4,increasing
+CG-0284,TSH,decreasing
+CG-0285,Free T3,stable
+CG-0285,Free T4,increasing
+CG-0285,TSH,stable
+CG-0286,Free T3,stable
+CG-0286,Free T4,increasing
+CG-0286,TSH,insufficient_data
+CG-0287,Free T3,stable
+CG-0287,Free T4,decreasing
+CG-0287,TSH,decreasing
+CG-0288,Free T3,stable
+CG-0288,Free T4,increasing
+CG-0288,TSH,stable
+CG-0289,Free T3,decreasing
+CG-0289,Free T4,increasing
+CG-0289,TSH,stable
+CG-0290,Free T4,stable
+CG-0290,TSH,stable
+CG-0291,Free T3,decreasing
+CG-0291,Free T4,stable
+CG-0291,TSH,increasing
+CG-0292,Free T3,decreasing
+CG-0292,TSH,increasing
+CG-0293,Free T3,increasing
+CG-0293,Free T4,increasing
+CG-0293,TSH,increasing
+CG-0294,Free T3,stable
+CG-0294,Free T4,stable
+CG-0294,TSH,increasing
+CG-0295,Free T4,stable
+CG-0295,TSH,increasing
+CG-0296,Free T3,decreasing
+CG-0296,Free T4,increasing
+CG-0296,TSH,decreasing
+CG-0297,Free T3,stable
+CG-0297,Free T4,decreasing
+CG-0297,TSH,stable
+CG-0298,Free T3,insufficient_data
+CG-0298,Free T4,stable
+CG-0298,TSH,decreasing
+CG-0299,TSH,increasing
+CG-0300,Free T3,stable
+CG-0300,Free T4,increasing
+CG-0300,TSH,increasing
+CG-0301,ALT,stable
+CG-0301,AST,increasing
+CG-0301,Creatinine,decreasing
+CG-0301,eGFR,stable
+CG-0302,ALT,increasing
+CG-0302,AST,decreasing
+CG-0302,Creatinine,decreasing
+CG-0302,eGFR,increasing
+CG-0303,ALT,increasing
+CG-0303,AST,increasing
+CG-0303,Creatinine,decreasing
+CG-0303,eGFR,stable
+CG-0304,ALT,decreasing
+CG-0304,AST,stable
+CG-0304,Creatinine,decreasing
+CG-0304,eGFR,stable
+CG-0305,ALT,insufficient_data
+CG-0305,AST,stable
+CG-0305,Creatinine,increasing
+CG-0305,eGFR,decreasing
+CG-0306,ALT,stable
+CG-0306,AST,stable
+CG-0306,Creatinine,stable
+CG-0306,eGFR,decreasing
+CG-0307,ALT,increasing
+CG-0307,AST,increasing
+CG-0307,Creatinine,stable
+CG-0307,eGFR,stable
+CG-0308,ALT,decreasing
+CG-0308,AST,increasing
+CG-0308,Creatinine,increasing
+CG-0308,eGFR,decreasing
+CG-0309,ALT,increasing
+CG-0309,AST,increasing
+CG-0309,Creatinine,stable
+CG-0309,eGFR,stable
+CG-0310,ALT,increasing
+CG-0310,AST,increasing
+CG-0310,Creatinine,increasing
+CG-0310,eGFR,stable
+CG-0311,ALT,insufficient_data
+CG-0311,AST,decreasing
+CG-0311,Creatinine,decreasing
+CG-0311,eGFR,increasing
+CG-0312,ALT,increasing
+CG-0312,AST,decreasing
+CG-0312,Creatinine,decreasing
+CG-0312,eGFR,stable
+CG-0313,ALT,decreasing
+CG-0313,AST,increasing
+CG-0313,Creatinine,stable
+CG-0313,eGFR,increasing
+CG-0314,ALT,decreasing
+CG-0314,AST,increasing
+CG-0314,Creatinine,increasing
+CG-0314,eGFR,stable
+CG-0315,ALT,increasing
+CG-0315,AST,decreasing
+CG-0315,Creatinine,increasing
+CG-0315,eGFR,stable
+CG-0316,ALT,decreasing
+CG-0316,AST,increasing
+CG-0316,Creatinine,decreasing
+CG-0316,eGFR,increasing
+CG-0317,ALT,stable
+CG-0317,AST,stable
+CG-0317,Creatinine,stable
+CG-0317,eGFR,decreasing
+CG-0318,ALT,increasing
+CG-0318,AST,increasing
+CG-0318,Creatinine,increasing
+CG-0318,eGFR,stable
+CG-0319,ALT,decreasing
+CG-0319,AST,increasing
+CG-0319,Creatinine,increasing
+CG-0319,eGFR,decreasing
+CG-0320,ALT,decreasing
+CG-0320,AST,stable
+CG-0320,Creatinine,stable
+CG-0320,eGFR,stable
+CG-0321,ALT,increasing
+CG-0321,AST,decreasing
+CG-0321,Creatinine,stable
+CG-0321,eGFR,stable
+CG-0322,ALT,increasing
+CG-0322,AST,decreasing
+CG-0322,Creatinine,decreasing
+CG-0322,eGFR,increasing
+CG-0323,ALT,increasing
+CG-0323,AST,decreasing
+CG-0323,Creatinine,stable
+CG-0323,eGFR,increasing
+CG-0324,ALT,increasing
+CG-0324,AST,stable
+CG-0324,Creatinine,increasing
+CG-0324,eGFR,stable
+CG-0325,ALT,stable
+CG-0325,AST,increasing
+CG-0325,Creatinine,stable
+CG-0325,eGFR,increasing
+CG-0326,ALT,increasing
+CG-0326,AST,increasing
+CG-0326,Creatinine,increasing
+CG-0326,eGFR,increasing
+CG-0327,ALT,increasing
+CG-0327,AST,decreasing
+CG-0327,Creatinine,stable
+CG-0327,eGFR,stable
+CG-0328,ALT,increasing
+CG-0328,AST,stable
+CG-0328,Creatinine,stable
+CG-0328,eGFR,increasing
+CG-0329,ALT,increasing
+CG-0329,AST,stable
+CG-0329,Creatinine,decreasing
+CG-0329,eGFR,increasing
+CG-0330,ALT,increasing
+CG-0330,AST,decreasing
+CG-0330,Creatinine,stable
+CG-0330,eGFR,stable
+CG-0331,ALT,stable
+CG-0331,AST,stable
+CG-0331,Creatinine,increasing
+CG-0331,eGFR,stable
+CG-0332,ALT,stable
+CG-0332,AST,decreasing
+CG-0332,Creatinine,stable
+CG-0332,eGFR,stable
+CG-0333,ALT,decreasing
+CG-0333,AST,increasing
+CG-0333,Creatinine,increasing
+CG-0333,eGFR,increasing
+CG-0334,ALT,stable
+CG-0334,AST,stable
+CG-0334,Creatinine,stable
+CG-0334,eGFR,stable
+CG-0335,ALT,decreasing
+CG-0335,AST,increasing
+CG-0335,Creatinine,stable
+CG-0335,eGFR,decreasing
+CG-0336,ALT,increasing
+CG-0336,AST,decreasing
+CG-0336,Creatinine,increasing
+CG-0336,eGFR,stable
+CG-0337,ALT,decreasing
+CG-0337,AST,increasing
+CG-0337,Creatinine,stable
+CG-0337,eGFR,stable
+CG-0338,ALT,stable
+CG-0338,AST,decreasing
+CG-0338,Creatinine,stable
+CG-0338,eGFR,stable
+CG-0339,ALT,increasing
+CG-0339,AST,decreasing
+CG-0339,Creatinine,stable
+CG-0339,eGFR,increasing
+CG-0340,ALT,increasing
+CG-0340,AST,increasing
+CG-0340,Creatinine,increasing
+CG-0340,eGFR,stable
+CG-0341,ALT,decreasing
+CG-0341,AST,insufficient_data
+CG-0341,Creatinine,stable
+CG-0341,eGFR,increasing
+CG-0342,ALT,increasing
+CG-0342,AST,increasing
+CG-0342,Creatinine,increasing
+CG-0342,eGFR,increasing
+CG-0343,ALT,decreasing
+CG-0343,AST,stable
+CG-0343,Creatinine,decreasing
+CG-0343,eGFR,increasing
+CG-0344,ALT,decreasing
+CG-0344,AST,increasing
+CG-0344,Creatinine,stable
+CG-0344,eGFR,decreasing
+CG-0345,ALT,increasing
+CG-0345,AST,insufficient_data
+CG-0345,Creatinine,stable
+CG-0345,eGFR,decreasing
+CG-0346,ALT,increasing
+CG-0346,AST,decreasing
+CG-0346,Creatinine,increasing
+CG-0346,eGFR,increasing
+CG-0347,ALT,decreasing
+CG-0347,AST,increasing
+CG-0347,Creatinine,increasing
+CG-0347,eGFR,increasing
+CG-0348,ALT,increasing
+CG-0348,AST,stable
+CG-0348,Creatinine,decreasing
+CG-0348,eGFR,stable
+CG-0349,ALT,decreasing
+CG-0349,AST,stable
+CG-0349,Creatinine,increasing
+CG-0349,eGFR,increasing
+CG-0350,ALT,decreasing
+CG-0350,AST,increasing
+CG-0350,Creatinine,increasing
+CG-0350,eGFR,decreasing
+CG-0351,CRP,increasing
+CG-0351,ESR,increasing
+CG-0351,WBC,stable
+CG-0352,ANA,insufficient_data
+CG-0352,CRP,increasing
+CG-0352,ESR,stable
+CG-0352,WBC,stable
+CG-0353,CRP,stable
+CG-0353,ESR,increasing
+CG-0353,WBC,increasing
+CG-0354,ANA,insufficient_data
+CG-0354,CRP,stable
+CG-0354,ESR,insufficient_data
+CG-0354,WBC,stable
+CG-0355,ANA,insufficient_data
+CG-0355,CRP,decreasing
+CG-0355,ESR,increasing
+CG-0355,WBC,stable
+CG-0356,CRP,stable
+CG-0356,ESR,increasing
+CG-0356,WBC,increasing
+CG-0357,ANA,insufficient_data
+CG-0357,CRP,decreasing
+CG-0357,ESR,stable
+CG-0357,WBC,stable
+CG-0358,CRP,increasing
+CG-0358,ESR,increasing
+CG-0358,WBC,increasing
+CG-0359,CRP,insufficient_data
+CG-0359,ESR,increasing
+CG-0359,WBC,stable
+CG-0360,CRP,increasing
+CG-0360,ESR,increasing
+CG-0360,WBC,increasing
+CG-0361,CRP,decreasing
+CG-0361,ESR,decreasing
+CG-0361,WBC,increasing
+CG-0362,ANA,insufficient_data
+CG-0362,CRP,stable
+CG-0362,ESR,increasing
+CG-0362,WBC,increasing
+CG-0363,ANA,insufficient_data
+CG-0363,CRP,stable
+CG-0363,ESR,increasing
+CG-0363,WBC,increasing
+CG-0364,ANA,insufficient_data
+CG-0364,CRP,decreasing
+CG-0364,ESR,decreasing
+CG-0364,WBC,stable
+CG-0365,CRP,increasing
+CG-0365,ESR,increasing
+CG-0365,WBC,stable
+CG-0366,CRP,increasing
+CG-0366,ESR,increasing
+CG-0366,WBC,increasing
+CG-0367,CRP,stable
+CG-0367,ESR,increasing
+CG-0367,WBC,stable
+CG-0368,CRP,stable
+CG-0368,ESR,decreasing
+CG-0368,WBC,decreasing
+CG-0369,CRP,stable
+CG-0369,ESR,increasing
+CG-0369,WBC,increasing
+CG-0370,ANA,insufficient_data
+CG-0370,CRP,increasing
+CG-0370,ESR,decreasing
+CG-0370,WBC,increasing
+CG-0371,CRP,increasing
+CG-0371,ESR,increasing
+CG-0371,WBC,stable
+CG-0372,CRP,increasing
+CG-0372,ESR,increasing
+CG-0372,WBC,decreasing
+CG-0373,ANA,insufficient_data
+CG-0373,CRP,stable
+CG-0373,ESR,decreasing
+CG-0373,WBC,decreasing
+CG-0374,CRP,increasing
+CG-0374,ESR,stable
+CG-0374,WBC,decreasing
+CG-0375,CRP,increasing
+CG-0375,ESR,stable
+CG-0375,WBC,decreasing
+CG-0376,ANA,insufficient_data
+CG-0376,CRP,increasing
+CG-0376,ESR,increasing
+CG-0376,WBC,increasing
+CG-0377,ANA,insufficient_data
+CG-0377,CRP,increasing
+CG-0377,ESR,increasing
+CG-0377,WBC,stable
+CG-0378,CRP,increasing
+CG-0378,ESR,increasing
+CG-0378,WBC,increasing
+CG-0379,ANA,insufficient_data
+CG-0379,CRP,stable
+CG-0379,ESR,decreasing
+CG-0379,WBC,stable
+CG-0380,ANA,insufficient_data
+CG-0380,CRP,stable
+CG-0380,ESR,increasing
+CG-0380,WBC,increasing
+CG-0381,CRP,increasing
+CG-0381,ESR,increasing
+CG-0381,WBC,stable
+CG-0382,ANA,insufficient_data
+CG-0382,CRP,increasing
+CG-0382,ESR,increasing
+CG-0382,WBC,stable
+CG-0383,CRP,stable
+CG-0383,ESR,increasing
+CG-0383,WBC,decreasing
+CG-0384,ANA,insufficient_data
+CG-0384,CRP,stable
+CG-0384,ESR,decreasing
+CG-0384,WBC,stable
+CG-0385,ANA,insufficient_data
+CG-0385,CRP,decreasing
+CG-0385,ESR,decreasing
+CG-0385,WBC,increasing
+CG-0386,ANA,insufficient_data
+CG-0386,CRP,stable
+CG-0386,ESR,increasing
+CG-0386,WBC,increasing
+CG-0387,CRP,increasing
+CG-0387,ESR,increasing
+CG-0387,WBC,stable
+CG-0388,ANA,insufficient_data
+CG-0388,CRP,increasing
+CG-0388,ESR,stable
+CG-0388,WBC,increasing
+CG-0389,ANA,insufficient_data
+CG-0389,CRP,decreasing
+CG-0389,ESR,decreasing
+CG-0389,WBC,stable
+CG-0390,CRP,decreasing
+CG-0390,ESR,increasing
+CG-0390,WBC,increasing
+CG-0391,ANA,insufficient_data
+CG-0391,CRP,decreasing
+CG-0391,ESR,decreasing
+CG-0391,WBC,increasing
+CG-0392,CRP,increasing
+CG-0392,ESR,increasing
+CG-0392,WBC,stable
+CG-0393,CRP,stable
+CG-0393,ESR,increasing
+CG-0393,WBC,decreasing
+CG-0394,CRP,decreasing
+CG-0394,ESR,increasing
+CG-0394,WBC,increasing
+CG-0395,CRP,increasing
+CG-0395,ESR,increasing
+CG-0395,WBC,stable
+CG-0396,CRP,increasing
+CG-0396,ESR,increasing
+CG-0396,WBC,increasing
+CG-0397,CRP,increasing
+CG-0397,ESR,stable
+CG-0397,WBC,increasing
+CG-0398,CRP,decreasing
+CG-0398,ESR,increasing
+CG-0398,WBC,stable
+CG-0399,ANA,insufficient_data
+CG-0399,CRP,decreasing
+CG-0399,ESR,increasing
+CG-0399,WBC,decreasing
+CG-0400,ANA,insufficient_data
+CG-0400,CRP,increasing
+CG-0400,ESR,decreasing
+CG-0400,WBC,increasing

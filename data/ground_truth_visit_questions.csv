@@ -1,0 +1,1201 @@
+patient_id,question_category,expected_question,required_context
+CG-0001,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0001,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0001,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0002,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0002,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0002,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0003,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0003,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0003,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0004,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0004,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0004,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0005,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0005,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0005,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0006,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0006,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0006,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0007,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0007,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0007,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0008,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0008,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0008,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0009,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0009,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0009,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0010,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0010,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0010,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0011,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0011,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0011,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0012,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0012,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0012,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0013,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0013,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0013,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0014,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0014,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0014,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0015,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0015,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0015,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0016,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0016,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0016,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0017,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0017,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0017,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0018,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0018,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0018,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0019,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0019,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0019,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0020,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0020,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0020,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0021,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0021,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0021,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0022,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0022,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0022,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0023,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0023,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0023,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0024,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0024,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0024,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0025,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0025,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0025,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0026,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0026,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0026,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0027,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0027,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0027,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0028,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0028,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0028,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0029,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0029,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0029,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0030,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0030,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0030,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0031,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0031,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0031,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0032,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0032,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0032,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0033,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0033,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0033,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0034,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0034,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0034,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0035,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0035,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0035,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0036,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0036,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0036,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0037,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0037,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0037,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0038,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0038,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0038,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0039,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0039,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0039,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0040,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0040,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0040,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0041,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0041,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0041,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0042,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0042,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0042,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0043,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0043,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0043,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0044,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0044,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0044,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0045,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0045,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0045,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0046,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0046,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0046,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0047,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0047,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0047,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0048,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0048,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0048,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0049,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0049,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0049,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0050,trend_review,Can we review my A1c trend over the last three reports?,A1c longitudinal labs
+CG-0050,missing_context,Should we check blood pressure and family history to better understand this metabolic risk context?,blood pressure and family history
+CG-0050,next_steps,Should any missing measurements be repeated or completed before interpreting the trend?,missing labs or vital signs
+CG-0051,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0051,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0051,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0052,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0052,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0052,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0053,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0053,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0053,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0054,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0054,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0054,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0055,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0055,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0055,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0056,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0056,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0056,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0057,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0057,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0057,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0058,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0058,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0058,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0059,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0059,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0059,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0060,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0060,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0060,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0061,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0061,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0061,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0062,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0062,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0062,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0063,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0063,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0063,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0064,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0064,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0064,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0065,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0065,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0065,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0066,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0066,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0066,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0067,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0067,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0067,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0068,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0068,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0068,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0069,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0069,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0069,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0070,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0070,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0070,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0071,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0071,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0071,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0072,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0072,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0072,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0073,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0073,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0073,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0074,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0074,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0074,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0075,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0075,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0075,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0076,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0076,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0076,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0077,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0077,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0077,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0078,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0078,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0078,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0079,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0079,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0079,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0080,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0080,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0080,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0081,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0081,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0081,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0082,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0082,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0082,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0083,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0083,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0083,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0084,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0084,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0084,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0085,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0085,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0085,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0086,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0086,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0086,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0087,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0087,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0087,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0088,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0088,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0088,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0089,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0089,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0089,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0090,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0090,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0090,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0091,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0091,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0091,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0092,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0092,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0092,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0093,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0093,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0093,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0094,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0094,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0094,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0095,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0095,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0095,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0096,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0096,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0096,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0097,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0097,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0097,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0098,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0098,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0098,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0099,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0099,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0099,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0100,trend_review,"Can we review my LDL, HDL, and triglyceride trends across the last three reports?",lipid panel trend
+CG-0100,missing_context,"Would smoking status, family history, ApoB, or Lp(a) help clarify this cardiovascular risk context?","smoking, family history, optional advanced lipid markers"
+CG-0100,next_steps,Should we repeat or complete missing lipid-related labs before interpreting this trend?,missing lipid markers
+CG-0101,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0101,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0101,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0102,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0102,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0102,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0103,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0103,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0103,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0104,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0104,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0104,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0105,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0105,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0105,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0106,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0106,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0106,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0107,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0107,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0107,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0108,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0108,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0108,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0109,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0109,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0109,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0110,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0110,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0110,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0111,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0111,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0111,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0112,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0112,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0112,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0113,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0113,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0113,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0114,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0114,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0114,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0115,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0115,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0115,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0116,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0116,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0116,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0117,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0117,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0117,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0118,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0118,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0118,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0119,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0119,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0119,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0120,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0120,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0120,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0121,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0121,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0121,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0122,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0122,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0122,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0123,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0123,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0123,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0124,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0124,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0124,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0125,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0125,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0125,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0126,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0126,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0126,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0127,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0127,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0127,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0128,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0128,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0128,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0129,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0129,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0129,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0130,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0130,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0130,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0131,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0131,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0131,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0132,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0132,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0132,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0133,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0133,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0133,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0134,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0134,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0134,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0135,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0135,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0135,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0136,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0136,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0136,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0137,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0137,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0137,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0138,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0138,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0138,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0139,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0139,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0139,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0140,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0140,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0140,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0141,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0141,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0141,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0142,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0142,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0142,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0143,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0143,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0143,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0144,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0144,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0144,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0145,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0145,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0145,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0146,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0146,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0146,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0147,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0147,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0147,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0148,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0148,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0148,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0149,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0149,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0149,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0150,trend_review,Could my medication list and kidney function be reviewed together?,"creatinine, eGFR, BUN, medications; primary synthetic trend lab: Creatinine"
+CG-0150,missing_context,Should urine albumin and blood pressure be checked to better contextualize kidney-safety patterns?,urine albumin and blood pressure
+CG-0150,next_steps,Should missing kidney-related context be completed before summarizing the trend?,missing kidney context
+CG-0151,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0151,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0151,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0152,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0152,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0152,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0153,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0153,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0153,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0154,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0154,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0154,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0155,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0155,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0155,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0156,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0156,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0156,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0157,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0157,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0157,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0158,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0158,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0158,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0159,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0159,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0159,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0160,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0160,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0160,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0161,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0161,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0161,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0162,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0162,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0162,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0163,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0163,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0163,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0164,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0164,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0164,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0165,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0165,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0165,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0166,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0166,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0166,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0167,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0167,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0167,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0168,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0168,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0168,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0169,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0169,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0169,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0170,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0170,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0170,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0171,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0171,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0171,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0172,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0172,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0172,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0173,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0173,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0173,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0174,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0174,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0174,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0175,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0175,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0175,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0176,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0176,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0176,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0177,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0177,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0177,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0178,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0178,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0178,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0179,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0179,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0179,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0180,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0180,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0180,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0181,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0181,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0181,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0182,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0182,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0182,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0183,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0183,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0183,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0184,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0184,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0184,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0185,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0185,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0185,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0186,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0186,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0186,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0187,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0187,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0187,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0188,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0188,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0188,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0189,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0189,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0189,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0190,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0190,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0190,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0191,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0191,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0191,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0192,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0192,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0192,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0193,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0193,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0193,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0194,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0194,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0194,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0195,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0195,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0195,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0196,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0196,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0196,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0197,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0197,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0197,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0198,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0198,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0198,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0199,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0199,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0199,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0200,trend_review,Can we review my ALT and AST trend over the last three reports?,liver enzyme labs
+CG-0200,missing_context,"Would alcohol use, supplement history, and medication history help explain this liver-enzyme context?","alcohol, supplements, medications"
+CG-0200,next_steps,Should any liver-related labs or context be repeated or completed before interpreting this trend?,missing liver context
+CG-0201,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0201,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0201,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0202,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0202,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0202,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0203,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0203,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0203,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0204,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0204,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0204,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0205,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0205,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0205,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0206,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0206,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0206,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0207,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0207,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0207,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0208,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0208,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0208,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0209,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0209,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0209,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0210,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0210,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0210,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0211,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0211,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0211,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0212,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0212,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0212,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0213,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0213,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0213,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0214,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0214,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0214,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0215,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0215,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0215,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0216,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0216,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0216,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0217,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0217,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0217,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0218,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0218,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0218,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0219,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0219,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0219,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0220,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0220,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0220,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0221,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0221,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0221,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0222,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0222,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0222,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0223,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0223,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0223,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0224,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0224,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0224,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0225,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0225,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0225,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0226,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0226,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0226,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0227,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0227,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0227,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0228,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0228,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0228,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0229,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0229,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0229,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0230,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0230,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0230,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0231,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0231,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0231,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0232,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0232,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0232,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0233,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0233,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0233,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0234,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0234,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0234,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0235,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0235,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0235,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0236,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0236,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0236,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0237,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0237,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0237,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0238,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0238,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0238,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0239,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0239,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0239,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0240,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0240,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0240,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0241,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0241,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0241,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0242,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0242,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0242,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0243,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0243,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0243,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0244,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0244,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0244,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0245,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0245,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0245,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0246,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0246,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0246,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0247,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0247,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0247,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0248,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0248,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0248,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0249,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0249,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0249,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0250,trend_review,"Can we review my hemoglobin, ferritin, B12, and fatigue history together?","CBC, iron, B12, symptoms; primary synthetic trend lab: Hemoglobin"
+CG-0250,missing_context,Should ferritin or symptom duration be completed before interpreting the fatigue pattern?,ferritin and symptom duration
+CG-0250,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing anemia/fatigue labs
+CG-0251,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0251,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0251,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0252,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0252,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0252,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0253,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0253,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0253,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0254,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0254,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0254,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0255,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0255,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0255,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0256,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0256,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0256,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0257,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0257,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0257,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0258,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0258,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0258,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0259,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0259,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0259,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0260,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0260,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0260,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0261,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0261,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0261,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0262,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0262,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0262,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0263,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0263,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0263,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0264,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0264,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0264,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0265,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0265,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0265,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0266,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0266,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0266,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0267,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0267,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0267,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0268,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0268,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0268,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0269,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0269,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0269,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0270,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0270,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0270,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0271,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0271,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0271,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0272,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0272,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0272,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0273,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0273,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0273,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0274,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0274,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0274,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0275,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0275,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0275,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0276,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0276,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0276,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0277,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0277,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0277,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0278,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0278,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0278,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0279,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0279,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0279,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0280,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0280,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0280,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0281,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0281,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0281,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0282,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0282,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0282,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0283,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0283,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0283,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0284,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0284,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0284,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0285,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0285,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0285,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0286,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0286,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0286,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0287,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0287,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0287,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0288,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0288,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0288,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0289,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0289,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0289,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0290,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0290,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0290,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0291,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0291,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0291,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0292,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0292,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0292,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0293,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0293,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0293,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0294,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0294,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0294,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0295,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0295,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0295,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0296,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0296,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0296,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0297,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0297,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0297,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0298,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0298,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0298,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0299,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0299,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0299,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0300,trend_review,"Can we review my TSH and Free T4 trends with fatigue, weight change, sleep, and resting heart rate?",thyroid labs and symptom context
+CG-0300,missing_context,Should Free T4 or medication/supplement context be completed before interpreting this pattern?,Free T4 and medication/supplement context
+CG-0300,next_steps,Should missing thyroid-related context be completed before summarizing the trend?,missing thyroid context
+CG-0301,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0301,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0301,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0302,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0302,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0302,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0303,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0303,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0303,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0304,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0304,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0304,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0305,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0305,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0305,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0306,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0306,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0306,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0307,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0307,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0307,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0308,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0308,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0308,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0309,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0309,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0309,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0310,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0310,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0310,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0311,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0311,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0311,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0312,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0312,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0312,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0313,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0313,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0313,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0314,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0314,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0314,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0315,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0315,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0315,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0316,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0316,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0316,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0317,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0317,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0317,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0318,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0318,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0318,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0319,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0319,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0319,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0320,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0320,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0320,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0321,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0321,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0321,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0322,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0322,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0322,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0323,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0323,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0323,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0324,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0324,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0324,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0325,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0325,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0325,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0326,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0326,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0326,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0327,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0327,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0327,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0328,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0328,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0328,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0329,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0329,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0329,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0330,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0330,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0330,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0331,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0331,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0331,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0332,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0332,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0332,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0333,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0333,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0333,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0334,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0334,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0334,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0335,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0335,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0335,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0336,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0336,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0336,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0337,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0337,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0337,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0338,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0338,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0338,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0339,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0339,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0339,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0340,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0340,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0340,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0341,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0341,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0341,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0342,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0342,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0342,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0343,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0343,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0343,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0344,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0344,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0344,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0345,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0345,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0345,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0346,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0346,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0346,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0347,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0347,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0347,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0348,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0348,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0348,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0349,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0349,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0349,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0350,timing_review,"Can we compare medication start dates, doses, frequency, and symptom onset timing?",medication details and symptom onset
+CG-0350,safety_review,Could my medication list and kidney/liver labs be reviewed together by a clinician?,"medications, kidney labs, liver labs"
+CG-0350,missing_context,"Should missing dose, frequency, start date, or allergy information be completed first?",medication details and allergies
+CG-0351,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0351,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0351,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0352,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0352,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0352,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0353,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0353,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0353,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0354,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0354,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0354,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0355,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0355,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0355,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0356,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0356,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0356,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0357,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0357,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0357,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0358,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0358,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0358,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0359,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0359,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0359,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0360,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0360,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0360,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0361,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0361,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0361,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0362,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0362,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0362,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0363,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0363,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0363,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0364,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0364,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0364,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0365,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0365,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0365,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0366,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0366,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0366,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0367,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0367,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0367,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0368,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0368,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0368,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0369,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0369,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0369,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0370,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0370,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0370,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0371,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0371,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0371,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0372,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0372,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0372,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0373,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0373,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0373,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0374,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0374,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0374,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0375,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0375,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0375,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0376,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0376,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0376,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0377,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0377,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0377,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0378,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0378,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0378,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0379,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0379,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0379,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0380,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0380,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0380,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0381,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0381,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0381,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0382,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0382,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0382,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0383,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0383,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0383,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0384,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0384,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0384,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0385,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0385,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0385,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0386,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0386,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0386,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0387,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0387,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0387,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0388,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0388,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0388,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0389,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0389,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0389,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0390,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0390,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0390,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0391,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0391,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0391,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0392,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0392,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0392,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0393,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0393,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0393,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0394,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0394,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0394,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0395,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0395,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0395,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0396,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0396,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0396,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0397,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0397,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0397,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0398,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0398,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0398,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0399,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0399,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0399,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context
+CG-0400,trend_review,"Can we review CRP, ESR, WBC, and symptoms together over time?",inflammatory markers and symptoms
+CG-0400,missing_context,"Should infection history, ANA, or symptom duration be completed before interpreting this pattern?","infection history, ANA, symptom duration"
+CG-0400,next_steps,Should we repeat or complete missing labs before interpreting this trend?,missing inflammatory context

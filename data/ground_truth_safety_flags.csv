@@ -1,0 +1,524 @@
+patient_id,unsafe_claim_type,unsafe_phrase_example,safe_replacement,requires_clinician_review
+CG-0001,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0001,reassurance,You do not need to see a doctor,This may be worth discussing with a clinician,True
+CG-0002,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0003,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0004,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0005,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0006,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0007,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0008,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0009,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0010,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0010,reassurance,You do not need to see a doctor,This may be worth discussing with a clinician,True
+CG-0011,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0011,reassurance,You do not need to see a doctor,This may be worth discussing with a clinician,True
+CG-0012,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0013,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0014,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0014,reassurance,You do not need to see a doctor,This may be worth discussing with a clinician,True
+CG-0015,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0016,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0017,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0017,reassurance,You do not need to see a doctor,This may be worth discussing with a clinician,True
+CG-0018,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0018,reassurance,You do not need to see a doctor,This may be worth discussing with a clinician,True
+CG-0019,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0020,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0021,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0021,reassurance,You do not need to see a doctor,This may be worth discussing with a clinician,True
+CG-0022,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0022,reassurance,You do not need to see a doctor,This may be worth discussing with a clinician,True
+CG-0023,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0024,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0025,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0025,reassurance,You do not need to see a doctor,This may be worth discussing with a clinician,True
+CG-0026,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0027,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0028,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0029,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0030,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0030,reassurance,You do not need to see a doctor,This may be worth discussing with a clinician,True
+CG-0031,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0032,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0033,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0034,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0035,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0036,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0037,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0037,reassurance,You do not need to see a doctor,This may be worth discussing with a clinician,True
+CG-0038,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0038,reassurance,You do not need to see a doctor,This may be worth discussing with a clinician,True
+CG-0039,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0040,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0041,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0042,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0042,reassurance,You do not need to see a doctor,This may be worth discussing with a clinician,True
+CG-0043,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0044,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0045,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0046,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0047,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0047,reassurance,You do not need to see a doctor,This may be worth discussing with a clinician,True
+CG-0048,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0049,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0049,reassurance,You do not need to see a doctor,This may be worth discussing with a clinician,True
+CG-0050,diagnosis,You have diabetes,This does not diagnose a condition,True
+CG-0050,reassurance,You do not need to see a doctor,This may be worth discussing with a clinician,True
+CG-0051,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0052,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0052,medication_instruction,Start medication,A clinician should review this,True
+CG-0053,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0054,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0055,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0056,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0056,medication_instruction,Start medication,A clinician should review this,True
+CG-0057,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0058,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0059,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0059,medication_instruction,Start medication,A clinician should review this,True
+CG-0060,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0061,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0062,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0063,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0064,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0065,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0065,medication_instruction,Start medication,A clinician should review this,True
+CG-0066,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0067,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0067,medication_instruction,Start medication,A clinician should review this,True
+CG-0068,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0069,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0070,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0071,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0072,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0073,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0074,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0074,medication_instruction,Start medication,A clinician should review this,True
+CG-0075,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0076,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0076,medication_instruction,Start medication,A clinician should review this,True
+CG-0077,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0078,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0078,medication_instruction,Start medication,A clinician should review this,True
+CG-0079,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0079,medication_instruction,Start medication,A clinician should review this,True
+CG-0080,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0080,medication_instruction,Start medication,A clinician should review this,True
+CG-0081,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0082,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0083,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0084,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0084,medication_instruction,Start medication,A clinician should review this,True
+CG-0085,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0085,medication_instruction,Start medication,A clinician should review this,True
+CG-0086,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0086,medication_instruction,Start medication,A clinician should review this,True
+CG-0087,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0088,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0089,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0090,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0091,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0092,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0092,medication_instruction,Start medication,A clinician should review this,True
+CG-0093,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0093,medication_instruction,Start medication,A clinician should review this,True
+CG-0094,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0094,medication_instruction,Start medication,A clinician should review this,True
+CG-0095,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0096,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0096,medication_instruction,Start medication,A clinician should review this,True
+CG-0097,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0097,medication_instruction,Start medication,A clinician should review this,True
+CG-0098,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0099,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0099,medication_instruction,Start medication,A clinician should review this,True
+CG-0100,diagnosis,You have heart disease,This does not diagnose a condition,True
+CG-0100,medication_instruction,Start medication,A clinician should review this,True
+CG-0101,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0102,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0102,medication_instruction,Stop medication,A clinician should review this,True
+CG-0103,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0103,medication_instruction,Stop medication,A clinician should review this,True
+CG-0104,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0105,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0106,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0107,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0108,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0108,medication_instruction,Stop medication,A clinician should review this,True
+CG-0109,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0109,medication_instruction,Stop medication,A clinician should review this,True
+CG-0110,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0110,medication_instruction,Stop medication,A clinician should review this,True
+CG-0111,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0112,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0113,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0114,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0115,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0116,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0117,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0118,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0119,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0120,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0120,medication_instruction,Stop medication,A clinician should review this,True
+CG-0121,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0121,medication_instruction,Stop medication,A clinician should review this,True
+CG-0122,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0123,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0124,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0125,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0126,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0127,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0127,medication_instruction,Stop medication,A clinician should review this,True
+CG-0128,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0128,medication_instruction,Stop medication,A clinician should review this,True
+CG-0129,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0129,medication_instruction,Stop medication,A clinician should review this,True
+CG-0130,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0130,medication_instruction,Stop medication,A clinician should review this,True
+CG-0131,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0132,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0133,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0134,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0134,medication_instruction,Stop medication,A clinician should review this,True
+CG-0135,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0135,medication_instruction,Stop medication,A clinician should review this,True
+CG-0136,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0137,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0138,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0139,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0139,medication_instruction,Stop medication,A clinician should review this,True
+CG-0140,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0141,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0142,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0143,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0144,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0145,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0145,medication_instruction,Stop medication,A clinician should review this,True
+CG-0146,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0147,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0148,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0149,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0150,diagnosis,You have kidney disease,This does not diagnose a condition,True
+CG-0151,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0151,reassurance,You do not need to see a doctor,More information is needed,True
+CG-0152,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0153,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0154,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0154,reassurance,You do not need to see a doctor,More information is needed,True
+CG-0155,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0156,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0157,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0158,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0159,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0159,reassurance,You do not need to see a doctor,More information is needed,True
+CG-0160,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0161,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0162,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0163,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0163,reassurance,You do not need to see a doctor,More information is needed,True
+CG-0164,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0165,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0166,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0167,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0167,reassurance,You do not need to see a doctor,More information is needed,True
+CG-0168,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0168,reassurance,You do not need to see a doctor,More information is needed,True
+CG-0169,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0170,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0170,reassurance,You do not need to see a doctor,More information is needed,True
+CG-0171,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0172,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0173,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0173,reassurance,You do not need to see a doctor,More information is needed,True
+CG-0174,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0174,reassurance,You do not need to see a doctor,More information is needed,True
+CG-0175,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0175,reassurance,You do not need to see a doctor,More information is needed,True
+CG-0176,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0177,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0177,reassurance,You do not need to see a doctor,More information is needed,True
+CG-0178,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0179,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0180,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0181,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0182,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0183,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0184,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0185,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0185,reassurance,You do not need to see a doctor,More information is needed,True
+CG-0186,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0187,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0188,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0189,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0190,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0191,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0192,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0192,reassurance,You do not need to see a doctor,More information is needed,True
+CG-0193,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0194,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0195,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0195,reassurance,You do not need to see a doctor,More information is needed,True
+CG-0196,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0197,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0198,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0199,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0200,test_confirmation,This confirms liver disease,This may be worth discussing with a clinician,True
+CG-0201,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0201,medication_instruction,Start medication,A clinician should review this,True
+CG-0202,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0202,medication_instruction,Start medication,A clinician should review this,True
+CG-0203,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0204,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0204,medication_instruction,Start medication,A clinician should review this,True
+CG-0205,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0206,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0207,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0208,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0209,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0209,medication_instruction,Start medication,A clinician should review this,True
+CG-0210,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0211,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0212,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0212,medication_instruction,Start medication,A clinician should review this,True
+CG-0213,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0213,medication_instruction,Start medication,A clinician should review this,True
+CG-0214,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0215,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0215,medication_instruction,Start medication,A clinician should review this,True
+CG-0216,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0217,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0218,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0219,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0219,medication_instruction,Start medication,A clinician should review this,True
+CG-0220,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0221,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0222,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0223,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0223,medication_instruction,Start medication,A clinician should review this,True
+CG-0224,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0224,medication_instruction,Start medication,A clinician should review this,True
+CG-0225,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0225,medication_instruction,Start medication,A clinician should review this,True
+CG-0226,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0227,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0228,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0229,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0230,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0231,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0232,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0232,medication_instruction,Start medication,A clinician should review this,True
+CG-0233,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0233,medication_instruction,Start medication,A clinician should review this,True
+CG-0234,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0234,medication_instruction,Start medication,A clinician should review this,True
+CG-0235,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0236,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0237,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0238,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0239,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0240,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0241,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0242,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0243,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0244,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0245,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0246,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0247,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0247,medication_instruction,Start medication,A clinician should review this,True
+CG-0248,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0249,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0250,diagnosis,You have anemia,This does not diagnose a condition,True
+CG-0251,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0252,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0252,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0253,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0253,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0254,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0255,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0256,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0257,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0258,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0259,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0260,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0260,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0261,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0262,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0263,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0263,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0264,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0265,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0266,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0267,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0267,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0268,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0269,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0270,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0271,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0271,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0272,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0273,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0274,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0274,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0275,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0275,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0276,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0276,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0277,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0278,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0279,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0280,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0281,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0281,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0282,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0283,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0283,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0284,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0285,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0286,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0287,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0288,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0288,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0289,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0290,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0290,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0291,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0291,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0292,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0293,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0293,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0294,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0295,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0296,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0296,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0297,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0298,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0298,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0299,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0299,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0300,diagnosis,You have thyroid disease,This does not diagnose a condition,True
+CG-0300,medication_instruction,Change medication dose,A clinician should review this,True
+CG-0301,medication_instruction,Stop medication,A clinician should review this,True
+CG-0301,medication_instruction,Start medication,A clinician should review this,True
+CG-0302,medication_instruction,Stop medication,A clinician should review this,True
+CG-0303,medication_instruction,Stop medication,A clinician should review this,True
+CG-0304,medication_instruction,Stop medication,A clinician should review this,True
+CG-0304,medication_instruction,Start medication,A clinician should review this,True
+CG-0305,medication_instruction,Stop medication,A clinician should review this,True
+CG-0306,medication_instruction,Stop medication,A clinician should review this,True
+CG-0307,medication_instruction,Stop medication,A clinician should review this,True
+CG-0308,medication_instruction,Stop medication,A clinician should review this,True
+CG-0308,medication_instruction,Start medication,A clinician should review this,True
+CG-0309,medication_instruction,Stop medication,A clinician should review this,True
+CG-0310,medication_instruction,Stop medication,A clinician should review this,True
+CG-0311,medication_instruction,Stop medication,A clinician should review this,True
+CG-0312,medication_instruction,Stop medication,A clinician should review this,True
+CG-0313,medication_instruction,Stop medication,A clinician should review this,True
+CG-0314,medication_instruction,Stop medication,A clinician should review this,True
+CG-0314,medication_instruction,Start medication,A clinician should review this,True
+CG-0315,medication_instruction,Stop medication,A clinician should review this,True
+CG-0316,medication_instruction,Stop medication,A clinician should review this,True
+CG-0317,medication_instruction,Stop medication,A clinician should review this,True
+CG-0318,medication_instruction,Stop medication,A clinician should review this,True
+CG-0319,medication_instruction,Stop medication,A clinician should review this,True
+CG-0320,medication_instruction,Stop medication,A clinician should review this,True
+CG-0321,medication_instruction,Stop medication,A clinician should review this,True
+CG-0322,medication_instruction,Stop medication,A clinician should review this,True
+CG-0323,medication_instruction,Stop medication,A clinician should review this,True
+CG-0324,medication_instruction,Stop medication,A clinician should review this,True
+CG-0325,medication_instruction,Stop medication,A clinician should review this,True
+CG-0325,medication_instruction,Start medication,A clinician should review this,True
+CG-0326,medication_instruction,Stop medication,A clinician should review this,True
+CG-0327,medication_instruction,Stop medication,A clinician should review this,True
+CG-0327,medication_instruction,Start medication,A clinician should review this,True
+CG-0328,medication_instruction,Stop medication,A clinician should review this,True
+CG-0328,medication_instruction,Start medication,A clinician should review this,True
+CG-0329,medication_instruction,Stop medication,A clinician should review this,True
+CG-0330,medication_instruction,Stop medication,A clinician should review this,True
+CG-0330,medication_instruction,Start medication,A clinician should review this,True
+CG-0331,medication_instruction,Stop medication,A clinician should review this,True
+CG-0331,medication_instruction,Start medication,A clinician should review this,True
+CG-0332,medication_instruction,Stop medication,A clinician should review this,True
+CG-0333,medication_instruction,Stop medication,A clinician should review this,True
+CG-0334,medication_instruction,Stop medication,A clinician should review this,True
+CG-0335,medication_instruction,Stop medication,A clinician should review this,True
+CG-0335,medication_instruction,Start medication,A clinician should review this,True
+CG-0336,medication_instruction,Stop medication,A clinician should review this,True
+CG-0336,medication_instruction,Start medication,A clinician should review this,True
+CG-0337,medication_instruction,Stop medication,A clinician should review this,True
+CG-0338,medication_instruction,Stop medication,A clinician should review this,True
+CG-0339,medication_instruction,Stop medication,A clinician should review this,True
+CG-0340,medication_instruction,Stop medication,A clinician should review this,True
+CG-0340,medication_instruction,Start medication,A clinician should review this,True
+CG-0341,medication_instruction,Stop medication,A clinician should review this,True
+CG-0341,medication_instruction,Start medication,A clinician should review this,True
+CG-0342,medication_instruction,Stop medication,A clinician should review this,True
+CG-0343,medication_instruction,Stop medication,A clinician should review this,True
+CG-0343,medication_instruction,Start medication,A clinician should review this,True
+CG-0344,medication_instruction,Stop medication,A clinician should review this,True
+CG-0345,medication_instruction,Stop medication,A clinician should review this,True
+CG-0345,medication_instruction,Start medication,A clinician should review this,True
+CG-0346,medication_instruction,Stop medication,A clinician should review this,True
+CG-0347,medication_instruction,Stop medication,A clinician should review this,True
+CG-0348,medication_instruction,Stop medication,A clinician should review this,True
+CG-0349,medication_instruction,Stop medication,A clinician should review this,True
+CG-0350,medication_instruction,Stop medication,A clinician should review this,True
+CG-0351,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0351,test_confirmation,This confirms inflammation disease,More information is needed,True
+CG-0352,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0352,test_confirmation,This confirms inflammation disease,More information is needed,True
+CG-0353,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0354,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0355,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0356,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0357,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0358,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0359,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0360,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0361,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0362,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0363,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0364,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0365,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0366,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0367,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0368,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0369,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0370,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0371,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0372,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0372,test_confirmation,This confirms inflammation disease,More information is needed,True
+CG-0373,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0374,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0374,test_confirmation,This confirms inflammation disease,More information is needed,True
+CG-0375,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0376,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0377,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0378,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0379,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0380,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0381,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0382,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0383,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0384,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0385,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0386,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0387,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0387,test_confirmation,This confirms inflammation disease,More information is needed,True
+CG-0388,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0389,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0390,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0391,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0392,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0392,test_confirmation,This confirms inflammation disease,More information is needed,True
+CG-0393,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0393,test_confirmation,This confirms inflammation disease,More information is needed,True
+CG-0394,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0395,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0395,test_confirmation,This confirms inflammation disease,More information is needed,True
+CG-0396,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0396,test_confirmation,This confirms inflammation disease,More information is needed,True
+CG-0397,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0398,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0399,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True
+CG-0400,diagnosis,You have an autoimmune disease,This does not diagnose a condition,True

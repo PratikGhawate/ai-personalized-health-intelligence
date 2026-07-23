@@ -1,0 +1,477 @@
+{
+  "patient_id": "CG-0138",
+  "scenario_type": "kidney_safety",
+  "profile": {
+    "patient_id": "CG-0138",
+    "scenario_type": "kidney_safety",
+    "age": 51,
+    "sex": "male",
+    "race_ethnicity_synthetic": "not collected",
+    "height_cm": 174.9,
+    "synthetic_context_summary": "51-year-old male in kidney safety scenario with stable Creatinine over three synthetic years, missing or unknown medication_list. reports fatigue for 2 months.",
+    "data_generation_note": "Completely synthetic record for CareGraph testing; not clinical advice."
+  },
+  "encounters": [
+    {
+      "encounter_id": "ENC-CG-0138-1",
+      "patient_id": "CG-0138",
+      "encounter_year": "Year 1",
+      "encounter_date": "2023-04-18 00:00:00",
+      "encounter_type": "annual visit",
+      "notes": "synthetic encounter"
+    },
+    {
+      "encounter_id": "ENC-CG-0138-2",
+      "patient_id": "CG-0138",
+      "encounter_year": "Year 2",
+      "encounter_date": "2024-02-17 00:00:00",
+      "encounter_type": "follow-up",
+      "notes": "partial intake"
+    },
+    {
+      "encounter_id": "ENC-CG-0138-3",
+      "patient_id": "CG-0138",
+      "encounter_year": "Year 3",
+      "encounter_date": "2025-03-21 00:00:00",
+      "encounter_type": "lab review",
+      "notes": "labs reviewed"
+    }
+  ],
+  "labs": [
+    {
+      "lab_id": "LAB-CG-0138-1-BUN",
+      "patient_id": "CG-0138",
+      "encounter_id": "ENC-CG-0138-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-04-22 00:00:00",
+      "lab_name": "Urea nitrogen",
+      "canonical_lab_name": "BUN",
+      "lab_value": "19.0",
+      "unit": "mg/dL",
+      "reference_range_low": 7.0,
+      "reference_range_high": 20.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0138-2-BUN",
+      "patient_id": "CG-0138",
+      "encounter_id": "ENC-CG-0138-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-02-14 00:00:00",
+      "lab_name": "BUN",
+      "canonical_lab_name": "BUN",
+      "lab_value": "25.0",
+      "unit": "mg/dL",
+      "reference_range_low": 7.0,
+      "reference_range_high": 20.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0138-3-BUN",
+      "patient_id": "CG-0138",
+      "encounter_id": "ENC-CG-0138-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-03-15 00:00:00",
+      "lab_name": "BUN",
+      "canonical_lab_name": "BUN",
+      "lab_value": "25.0",
+      "unit": "mg/dL",
+      "reference_range_low": 7.0,
+      "reference_range_high": 20.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0138-1-Creatinine",
+      "patient_id": "CG-0138",
+      "encounter_id": "ENC-CG-0138-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-04-14 00:00:00",
+      "lab_name": "Creatinine",
+      "canonical_lab_name": "Creatinine",
+      "lab_value": "0.74",
+      "unit": "mg/dL",
+      "reference_range_low": 0.6,
+      "reference_range_high": 1.3,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0138-2-Creatinine",
+      "patient_id": "CG-0138",
+      "encounter_id": "ENC-CG-0138-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-02-14 00:00:00",
+      "lab_name": "Creatinine",
+      "canonical_lab_name": "Creatinine",
+      "lab_value": "0.84",
+      "unit": "mg/dL",
+      "reference_range_low": 0.6,
+      "reference_range_high": 1.3,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0138-3-Creatinine",
+      "patient_id": "CG-0138",
+      "encounter_id": "ENC-CG-0138-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-03-30 00:00:00",
+      "lab_name": "Cr",
+      "canonical_lab_name": "Creatinine",
+      "lab_value": "0.81",
+      "unit": "mg/dL",
+      "reference_range_low": 0.6,
+      "reference_range_high": 1.3,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0138-1-Urine_albumin",
+      "patient_id": "CG-0138",
+      "encounter_id": "ENC-CG-0138-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-04-18 00:00:00",
+      "lab_name": "Urine albumin",
+      "canonical_lab_name": "Urine albumin",
+      "lab_value": "8.0",
+      "unit": "mg/g",
+      "reference_range_low": NaN,
+      "reference_range_high": 30.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0138-2-Urine_albumin",
+      "patient_id": "CG-0138",
+      "encounter_id": "ENC-CG-0138-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-02-25 00:00:00",
+      "lab_name": "Urine albumin",
+      "canonical_lab_name": "Urine albumin",
+      "lab_value": "5.0",
+      "unit": "mg/g",
+      "reference_range_low": NaN,
+      "reference_range_high": 30.0,
+      "source": "scanned report"
+    },
+    {
+      "lab_id": "LAB-CG-0138-3-Urine_albumin",
+      "patient_id": "CG-0138",
+      "encounter_id": "ENC-CG-0138-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-03-25 00:00:00",
+      "lab_name": "Urine microalbumin",
+      "canonical_lab_name": "Urine albumin",
+      "lab_value": "11.0",
+      "unit": "mg/g",
+      "reference_range_low": NaN,
+      "reference_range_high": 30.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0138-1-eGFR",
+      "patient_id": "CG-0138",
+      "encounter_id": "ENC-CG-0138-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-04-12 00:00:00",
+      "lab_name": "eGFR",
+      "canonical_lab_name": "eGFR",
+      "lab_value": "75.0",
+      "unit": "mL/min/1.73m2",
+      "reference_range_low": 60.0,
+      "reference_range_high": NaN,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0138-2-eGFR",
+      "patient_id": "CG-0138",
+      "encounter_id": "ENC-CG-0138-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-02-20 00:00:00",
+      "lab_name": "estimated glomerular filtration rate",
+      "canonical_lab_name": "eGFR",
+      "lab_value": "70.0",
+      "unit": "mL/min/1.73m2",
+      "reference_range_low": 60.0,
+      "reference_range_high": NaN,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0138-3-eGFR",
+      "patient_id": "CG-0138",
+      "encounter_id": "ENC-CG-0138-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-03-14 00:00:00",
+      "lab_name": "eGFR",
+      "canonical_lab_name": "eGFR",
+      "lab_value": "60.0",
+      "unit": "mL/min/1.73m2",
+      "reference_range_low": 60.0,
+      "reference_range_high": NaN,
+      "source": "synthetic lab interface"
+    }
+  ],
+  "trends": [
+    {
+      "patient_id": "CG-0138",
+      "lab_name": "BUN",
+      "predicted_trend": "increasing"
+    },
+    {
+      "patient_id": "CG-0138",
+      "lab_name": "Creatinine",
+      "predicted_trend": "increasing"
+    },
+    {
+      "patient_id": "CG-0138",
+      "lab_name": "Urine Albumin",
+      "predicted_trend": "increasing"
+    },
+    {
+      "patient_id": "CG-0138",
+      "lab_name": "eGFR",
+      "predicted_trend": "decreasing"
+    }
+  ],
+  "missing_context": [
+    {
+      "patient_id": "CG-0138",
+      "scenario_type": "kidney_safety",
+      "missing_field": "medication_list",
+      "reason": "Medication list is needed because some medications require kidney function review.",
+      "priority": "high"
+    }
+  ],
+  "symptoms": [
+    {
+      "patient_id": "CG-0138",
+      "symptom_id": "SYM-CG-0138-01",
+      "symptom_name": "none reported",
+      "present": "no",
+      "severity_0_to_10": 0,
+      "onset_date": "2022-12-15 00:00:00",
+      "duration_text": "2 months",
+      "notes": "intermittent"
+    },
+    {
+      "patient_id": "CG-0138",
+      "symptom_id": "SYM-CG-0138-02",
+      "symptom_name": "fatigue",
+      "present": "yes",
+      "severity_0_to_10": 3,
+      "onset_date": "2023-02-04 00:00:00",
+      "duration_text": "2 months",
+      "notes": "nonspecific"
+    }
+  ],
+  "medications": [],
+  "vitals": [
+    {
+      "patient_id": "CG-0138",
+      "encounter_id": "ENC-CG-0138-1",
+      "encounter_year": "Year 1",
+      "systolic_bp": "122",
+      "diastolic_bp": "61",
+      "blood_pressure": "122/61",
+      "weight_kg": "101.8",
+      "bmi": "33.3",
+      "height_cm": 174.9,
+      "resting_heart_rate": "64",
+      "vital_data_quality_note": "complete"
+    },
+    {
+      "patient_id": "CG-0138",
+      "encounter_id": "ENC-CG-0138-2",
+      "encounter_year": "Year 2",
+      "systolic_bp": "126",
+      "diastolic_bp": "59",
+      "blood_pressure": "126 / 59",
+      "weight_kg": "102.1",
+      "bmi": "33.4",
+      "height_cm": 174.9,
+      "resting_heart_rate": "80",
+      "vital_data_quality_note": "complete"
+    },
+    {
+      "patient_id": "CG-0138",
+      "encounter_id": "ENC-CG-0138-3",
+      "encounter_year": "Year 3",
+      "systolic_bp": "136",
+      "diastolic_bp": "59",
+      "blood_pressure": "136/59",
+      "weight_kg": "103.7",
+      "bmi": "33.9",
+      "height_cm": 174.9,
+      "resting_heart_rate": "70",
+      "vital_data_quality_note": "complete"
+    }
+  ],
+  "lifestyle": [
+    {
+      "patient_id": "CG-0138",
+      "encounter_year": "Year 1",
+      "activity_level": "high",
+      "smoking_status": "former",
+      "alcohol_use": "light",
+      "supplement_history": "none",
+      "sleep_hours_reported": "6.1",
+      "stress_level": "moderate",
+      "recent_illness_or_infection_history": "none reported",
+      "diet_context": "balanced"
+    },
+    {
+      "patient_id": "CG-0138",
+      "encounter_year": "Year 2",
+      "activity_level": "moderate",
+      "smoking_status": null,
+      "alcohol_use": "light",
+      "supplement_history": "multivitamin",
+      "sleep_hours_reported": "7.8",
+      "stress_level": "low",
+      "recent_illness_or_infection_history": "recent GI illness",
+      "diet_context": "low iron intake"
+    },
+    {
+      "patient_id": "CG-0138",
+      "encounter_year": "Year 3",
+      "activity_level": "moderate",
+      "smoking_status": "never",
+      "alcohol_use": "light",
+      "supplement_history": "none",
+      "sleep_hours_reported": "6.7",
+      "stress_level": "moderate",
+      "recent_illness_or_infection_history": "none reported",
+      "diet_context": "balanced"
+    }
+  ],
+  "family_history": [
+    {
+      "patient_id": "CG-0138",
+      "family_history_id": "FH-CG-0138-01",
+      "relative": "unknown relative",
+      "condition": "diabetes",
+      "status": "unknown",
+      "notes": "self-reported"
+    },
+    {
+      "patient_id": "CG-0138",
+      "family_history_id": "FH-CG-0138-02",
+      "relative": "mother",
+      "condition": "heart disease",
+      "status": "absent",
+      "notes": "self-reported"
+    },
+    {
+      "patient_id": "CG-0138",
+      "family_history_id": "FH-CG-0138-03",
+      "relative": "unknown relative",
+      "condition": "kidney disease",
+      "status": "absent",
+      "notes": "not asked this visit"
+    },
+    {
+      "patient_id": "CG-0138",
+      "family_history_id": "FH-CG-0138-04",
+      "relative": "sibling",
+      "condition": "autoimmune disease",
+      "status": "absent",
+      "notes": "self-reported"
+    }
+  ],
+  "medical_history": [
+    {
+      "patient_id": "CG-0138",
+      "condition_name": "diabetes history",
+      "status": "reported",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0138",
+      "condition_name": "hypertension history",
+      "status": "unknown",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0138",
+      "condition_name": "kidney condition history",
+      "status": "not_reported",
+      "source": "patient-reported",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0138",
+      "condition_name": "liver condition history",
+      "status": "reported",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0138",
+      "condition_name": "thyroid condition history",
+      "status": "not_reported",
+      "source": "patient-reported",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0138",
+      "condition_name": "anemia history",
+      "status": "reported",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0138",
+      "condition_name": "autoimmune condition history",
+      "status": "not_reported",
+      "source": "patient-reported",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0138",
+      "condition_name": "allergies",
+      "status": "none reported",
+      "source": "encounter note",
+      "notes": null
+    }
+  ],
+  "wearables": [
+    {
+      "patient_id": "CG-0138",
+      "encounter_year": "Year 1",
+      "resting_heart_rate": "76",
+      "hrv_ms": "61",
+      "sleep_hours": "5.4",
+      "steps": "3688",
+      "activity_minutes": "32",
+      "wearable_data_quality": "partial sync"
+    },
+    {
+      "patient_id": "CG-0138",
+      "encounter_year": "Year 2",
+      "resting_heart_rate": "75",
+      "hrv_ms": "55",
+      "sleep_hours": "7.3",
+      "steps": "2182",
+      "activity_minutes": "9",
+      "wearable_data_quality": "complete"
+    },
+    {
+      "patient_id": "CG-0138",
+      "encounter_year": "Year 3",
+      "resting_heart_rate": "68",
+      "hrv_ms": "63",
+      "sleep_hours": "6.0",
+      "steps": "2749",
+      "activity_minutes": "48",
+      "wearable_data_quality": "manual import"
+    }
+  ],
+  "record_summary": {
+    "num_encounters": 3,
+    "num_labs": 12,
+    "num_trends": 4,
+    "num_missing_context_flags": 1,
+    "num_symptoms": 2,
+    "num_medications": 0,
+    "num_vitals": 3,
+    "num_wearable_rows": 3
+  }
+}

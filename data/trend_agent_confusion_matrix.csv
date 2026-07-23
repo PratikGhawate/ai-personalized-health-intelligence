@@ -1,0 +1,6 @@
+,pred_decreasing,pred_increasing,pred_insufficient_data,pred_missing_prediction,pred_stable
+true_decreasing,287,2,0,0,41
+true_increasing,2,434,0,0,54
+true_insufficient_data,19,19,40,171,82
+true_missing_prediction,0,0,0,0,0
+true_stable,67,97,20,0,365

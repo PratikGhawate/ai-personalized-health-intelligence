@@ -1,0 +1,1201 @@
+patient_id,encounter_year,activity_level,smoking_status,alcohol_use,supplement_history,sleep_hours_reported,stress_level,recent_illness_or_infection_history,diet_context
+CG-0001,Year 1,low,never,light,none,,unknown,none reported,balanced
+CG-0001,Year 2,low,current,light,multivitamin,missing,moderate,none reported,balanced
+CG-0001,Year 3,low,never,unknown,unknown,missing,low,none reported,balanced
+CG-0002,Year 1,moderate,unknown,heavy,none,6.1,high,none reported,balanced
+CG-0002,Year 2,high,never,none,multivitamin,6.3,moderate,none reported,low iron intake
+CG-0002,Year 3,low,unknown,light,unknown,7.4,moderate,none reported,balanced
+CG-0003,Year 1,high,former,heavy,unknown,6.8,moderate,unknown,high refined carbs
+CG-0003,Year 2,low,former,moderate,none,6.6,moderate,none reported,variable
+CG-0003,Year 3,low,current,moderate,,6.6,moderate,recent cold,balanced
+CG-0004,Year 1,unknown,never,none,none,8.4,low,unknown,high refined carbs
+CG-0004,Year 2,unknown,former,moderate,protein powder,8.7,unknown,unknown,variable
+CG-0004,Year 3,unknown,never,light,protein powder,6.0,unknown,none reported,balanced
+CG-0005,Year 1,low,unknown,light,herbal supplement,6.3,moderate,recent cold,unknown
+CG-0005,Year 2,moderate,never,moderate,multivitamin,7.4,moderate,none reported,variable
+CG-0005,Year 3,low,current,light,none,6.9,moderate,recent GI illness,balanced
+CG-0006,Year 1,moderate,never,moderate,none,6.8,low,,variable
+CG-0006,Year 2,low,current,,multivitamin,7.4,high,recent cold,balanced
+CG-0006,Year 3,moderate,current,none,protein powder,7.7,moderate,,unknown
+CG-0007,Year 1,moderate,current,light,none,5.2,moderate,none reported,high refined carbs
+CG-0007,Year 2,low,never,light,protein powder,7.7,moderate,none reported,variable
+CG-0007,Year 3,moderate,former,moderate,none,5.9,low,recent cold,variable
+CG-0008,Year 1,low,former,none,none,7.6,moderate,none reported,variable
+CG-0008,Year 2,low,current,none,none,5.3,moderate,recent cold,high refined carbs
+CG-0008,Year 3,unknown,unknown,light,none,6.7,low,none reported,high refined carbs
+CG-0009,Year 1,moderate,never,unknown,unknown,,low,recent cold,low iron intake
+CG-0009,Year 2,moderate,unknown,light,multivitamin,unknown,moderate,none reported,low iron intake
+CG-0009,Year 3,low,never,light,unknown,,moderate,recent cold,balanced
+CG-0010,Year 1,unknown,never,,herbal supplement,7.1,high,none reported,balanced
+CG-0010,Year 2,moderate,former,none,multivitamin,8.0,high,,variable
+CG-0010,Year 3,moderate,current,none,none,7.9,high,unknown,variable
+CG-0011,Year 1,moderate,never,,multivitamin,6.5,moderate,none reported,high refined carbs
+CG-0011,Year 2,low,never,moderate,herbal supplement,6.5,low,recent GI illness,variable
+CG-0011,Year 3,moderate,current,light,herbal supplement,5.3,low,none reported,balanced
+CG-0012,Year 1,moderate,never,moderate,herbal supplement,7.3,moderate,,unknown
+CG-0012,Year 2,low,unknown,heavy,multivitamin,6.2,high,recent cold,variable
+CG-0012,Year 3,moderate,current,light,multivitamin,7.9,moderate,none reported,high refined carbs
+CG-0013,Year 1,moderate,current,unknown,unknown,6.5,unknown,none reported,low iron intake
+CG-0013,Year 2,moderate,never,unknown,protein powder,7.1,moderate,unknown,balanced
+CG-0013,Year 3,low,never,none,unknown,6.3,high,,variable
+CG-0014,Year 1,moderate,current,unknown,none,5.6,moderate,none reported,low iron intake
+CG-0014,Year 2,low,unknown,moderate,multivitamin,6.4,moderate,none reported,high refined carbs
+CG-0014,Year 3,low,never,light,unknown,7.4,low,none reported,variable
+CG-0015,Year 1,low,never,none,unknown,,moderate,none reported,low iron intake
+CG-0015,Year 2,moderate,current,unknown,none,,low,recent cold,balanced
+CG-0015,Year 3,moderate,former,moderate,herbal supplement,unknown,moderate,none reported,balanced
+CG-0016,Year 1,low,never,light,none,6.7,low,unknown,balanced
+CG-0016,Year 2,moderate,current,none,none,6.5,unknown,unknown,balanced
+CG-0016,Year 3,moderate,unknown,moderate,none,5.2,moderate,none reported,balanced
+CG-0017,Year 1,low,never,moderate,protein powder,unknown,moderate,none reported,balanced
+CG-0017,Year 2,low,never,none,herbal supplement,unknown,moderate,none reported,high refined carbs
+CG-0017,Year 3,high,never,unknown,none,,low,unknown,high refined carbs
+CG-0018,Year 1,low,never,light,none,7.9,low,none reported,low iron intake
+CG-0018,Year 2,low,former,none,none,8.9,high,none reported,balanced
+CG-0018,Year 3,moderate,current,moderate,none,6.1,high,unknown,low iron intake
+CG-0019,Year 1,high,,light,unknown,None,high,none reported,balanced
+CG-0019,Year 2,moderate,never,moderate,none,,moderate,unknown,unknown
+CG-0019,Year 3,low,never,none,multivitamin,missing,high,none reported,balanced
+CG-0020,Year 1,unknown,never,light,none,missing,moderate,none reported,high refined carbs
+CG-0020,Year 2,unknown,never,heavy,none,None,moderate,none reported,high refined carbs
+CG-0020,Year 3,low,former,light,none,,high,none reported,variable
+CG-0021,Year 1,moderate,unknown,none,,missing,moderate,recent GI illness,balanced
+CG-0021,Year 2,moderate,unknown,none,multivitamin,,high,none reported,variable
+CG-0021,Year 3,low,unknown,heavy,protein powder,None,high,none reported,high refined carbs
+CG-0022,Year 1,moderate,never,unknown,none,None,low,none reported,balanced
+CG-0022,Year 2,unknown,former,light,multivitamin,None,low,unknown,low iron intake
+CG-0022,Year 3,moderate,former,none,multivitamin,unknown,moderate,none reported,balanced
+CG-0023,Year 1,low,current,light,none,6.7,moderate,none reported,unknown
+CG-0023,Year 2,low,former,none,none,6.6,unknown,,balanced
+CG-0023,Year 3,low,never,light,none,8.2,moderate,none reported,low iron intake
+CG-0024,Year 1,moderate,never,light,herbal supplement,8.0,unknown,recent cold,unknown
+CG-0024,Year 2,moderate,never,moderate,protein powder,7.4,moderate,recent cold,balanced
+CG-0024,Year 3,moderate,never,none,unknown,8.0,unknown,none reported,balanced
+CG-0025,Year 1,unknown,never,none,none,8.2,moderate,unknown,unknown
+CG-0025,Year 2,moderate,unknown,unknown,none,6.2,unknown,none reported,high refined carbs
+CG-0025,Year 3,low,never,moderate,none,9.0,low,none reported,variable
+CG-0026,Year 1,low,former,none,none,missing,high,none reported,variable
+CG-0026,Year 2,low,former,none,multivitamin,None,unknown,unknown,variable
+CG-0026,Year 3,low,former,none,herbal supplement,unknown,high,none reported,variable
+CG-0027,Year 1,moderate,never,moderate,multivitamin,5.6,high,unknown,balanced
+CG-0027,Year 2,moderate,never,,protein powder,8.3,low,recent cold,high refined carbs
+CG-0027,Year 3,low,never,light,unknown,6.4,low,none reported,balanced
+CG-0028,Year 1,moderate,never,light,,8.3,low,recent cold,variable
+CG-0028,Year 2,low,never,none,unknown,8.5,unknown,none reported,variable
+CG-0028,Year 3,high,never,,multivitamin,6.8,high,none reported,unknown
+CG-0029,Year 1,moderate,never,moderate,protein powder,8.1,moderate,none reported,variable
+CG-0029,Year 2,low,never,none,protein powder,8.1,moderate,,balanced
+CG-0029,Year 3,unknown,never,moderate,unknown,7.2,unknown,none reported,balanced
+CG-0030,Year 1,moderate,never,,protein powder,None,low,recent GI illness,low iron intake
+CG-0030,Year 2,low,never,light,none,,low,unknown,high refined carbs
+CG-0030,Year 3,moderate,never,light,unknown,unknown,low,none reported,variable
+CG-0031,Year 1,low,former,unknown,none,5.9,unknown,none reported,balanced
+CG-0031,Year 2,low,never,none,none,6.0,moderate,none reported,balanced
+CG-0031,Year 3,moderate,current,light,none,7.4,high,recent cold,balanced
+CG-0032,Year 1,low,unknown,moderate,,,moderate,none reported,high refined carbs
+CG-0032,Year 2,unknown,never,moderate,none,missing,high,unknown,low iron intake
+CG-0032,Year 3,unknown,former,none,herbal supplement,,low,recent GI illness,balanced
+CG-0033,Year 1,low,never,light,none,,low,none reported,unknown
+CG-0033,Year 2,low,never,moderate,protein powder,,low,recent cold,variable
+CG-0033,Year 3,high,former,none,multivitamin,missing,moderate,recent GI illness,balanced
+CG-0034,Year 1,low,never,,herbal supplement,7.3,moderate,none reported,variable
+CG-0034,Year 2,moderate,never,none,multivitamin,6.5,moderate,none reported,balanced
+CG-0034,Year 3,low,current,none,protein powder,6.7,low,none reported,low iron intake
+CG-0035,Year 1,low,never,moderate,,6.7,unknown,none reported,variable
+CG-0035,Year 2,unknown,current,light,unknown,7.2,low,recent GI illness,balanced
+CG-0035,Year 3,moderate,never,none,unknown,8.1,moderate,none reported,variable
+CG-0036,Year 1,low,former,light,unknown,6.2,low,none reported,unknown
+CG-0036,Year 2,low,former,none,protein powder,7.2,moderate,unknown,variable
+CG-0036,Year 3,moderate,former,unknown,herbal supplement,6.3,low,recent cold,unknown
+CG-0037,Year 1,low,current,none,none,None,high,recent cold,high refined carbs
+CG-0037,Year 2,moderate,never,light,unknown,,moderate,,balanced
+CG-0037,Year 3,low,former,light,none,,unknown,none reported,balanced
+CG-0038,Year 1,high,never,heavy,multivitamin,7.5,low,unknown,balanced
+CG-0038,Year 2,low,unknown,unknown,herbal supplement,4.4,unknown,none reported,variable
+CG-0038,Year 3,low,former,light,multivitamin,5.9,moderate,unknown,low iron intake
+CG-0039,Year 1,low,never,none,none,7.1,high,none reported,variable
+CG-0039,Year 2,moderate,never,unknown,protein powder,6.8,low,,variable
+CG-0039,Year 3,moderate,,none,herbal supplement,5.0,moderate,none reported,variable
+CG-0040,Year 1,low,never,none,none,7.0,moderate,recent cold,balanced
+CG-0040,Year 2,low,never,moderate,none,6.2,moderate,none reported,variable
+CG-0040,Year 3,moderate,never,moderate,none,7.8,low,recent GI illness,low iron intake
+CG-0041,Year 1,unknown,never,light,unknown,unknown,moderate,recent GI illness,balanced
+CG-0041,Year 2,low,former,light,unknown,,unknown,none reported,variable
+CG-0041,Year 3,moderate,,moderate,none,,moderate,none reported,low iron intake
+CG-0042,Year 1,low,never,,,unknown,unknown,recent cold,low iron intake
+CG-0042,Year 2,low,never,light,,None,moderate,none reported,variable
+CG-0042,Year 3,moderate,former,moderate,none,None,moderate,recent cold,balanced
+CG-0043,Year 1,low,never,none,herbal supplement,unknown,high,,balanced
+CG-0043,Year 2,low,current,moderate,none,,moderate,none reported,balanced
+CG-0043,Year 3,moderate,former,moderate,multivitamin,missing,high,none reported,high refined carbs
+CG-0044,Year 1,low,never,moderate,multivitamin,unknown,moderate,none reported,variable
+CG-0044,Year 2,low,former,light,herbal supplement,None,moderate,none reported,low iron intake
+CG-0044,Year 3,moderate,,unknown,none,unknown,low,none reported,high refined carbs
+CG-0045,Year 1,low,,moderate,unknown,6.3,high,unknown,balanced
+CG-0045,Year 2,moderate,current,none,unknown,7.0,moderate,none reported,variable
+CG-0045,Year 3,moderate,never,unknown,none,6.7,moderate,none reported,balanced
+CG-0046,Year 1,moderate,current,unknown,protein powder,None,high,unknown,high refined carbs
+CG-0046,Year 2,moderate,former,none,none,,moderate,recent cold,variable
+CG-0046,Year 3,low,former,none,unknown,,low,none reported,high refined carbs
+CG-0047,Year 1,moderate,never,unknown,none,5.1,low,unknown,variable
+CG-0047,Year 2,low,former,none,none,8.1,high,none reported,balanced
+CG-0047,Year 3,low,unknown,moderate,none,5.8,moderate,recent cold,balanced
+CG-0048,Year 1,high,never,,protein powder,6.4,high,none reported,balanced
+CG-0048,Year 2,low,never,light,none,7.1,high,none reported,variable
+CG-0048,Year 3,high,never,none,multivitamin,6.4,low,none reported,high refined carbs
+CG-0049,Year 1,low,never,light,unknown,7.3,moderate,unknown,low iron intake
+CG-0049,Year 2,moderate,former,,unknown,8.1,low,recent cold,balanced
+CG-0049,Year 3,moderate,former,unknown,multivitamin,6.5,moderate,unknown,variable
+CG-0050,Year 1,moderate,unknown,none,,7.3,high,none reported,balanced
+CG-0050,Year 2,moderate,former,unknown,multivitamin,8.1,moderate,recent cold,unknown
+CG-0050,Year 3,low,former,unknown,none,7.3,moderate,recent cold,balanced
+CG-0051,Year 1,moderate,never,none,multivitamin,7.7,high,none reported,balanced
+CG-0051,Year 2,unknown,unknown,light,none,7.3,high,none reported,variable
+CG-0051,Year 3,moderate,unknown,light,multivitamin,6.4,low,none reported,high refined carbs
+CG-0052,Year 1,low,never,none,multivitamin,6.1,unknown,recent cold,variable
+CG-0052,Year 2,moderate,never,unknown,none,7.4,low,none reported,variable
+CG-0052,Year 3,moderate,former,none,none,6.4,high,none reported,variable
+CG-0053,Year 1,low,former,none,,6.6,unknown,recent cold,balanced
+CG-0053,Year 2,moderate,never,none,protein powder,6.6,high,none reported,unknown
+CG-0053,Year 3,low,never,light,multivitamin,8.1,unknown,recent GI illness,unknown
+CG-0054,Year 1,moderate,never,light,none,5.3,high,none reported,high refined carbs
+CG-0054,Year 2,high,unknown,moderate,herbal supplement,6.4,high,none reported,low iron intake
+CG-0054,Year 3,moderate,current,none,unknown,6.7,low,,balanced
+CG-0055,Year 1,low,never,moderate,none,7.6,low,none reported,variable
+CG-0055,Year 2,moderate,never,moderate,,6.5,high,recent cold,variable
+CG-0055,Year 3,unknown,never,light,herbal supplement,5.8,low,recent GI illness,balanced
+CG-0056,Year 1,moderate,never,,protein powder,6.7,unknown,none reported,balanced
+CG-0056,Year 2,moderate,never,none,none,5.9,high,none reported,balanced
+CG-0056,Year 3,moderate,never,light,none,8.9,moderate,recent cold,balanced
+CG-0057,Year 1,high,never,moderate,herbal supplement,8.6,moderate,none reported,variable
+CG-0057,Year 2,high,never,moderate,multivitamin,5.4,moderate,none reported,variable
+CG-0057,Year 3,moderate,never,none,protein powder,5.9,low,none reported,high refined carbs
+CG-0058,Year 1,low,former,,herbal supplement,6.4,moderate,none reported,balanced
+CG-0058,Year 2,moderate,never,light,unknown,6.8,high,none reported,variable
+CG-0058,Year 3,moderate,former,moderate,protein powder,7.9,high,none reported,balanced
+CG-0059,Year 1,low,never,none,,4.1,unknown,none reported,variable
+CG-0059,Year 2,moderate,unknown,none,multivitamin,6.7,low,none reported,balanced
+CG-0059,Year 3,moderate,never,light,protein powder,5.7,low,none reported,low iron intake
+CG-0060,Year 1,low,current,none,multivitamin,7.4,moderate,none reported,high refined carbs
+CG-0060,Year 2,unknown,never,none,unknown,7.5,high,unknown,variable
+CG-0060,Year 3,moderate,never,light,unknown,7.2,moderate,none reported,unknown
+CG-0061,Year 1,moderate,never,none,multivitamin,5.6,high,unknown,low iron intake
+CG-0061,Year 2,high,former,none,protein powder,7.3,low,none reported,unknown
+CG-0061,Year 3,high,never,light,multivitamin,7.9,moderate,none reported,balanced
+CG-0062,Year 1,unknown,unknown,light,multivitamin,6.3,moderate,unknown,variable
+CG-0062,Year 2,unknown,never,,unknown,7.9,low,none reported,balanced
+CG-0062,Year 3,low,never,none,none,6.7,moderate,unknown,variable
+CG-0063,Year 1,moderate,former,light,none,6.7,unknown,none reported,variable
+CG-0063,Year 2,moderate,never,light,unknown,6.1,moderate,,variable
+CG-0063,Year 3,moderate,never,unknown,herbal supplement,7.9,low,,balanced
+CG-0064,Year 1,moderate,current,moderate,none,8.2,low,recent GI illness,low iron intake
+CG-0064,Year 2,unknown,,moderate,herbal supplement,7.6,low,none reported,balanced
+CG-0064,Year 3,moderate,former,moderate,multivitamin,7.3,moderate,none reported,balanced
+CG-0065,Year 1,unknown,former,light,none,5.3,low,none reported,variable
+CG-0065,Year 2,low,current,light,multivitamin,8.2,moderate,none reported,variable
+CG-0065,Year 3,moderate,current,moderate,protein powder,5.6,moderate,recent GI illness,high refined carbs
+CG-0066,Year 1,moderate,former,unknown,unknown,6.7,moderate,recent GI illness,variable
+CG-0066,Year 2,high,never,moderate,herbal supplement,6.4,moderate,none reported,balanced
+CG-0066,Year 3,moderate,never,light,none,6.7,moderate,none reported,variable
+CG-0067,Year 1,moderate,never,unknown,unknown,5.9,moderate,none reported,balanced
+CG-0067,Year 2,low,,light,none,4.6,high,unknown,variable
+CG-0067,Year 3,high,unknown,light,none,6.7,moderate,none reported,balanced
+CG-0068,Year 1,low,never,moderate,protein powder,7.7,low,unknown,high refined carbs
+CG-0068,Year 2,high,unknown,light,unknown,6.8,moderate,recent cold,variable
+CG-0068,Year 3,low,former,none,none,4.8,low,unknown,balanced
+CG-0069,Year 1,moderate,never,none,unknown,6.8,moderate,recent cold,variable
+CG-0069,Year 2,low,unknown,light,none,8.8,low,recent cold,variable
+CG-0069,Year 3,unknown,former,moderate,none,7.7,moderate,recent GI illness,high refined carbs
+CG-0070,Year 1,low,never,light,none,8.7,high,none reported,balanced
+CG-0070,Year 2,high,never,heavy,none,5.1,low,none reported,balanced
+CG-0070,Year 3,unknown,never,light,protein powder,7.3,unknown,recent cold,low iron intake
+CG-0071,Year 1,low,None,unknown,protein powder,6.1,high,none reported,balanced
+CG-0071,Year 2,low,unknown,light,multivitamin,8.6,moderate,none reported,low iron intake
+CG-0071,Year 3,high,None,none,none,5.9,high,none reported,high refined carbs
+CG-0072,Year 1,low,never,none,protein powder,5.8,moderate,none reported,variable
+CG-0072,Year 2,unknown,current,moderate,unknown,6.6,moderate,unknown,balanced
+CG-0072,Year 3,unknown,never,none,none,4.1,unknown,none reported,low iron intake
+CG-0073,Year 1,high,missing,none,multivitamin,6.6,moderate,none reported,low iron intake
+CG-0073,Year 2,low,None,light,unknown,7.2,moderate,none reported,high refined carbs
+CG-0073,Year 3,moderate,,none,protein powder,5.8,high,none reported,variable
+CG-0074,Year 1,low,never,moderate,multivitamin,5.9,low,none reported,unknown
+CG-0074,Year 2,low,current,light,multivitamin,6.8,moderate,recent GI illness,variable
+CG-0074,Year 3,moderate,current,light,protein powder,8.8,low,none reported,balanced
+CG-0075,Year 1,low,,light,herbal supplement,5.8,low,,low iron intake
+CG-0075,Year 2,high,,moderate,unknown,7.9,low,none reported,variable
+CG-0075,Year 3,unknown,unknown,unknown,,7.7,moderate,unknown,high refined carbs
+CG-0076,Year 1,unknown,,moderate,none,6.9,unknown,unknown,balanced
+CG-0076,Year 2,low,None,moderate,multivitamin,7.6,moderate,none reported,balanced
+CG-0076,Year 3,low,None,none,unknown,5.5,low,recent GI illness,balanced
+CG-0077,Year 1,low,never,light,multivitamin,7.2,moderate,none reported,unknown
+CG-0077,Year 2,moderate,never,light,protein powder,9.2,low,none reported,variable
+CG-0077,Year 3,low,never,none,none,6.1,low,none reported,balanced
+CG-0078,Year 1,high,,none,multivitamin,5.5,moderate,recent GI illness,balanced
+CG-0078,Year 2,moderate,unknown,heavy,herbal supplement,5.0,moderate,unknown,high refined carbs
+CG-0078,Year 3,unknown,,light,protein powder,6.8,low,none reported,low iron intake
+CG-0079,Year 1,low,never,heavy,none,6.1,low,,variable
+CG-0079,Year 2,moderate,,none,herbal supplement,8.4,unknown,none reported,variable
+CG-0079,Year 3,moderate,unknown,moderate,none,5.3,low,,high refined carbs
+CG-0080,Year 1,moderate,current,moderate,unknown,7.6,unknown,recent GI illness,high refined carbs
+CG-0080,Year 2,low,current,none,multivitamin,6.4,high,none reported,balanced
+CG-0080,Year 3,moderate,never,,multivitamin,6.7,high,recent cold,variable
+CG-0081,Year 1,moderate,never,light,,5.9,moderate,recent cold,high refined carbs
+CG-0081,Year 2,low,unknown,none,,8.3,moderate,unknown,low iron intake
+CG-0081,Year 3,low,unknown,,unknown,6.8,moderate,unknown,balanced
+CG-0082,Year 1,unknown,never,none,protein powder,7.1,moderate,none reported,unknown
+CG-0082,Year 2,low,never,moderate,multivitamin,8.0,moderate,unknown,balanced
+CG-0082,Year 3,unknown,never,light,multivitamin,6.5,moderate,none reported,balanced
+CG-0083,Year 1,moderate,former,none,none,6.9,unknown,unknown,low iron intake
+CG-0083,Year 2,low,unknown,light,multivitamin,6.0,low,none reported,balanced
+CG-0083,Year 3,moderate,unknown,none,,9.3,moderate,unknown,variable
+CG-0084,Year 1,high,None,moderate,none,5.5,moderate,recent cold,unknown
+CG-0084,Year 2,unknown,,light,none,6.4,moderate,none reported,balanced
+CG-0084,Year 3,low,None,moderate,multivitamin,5.9,low,none reported,low iron intake
+CG-0085,Year 1,low,former,none,protein powder,8.1,moderate,recent GI illness,balanced
+CG-0085,Year 2,moderate,former,light,none,8.8,high,unknown,unknown
+CG-0085,Year 3,moderate,never,none,protein powder,7.8,moderate,none reported,variable
+CG-0086,Year 1,moderate,never,light,protein powder,6.5,high,none reported,balanced
+CG-0086,Year 2,low,unknown,moderate,protein powder,6.1,moderate,unknown,variable
+CG-0086,Year 3,moderate,never,light,multivitamin,5.0,unknown,none reported,balanced
+CG-0087,Year 1,moderate,current,light,none,7.1,moderate,recent cold,balanced
+CG-0087,Year 2,unknown,never,light,multivitamin,6.8,low,recent cold,balanced
+CG-0087,Year 3,high,never,light,,8.1,moderate,none reported,variable
+CG-0088,Year 1,high,never,light,none,6.9,high,recent cold,balanced
+CG-0088,Year 2,moderate,never,none,none,8.6,moderate,recent cold,balanced
+CG-0088,Year 3,high,,moderate,none,7.3,moderate,none reported,unknown
+CG-0089,Year 1,high,never,moderate,unknown,6.1,low,recent cold,variable
+CG-0089,Year 2,low,former,moderate,unknown,6.1,unknown,recent cold,balanced
+CG-0089,Year 3,high,current,none,multivitamin,7.0,unknown,none reported,low iron intake
+CG-0090,Year 1,low,unknown,light,herbal supplement,6.0,high,none reported,variable
+CG-0090,Year 2,low,never,moderate,herbal supplement,6.3,moderate,recent GI illness,balanced
+CG-0090,Year 3,moderate,never,none,none,6.5,moderate,none reported,variable
+CG-0091,Year 1,moderate,None,light,,6.3,low,none reported,low iron intake
+CG-0091,Year 2,low,unknown,moderate,none,7.5,moderate,none reported,balanced
+CG-0091,Year 3,low,,none,protein powder,6.1,low,recent cold,balanced
+CG-0092,Year 1,moderate,never,none,none,6.9,high,none reported,unknown
+CG-0092,Year 2,moderate,current,light,none,7.4,moderate,unknown,low iron intake
+CG-0092,Year 3,moderate,never,light,protein powder,6.2,moderate,none reported,low iron intake
+CG-0093,Year 1,low,former,light,multivitamin,6.0,low,recent cold,low iron intake
+CG-0093,Year 2,moderate,current,none,none,8.9,moderate,recent GI illness,unknown
+CG-0093,Year 3,low,former,none,multivitamin,7.9,moderate,recent cold,low iron intake
+CG-0094,Year 1,moderate,never,unknown,multivitamin,7.6,low,unknown,balanced
+CG-0094,Year 2,low,never,none,herbal supplement,5.9,high,unknown,balanced
+CG-0094,Year 3,high,current,moderate,none,4.8,moderate,none reported,balanced
+CG-0095,Year 1,unknown,unknown,none,herbal supplement,6.6,moderate,none reported,variable
+CG-0095,Year 2,moderate,current,light,multivitamin,8.4,high,recent cold,balanced
+CG-0095,Year 3,low,never,light,protein powder,7.6,unknown,recent cold,low iron intake
+CG-0096,Year 1,high,never,light,none,7.6,high,none reported,balanced
+CG-0096,Year 2,high,,none,protein powder,6.4,moderate,none reported,unknown
+CG-0096,Year 3,high,never,light,none,6.2,moderate,none reported,variable
+CG-0097,Year 1,moderate,never,none,none,6.4,low,none reported,low iron intake
+CG-0097,Year 2,moderate,current,unknown,unknown,7.6,low,none reported,variable
+CG-0097,Year 3,moderate,never,moderate,multivitamin,8.0,moderate,none reported,low iron intake
+CG-0098,Year 1,moderate,never,light,none,7.7,high,unknown,unknown
+CG-0098,Year 2,moderate,former,light,multivitamin,7.3,unknown,unknown,variable
+CG-0098,Year 3,moderate,unknown,moderate,herbal supplement,7.1,low,none reported,high refined carbs
+CG-0099,Year 1,moderate,,light,none,6.6,moderate,none reported,balanced
+CG-0099,Year 2,low,missing,light,unknown,6.5,low,recent cold,high refined carbs
+CG-0099,Year 3,low,unknown,light,unknown,7.6,high,unknown,high refined carbs
+CG-0100,Year 1,moderate,never,heavy,multivitamin,4.8,low,none reported,high refined carbs
+CG-0100,Year 2,unknown,never,unknown,none,7.2,high,none reported,unknown
+CG-0100,Year 3,moderate,former,light,herbal supplement,6.4,low,unknown,low iron intake
+CG-0101,Year 1,high,never,light,,7.8,unknown,none reported,low iron intake
+CG-0101,Year 2,low,never,light,multivitamin,7.1,unknown,none reported,unknown
+CG-0101,Year 3,low,never,light,herbal supplement,6.7,moderate,none reported,balanced
+CG-0102,Year 1,moderate,never,none,none,7.5,high,none reported,balanced
+CG-0102,Year 2,low,former,heavy,protein powder,9.5,moderate,none reported,high refined carbs
+CG-0102,Year 3,high,former,light,protein powder,7.3,high,unknown,balanced
+CG-0103,Year 1,high,never,none,unknown,6.9,low,none reported,high refined carbs
+CG-0103,Year 2,low,never,none,herbal supplement,8.0,moderate,recent cold,variable
+CG-0103,Year 3,moderate,never,light,protein powder,5.7,moderate,unknown,high refined carbs
+CG-0104,Year 1,moderate,former,light,protein powder,6.6,high,recent cold,variable
+CG-0104,Year 2,high,never,moderate,herbal supplement,7.2,moderate,none reported,balanced
+CG-0104,Year 3,low,never,heavy,none,7.2,high,none reported,balanced
+CG-0105,Year 1,moderate,current,unknown,unknown,6.5,moderate,none reported,balanced
+CG-0105,Year 2,moderate,never,light,multivitamin,5.0,moderate,none reported,low iron intake
+CG-0105,Year 3,low,unknown,moderate,none,5.1,moderate,none reported,balanced
+CG-0106,Year 1,high,never,none,none,7.8,moderate,none reported,high refined carbs
+CG-0106,Year 2,high,never,moderate,none,6.7,moderate,none reported,high refined carbs
+CG-0106,Year 3,low,,none,unknown,5.4,moderate,none reported,variable
+CG-0107,Year 1,high,never,moderate,none,6.0,high,none reported,balanced
+CG-0107,Year 2,moderate,never,light,protein powder,7.3,moderate,none reported,variable
+CG-0107,Year 3,moderate,never,none,none,5.8,moderate,none reported,variable
+CG-0108,Year 1,moderate,former,moderate,none,6.5,low,recent cold,balanced
+CG-0108,Year 2,moderate,never,light,multivitamin,5.6,moderate,none reported,high refined carbs
+CG-0108,Year 3,moderate,never,none,none,5.7,high,none reported,high refined carbs
+CG-0109,Year 1,moderate,current,moderate,none,9.0,low,none reported,high refined carbs
+CG-0109,Year 2,unknown,never,unknown,multivitamin,6.0,moderate,none reported,balanced
+CG-0109,Year 3,high,never,moderate,,8.0,high,none reported,variable
+CG-0110,Year 1,high,never,light,protein powder,5.8,low,none reported,variable
+CG-0110,Year 2,moderate,former,moderate,protein powder,6.4,low,none reported,balanced
+CG-0110,Year 3,moderate,never,light,herbal supplement,8.3,high,none reported,variable
+CG-0111,Year 1,low,current,light,none,7.0,high,,variable
+CG-0111,Year 2,high,former,none,multivitamin,7.1,low,unknown,high refined carbs
+CG-0111,Year 3,low,unknown,none,none,6.4,high,,unknown
+CG-0112,Year 1,moderate,current,light,none,5.4,unknown,recent GI illness,variable
+CG-0112,Year 2,unknown,former,light,none,6.5,moderate,none reported,variable
+CG-0112,Year 3,moderate,unknown,light,protein powder,6.7,moderate,unknown,low iron intake
+CG-0113,Year 1,moderate,never,moderate,protein powder,8.2,low,none reported,balanced
+CG-0113,Year 2,low,never,none,multivitamin,6.7,high,none reported,balanced
+CG-0113,Year 3,low,never,light,none,6.1,unknown,none reported,variable
+CG-0114,Year 1,moderate,current,,none,5.5,high,none reported,balanced
+CG-0114,Year 2,moderate,current,moderate,none,6.1,low,none reported,variable
+CG-0114,Year 3,moderate,never,unknown,none,6.2,moderate,recent GI illness,balanced
+CG-0115,Year 1,moderate,unknown,light,protein powder,6.0,high,none reported,balanced
+CG-0115,Year 2,low,never,unknown,protein powder,7.1,low,none reported,variable
+CG-0115,Year 3,moderate,never,none,protein powder,6.3,moderate,recent cold,balanced
+CG-0116,Year 1,moderate,unknown,none,unknown,5.3,high,unknown,balanced
+CG-0116,Year 2,low,never,light,protein powder,7.7,high,none reported,unknown
+CG-0116,Year 3,moderate,never,heavy,protein powder,6.7,low,recent cold,variable
+CG-0117,Year 1,moderate,never,,unknown,6.2,moderate,none reported,balanced
+CG-0117,Year 2,moderate,never,light,protein powder,7.7,low,none reported,high refined carbs
+CG-0117,Year 3,high,former,none,none,7.1,moderate,none reported,variable
+CG-0118,Year 1,low,never,none,unknown,6.0,low,unknown,low iron intake
+CG-0118,Year 2,high,,moderate,multivitamin,5.9,moderate,none reported,unknown
+CG-0118,Year 3,low,current,light,none,7.5,moderate,unknown,balanced
+CG-0119,Year 1,low,unknown,heavy,multivitamin,5.7,low,recent cold,high refined carbs
+CG-0119,Year 2,unknown,former,light,multivitamin,8.1,low,none reported,variable
+CG-0119,Year 3,unknown,current,light,none,6.1,low,none reported,variable
+CG-0120,Year 1,moderate,unknown,none,herbal supplement,6.9,low,,balanced
+CG-0120,Year 2,low,never,none,unknown,6.6,unknown,none reported,high refined carbs
+CG-0120,Year 3,unknown,never,none,none,7.1,unknown,none reported,balanced
+CG-0121,Year 1,moderate,,moderate,multivitamin,8.3,low,unknown,balanced
+CG-0121,Year 2,low,unknown,moderate,none,6.1,moderate,none reported,high refined carbs
+CG-0121,Year 3,low,never,light,multivitamin,6.6,high,none reported,high refined carbs
+CG-0122,Year 1,low,never,light,unknown,5.5,moderate,none reported,unknown
+CG-0122,Year 2,low,unknown,light,unknown,6.3,high,recent cold,variable
+CG-0122,Year 3,unknown,never,light,multivitamin,5.9,low,unknown,balanced
+CG-0123,Year 1,high,current,none,herbal supplement,7.2,high,none reported,balanced
+CG-0123,Year 2,low,current,none,none,6.7,moderate,none reported,variable
+CG-0123,Year 3,high,never,moderate,herbal supplement,7.4,low,,balanced
+CG-0124,Year 1,low,unknown,,protein powder,8.2,low,none reported,balanced
+CG-0124,Year 2,low,never,,unknown,7.0,low,none reported,balanced
+CG-0124,Year 3,moderate,,heavy,unknown,7.5,moderate,none reported,high refined carbs
+CG-0125,Year 1,low,former,light,,7.7,high,recent cold,variable
+CG-0125,Year 2,moderate,never,unknown,none,4.9,moderate,recent GI illness,low iron intake
+CG-0125,Year 3,moderate,never,light,herbal supplement,6.6,moderate,none reported,low iron intake
+CG-0126,Year 1,low,,none,protein powder,7.1,low,unknown,unknown
+CG-0126,Year 2,moderate,never,unknown,herbal supplement,7.5,high,none reported,balanced
+CG-0126,Year 3,low,,none,none,6.1,high,none reported,variable
+CG-0127,Year 1,moderate,never,moderate,herbal supplement,6.7,high,unknown,high refined carbs
+CG-0127,Year 2,moderate,former,light,multivitamin,5.9,low,unknown,variable
+CG-0127,Year 3,moderate,never,none,none,6.0,low,none reported,variable
+CG-0128,Year 1,moderate,never,light,none,7.5,high,none reported,balanced
+CG-0128,Year 2,moderate,unknown,moderate,none,7.0,unknown,recent cold,variable
+CG-0128,Year 3,high,unknown,unknown,none,5.3,low,unknown,balanced
+CG-0129,Year 1,moderate,never,light,herbal supplement,7.7,high,recent GI illness,low iron intake
+CG-0129,Year 2,high,former,light,none,6.4,moderate,none reported,unknown
+CG-0129,Year 3,low,never,,unknown,5.5,moderate,none reported,balanced
+CG-0130,Year 1,low,never,moderate,protein powder,8.1,low,unknown,variable
+CG-0130,Year 2,moderate,former,none,none,6.7,low,recent cold,unknown
+CG-0130,Year 3,low,never,light,none,7.4,moderate,unknown,balanced
+CG-0131,Year 1,moderate,unknown,light,multivitamin,6.3,moderate,recent cold,low iron intake
+CG-0131,Year 2,low,never,none,herbal supplement,7.9,moderate,none reported,balanced
+CG-0131,Year 3,high,never,moderate,unknown,6.8,moderate,recent cold,balanced
+CG-0132,Year 1,high,never,light,unknown,7.3,low,none reported,unknown
+CG-0132,Year 2,low,,moderate,,6.4,moderate,none reported,low iron intake
+CG-0132,Year 3,low,unknown,moderate,herbal supplement,7.2,low,none reported,high refined carbs
+CG-0133,Year 1,moderate,former,light,multivitamin,7.0,moderate,none reported,unknown
+CG-0133,Year 2,low,never,,none,5.8,moderate,none reported,balanced
+CG-0133,Year 3,moderate,former,unknown,multivitamin,7.1,moderate,none reported,variable
+CG-0134,Year 1,unknown,unknown,moderate,multivitamin,9.3,moderate,none reported,low iron intake
+CG-0134,Year 2,high,former,light,none,7.6,moderate,none reported,balanced
+CG-0134,Year 3,high,never,none,none,7.4,moderate,recent cold,balanced
+CG-0135,Year 1,moderate,,moderate,multivitamin,7.8,moderate,none reported,high refined carbs
+CG-0135,Year 2,moderate,former,light,none,7.2,moderate,none reported,unknown
+CG-0135,Year 3,low,former,unknown,protein powder,6.8,moderate,unknown,high refined carbs
+CG-0136,Year 1,low,never,,unknown,6.4,moderate,none reported,unknown
+CG-0136,Year 2,unknown,former,none,none,5.0,unknown,none reported,variable
+CG-0136,Year 3,moderate,never,none,multivitamin,7.1,moderate,none reported,high refined carbs
+CG-0137,Year 1,high,never,none,none,5.9,high,none reported,balanced
+CG-0137,Year 2,moderate,never,unknown,unknown,5.4,moderate,none reported,balanced
+CG-0137,Year 3,moderate,never,none,multivitamin,7.9,high,none reported,low iron intake
+CG-0138,Year 1,high,former,light,none,6.1,moderate,none reported,balanced
+CG-0138,Year 2,moderate,,light,multivitamin,7.8,low,recent GI illness,low iron intake
+CG-0138,Year 3,moderate,never,light,none,6.7,moderate,none reported,balanced
+CG-0139,Year 1,high,never,none,herbal supplement,6.3,unknown,,variable
+CG-0139,Year 2,moderate,current,light,none,7.0,unknown,none reported,balanced
+CG-0139,Year 3,unknown,former,light,multivitamin,5.2,high,unknown,variable
+CG-0140,Year 1,high,unknown,heavy,protein powder,5.6,low,none reported,variable
+CG-0140,Year 2,high,never,moderate,multivitamin,6.4,moderate,recent cold,variable
+CG-0140,Year 3,moderate,former,,unknown,7.0,moderate,recent cold,variable
+CG-0141,Year 1,high,never,moderate,multivitamin,8.4,low,none reported,low iron intake
+CG-0141,Year 2,low,former,none,none,7.0,low,none reported,variable
+CG-0141,Year 3,low,never,none,herbal supplement,5.9,low,recent cold,balanced
+CG-0142,Year 1,high,current,light,herbal supplement,6.5,low,unknown,balanced
+CG-0142,Year 2,moderate,unknown,none,multivitamin,7.1,moderate,none reported,balanced
+CG-0142,Year 3,moderate,never,none,herbal supplement,7.8,low,recent cold,unknown
+CG-0143,Year 1,moderate,former,none,none,6.6,unknown,none reported,balanced
+CG-0143,Year 2,moderate,never,none,none,5.9,high,none reported,balanced
+CG-0143,Year 3,high,never,none,none,6.8,unknown,recent cold,balanced
+CG-0144,Year 1,low,former,moderate,unknown,4.7,moderate,none reported,balanced
+CG-0144,Year 2,unknown,never,moderate,unknown,6.8,low,recent cold,unknown
+CG-0144,Year 3,moderate,never,light,none,7.0,low,recent cold,low iron intake
+CG-0145,Year 1,moderate,unknown,unknown,none,7.6,low,none reported,balanced
+CG-0145,Year 2,moderate,former,light,unknown,9.1,low,none reported,unknown
+CG-0145,Year 3,low,unknown,none,none,7.8,low,unknown,balanced
+CG-0146,Year 1,low,current,none,none,6.9,unknown,none reported,low iron intake
+CG-0146,Year 2,moderate,never,none,none,7.5,high,none reported,low iron intake
+CG-0146,Year 3,moderate,never,moderate,protein powder,5.7,low,recent cold,low iron intake
+CG-0147,Year 1,low,current,none,,4.4,low,,variable
+CG-0147,Year 2,low,never,moderate,multivitamin,6.6,moderate,recent cold,low iron intake
+CG-0147,Year 3,moderate,unknown,moderate,unknown,7.6,moderate,none reported,high refined carbs
+CG-0148,Year 1,moderate,unknown,unknown,herbal supplement,6.8,unknown,none reported,low iron intake
+CG-0148,Year 2,low,never,heavy,none,6.5,low,none reported,high refined carbs
+CG-0148,Year 3,low,never,unknown,unknown,6.7,unknown,none reported,balanced
+CG-0149,Year 1,low,never,light,herbal supplement,7.5,moderate,recent cold,unknown
+CG-0149,Year 2,moderate,never,none,none,6.2,moderate,none reported,variable
+CG-0149,Year 3,moderate,never,none,herbal supplement,6.5,moderate,none reported,variable
+CG-0150,Year 1,high,unknown,light,unknown,7.2,moderate,recent GI illness,variable
+CG-0150,Year 2,moderate,never,light,protein powder,7.7,moderate,recent cold,low iron intake
+CG-0150,Year 3,low,unknown,moderate,none,7.0,low,none reported,balanced
+CG-0151,Year 1,moderate,current,none,,9.4,moderate,none reported,balanced
+CG-0151,Year 2,low,never,light,none,8.6,moderate,none reported,high refined carbs
+CG-0151,Year 3,moderate,unknown,,none,7.8,low,unknown,balanced
+CG-0152,Year 1,low,,unknown,multivitamin,8.1,high,unknown,balanced
+CG-0152,Year 2,moderate,never,,none,5.6,low,none reported,balanced
+CG-0152,Year 3,moderate,never,,none,7.0,low,none reported,unknown
+CG-0153,Year 1,low,former,light,unknown,6.8,moderate,none reported,balanced
+CG-0153,Year 2,low,current,light,,6.5,unknown,recent cold,variable
+CG-0153,Year 3,low,never,light,missing,6.2,moderate,none reported,balanced
+CG-0154,Year 1,moderate,current,none,None,7.7,unknown,none reported,balanced
+CG-0154,Year 2,moderate,never,moderate,None,7.7,high,none reported,variable
+CG-0154,Year 3,low,never,none,,5.7,unknown,unknown,balanced
+CG-0155,Year 1,moderate,former,unknown,unknown,8.2,low,none reported,balanced
+CG-0155,Year 2,unknown,never,light,,5.8,unknown,,balanced
+CG-0155,Year 3,moderate,current,none,herbal supplement,8.1,moderate,unknown,variable
+CG-0156,Year 1,moderate,never,unknown,none,5.3,high,none reported,low iron intake
+CG-0156,Year 2,high,current,light,none,6.1,moderate,none reported,variable
+CG-0156,Year 3,moderate,unknown,none,unknown,6.5,high,recent cold,balanced
+CG-0157,Year 1,moderate,never,none,none,6.6,unknown,unknown,high refined carbs
+CG-0157,Year 2,moderate,never,none,herbal supplement,8.1,low,none reported,unknown
+CG-0157,Year 3,moderate,former,light,multivitamin,5.7,low,none reported,variable
+CG-0158,Year 1,moderate,never,none,multivitamin,5.8,high,recent cold,balanced
+CG-0158,Year 2,low,former,light,none,5.9,moderate,none reported,low iron intake
+CG-0158,Year 3,moderate,former,light,none,6.6,high,none reported,variable
+CG-0159,Year 1,low,unknown,,none,7.0,high,none reported,balanced
+CG-0159,Year 2,moderate,never,,protein powder,7.1,moderate,recent cold,variable
+CG-0159,Year 3,high,never,None,multivitamin,5.5,moderate,none reported,unknown
+CG-0160,Year 1,high,current,unknown,,6.6,low,none reported,balanced
+CG-0160,Year 2,moderate,,,missing,8.3,moderate,recent cold,balanced
+CG-0160,Year 3,moderate,current,,,6.9,moderate,none reported,unknown
+CG-0161,Year 1,high,never,none,none,5.5,moderate,recent cold,low iron intake
+CG-0161,Year 2,moderate,never,light,none,6.8,unknown,,unknown
+CG-0161,Year 3,moderate,former,none,none,6.6,moderate,unknown,balanced
+CG-0162,Year 1,moderate,former,unknown,none,6.3,moderate,recent GI illness,variable
+CG-0162,Year 2,moderate,never,,unknown,7.2,low,none reported,variable
+CG-0162,Year 3,moderate,never,,none,6.9,unknown,none reported,variable
+CG-0163,Year 1,moderate,former,,protein powder,6.5,moderate,recent cold,unknown
+CG-0163,Year 2,moderate,never,missing,unknown,7.7,low,unknown,balanced
+CG-0163,Year 3,moderate,never,,protein powder,5.6,unknown,none reported,low iron intake
+CG-0164,Year 1,low,current,light,herbal supplement,8.2,unknown,none reported,high refined carbs
+CG-0164,Year 2,moderate,never,unknown,herbal supplement,6.1,moderate,unknown,low iron intake
+CG-0164,Year 3,moderate,never,light,protein powder,6.3,unknown,none reported,variable
+CG-0165,Year 1,high,never,light,missing,5.5,moderate,,balanced
+CG-0165,Year 2,unknown,never,none,unknown,5.8,low,none reported,high refined carbs
+CG-0165,Year 3,low,unknown,unknown,missing,5.0,moderate,none reported,balanced
+CG-0166,Year 1,unknown,former,heavy,missing,6.2,low,none reported,variable
+CG-0166,Year 2,unknown,never,,missing,4.9,high,none reported,high refined carbs
+CG-0166,Year 3,low,former,light,None,6.3,unknown,none reported,low iron intake
+CG-0167,Year 1,moderate,current,unknown,herbal supplement,6.2,low,none reported,balanced
+CG-0167,Year 2,low,current,none,none,6.2,moderate,recent cold,high refined carbs
+CG-0167,Year 3,low,former,light,protein powder,7.0,low,none reported,balanced
+CG-0168,Year 1,low,former,moderate,,6.9,moderate,recent cold,high refined carbs
+CG-0168,Year 2,moderate,,none,unknown,7.1,moderate,none reported,high refined carbs
+CG-0168,Year 3,low,unknown,none,missing,8.0,moderate,unknown,balanced
+CG-0169,Year 1,moderate,former,none,None,8.4,moderate,unknown,unknown
+CG-0169,Year 2,moderate,never,unknown,None,6.1,moderate,none reported,variable
+CG-0169,Year 3,low,never,none,unknown,6.3,low,recent cold,variable
+CG-0170,Year 1,low,current,none,None,7.0,moderate,recent cold,unknown
+CG-0170,Year 2,low,never,light,,6.3,moderate,none reported,variable
+CG-0170,Year 3,high,never,light,,6.2,high,none reported,variable
+CG-0171,Year 1,high,never,none,None,3.5,low,recent GI illness,balanced
+CG-0171,Year 2,low,never,light,,5.8,low,unknown,balanced
+CG-0171,Year 3,moderate,never,light,,6.1,low,recent GI illness,balanced
+CG-0172,Year 1,moderate,unknown,heavy,missing,7.9,low,none reported,balanced
+CG-0172,Year 2,low,unknown,light,None,8.8,moderate,none reported,high refined carbs
+CG-0172,Year 3,low,former,none,unknown,7.7,moderate,unknown,low iron intake
+CG-0173,Year 1,high,never,none,unknown,6.7,high,none reported,variable
+CG-0173,Year 2,moderate,never,unknown,none,8.0,moderate,recent cold,balanced
+CG-0173,Year 3,unknown,former,light,protein powder,7.5,moderate,recent GI illness,balanced
+CG-0174,Year 1,unknown,never,,multivitamin,7.4,moderate,recent GI illness,variable
+CG-0174,Year 2,moderate,never,None,,5.5,low,unknown,low iron intake
+CG-0174,Year 3,low,never,,protein powder,7.1,moderate,none reported,balanced
+CG-0175,Year 1,low,never,moderate,unknown,8.4,moderate,none reported,balanced
+CG-0175,Year 2,moderate,never,moderate,,5.7,low,,high refined carbs
+CG-0175,Year 3,low,former,light,missing,4.6,moderate,none reported,variable
+CG-0176,Year 1,moderate,never,unknown,herbal supplement,9.2,high,,variable
+CG-0176,Year 2,low,never,None,protein powder,6.9,low,none reported,high refined carbs
+CG-0176,Year 3,moderate,current,None,none,7.0,unknown,recent GI illness,balanced
+CG-0177,Year 1,moderate,former,light,unknown,7.9,low,none reported,low iron intake
+CG-0177,Year 2,low,unknown,,,7.7,unknown,none reported,balanced
+CG-0177,Year 3,low,never,none,missing,7.9,high,recent GI illness,variable
+CG-0178,Year 1,high,former,light,None,5.7,high,none reported,high refined carbs
+CG-0178,Year 2,high,current,light,,8.2,low,recent cold,balanced
+CG-0178,Year 3,moderate,current,moderate,unknown,5.4,moderate,unknown,variable
+CG-0179,Year 1,low,unknown,light,unknown,6.0,unknown,none reported,variable
+CG-0179,Year 2,high,never,moderate,protein powder,8.4,unknown,none reported,high refined carbs
+CG-0179,Year 3,moderate,never,none,protein powder,7.4,moderate,unknown,variable
+CG-0180,Year 1,low,never,unknown,none,6.8,low,recent cold,balanced
+CG-0180,Year 2,moderate,current,unknown,unknown,6.1,moderate,recent cold,variable
+CG-0180,Year 3,low,never,light,none,7.9,high,recent cold,balanced
+CG-0181,Year 1,unknown,never,light,missing,5.9,low,none reported,balanced
+CG-0181,Year 2,moderate,never,heavy,,4.8,moderate,none reported,low iron intake
+CG-0181,Year 3,moderate,unknown,light,,8.2,moderate,none reported,balanced
+CG-0182,Year 1,unknown,never,missing,unknown,6.8,high,none reported,variable
+CG-0182,Year 2,moderate,current,missing,missing,6.7,high,none reported,unknown
+CG-0182,Year 3,moderate,current,missing,None,8.2,moderate,,balanced
+CG-0183,Year 1,high,former,,unknown,7.7,high,none reported,unknown
+CG-0183,Year 2,low,never,light,None,7.0,unknown,none reported,balanced
+CG-0183,Year 3,low,never,none,,6.6,low,none reported,balanced
+CG-0184,Year 1,moderate,current,light,None,5.2,high,none reported,balanced
+CG-0184,Year 2,high,never,none,None,4.5,moderate,recent cold,variable
+CG-0184,Year 3,low,former,none,unknown,6.5,high,unknown,variable
+CG-0185,Year 1,moderate,never,heavy,,6.0,high,recent GI illness,balanced
+CG-0185,Year 2,low,former,heavy,missing,7.1,moderate,unknown,balanced
+CG-0185,Year 3,low,never,light,unknown,5.7,moderate,recent cold,unknown
+CG-0186,Year 1,low,former,moderate,multivitamin,7.9,moderate,none reported,unknown
+CG-0186,Year 2,moderate,never,none,none,5.7,unknown,recent cold,high refined carbs
+CG-0186,Year 3,moderate,current,none,herbal supplement,5.6,low,none reported,balanced
+CG-0187,Year 1,moderate,current,,none,6.4,moderate,none reported,variable
+CG-0187,Year 2,low,never,none,none,7.7,moderate,none reported,balanced
+CG-0187,Year 3,unknown,former,unknown,unknown,8.4,moderate,none reported,balanced
+CG-0188,Year 1,moderate,never,none,missing,7.1,moderate,none reported,high refined carbs
+CG-0188,Year 2,low,,heavy,missing,7.0,moderate,none reported,balanced
+CG-0188,Year 3,moderate,current,none,missing,8.1,moderate,none reported,variable
+CG-0189,Year 1,moderate,never,light,None,7.1,moderate,recent cold,unknown
+CG-0189,Year 2,moderate,unknown,light,missing,7.7,high,none reported,unknown
+CG-0189,Year 3,moderate,never,heavy,missing,5.9,moderate,recent cold,low iron intake
+CG-0190,Year 1,high,unknown,moderate,multivitamin,6.0,unknown,none reported,variable
+CG-0190,Year 2,low,current,moderate,none,5.9,low,unknown,high refined carbs
+CG-0190,Year 3,low,never,none,multivitamin,6.3,moderate,none reported,balanced
+CG-0191,Year 1,low,former,none,,6.0,moderate,none reported,high refined carbs
+CG-0191,Year 2,high,never,none,,7.7,low,unknown,variable
+CG-0191,Year 3,low,former,moderate,missing,6.0,low,none reported,high refined carbs
+CG-0192,Year 1,moderate,former,None,unknown,5.6,moderate,none reported,variable
+CG-0192,Year 2,moderate,never,None,none,7.9,moderate,recent GI illness,variable
+CG-0192,Year 3,moderate,unknown,unknown,multivitamin,7.9,moderate,none reported,variable
+CG-0193,Year 1,low,former,,unknown,8.0,low,none reported,balanced
+CG-0193,Year 2,unknown,never,missing,none,9.1,unknown,recent cold,balanced
+CG-0193,Year 3,moderate,current,,multivitamin,7.6,unknown,none reported,balanced
+CG-0194,Year 1,high,unknown,light,unknown,6.1,low,recent cold,balanced
+CG-0194,Year 2,high,never,light,none,7.9,unknown,recent GI illness,high refined carbs
+CG-0194,Year 3,low,former,unknown,none,5.1,high,,unknown
+CG-0195,Year 1,unknown,unknown,unknown,unknown,6.9,low,none reported,balanced
+CG-0195,Year 2,moderate,never,none,None,6.6,moderate,none reported,variable
+CG-0195,Year 3,moderate,never,none,None,7.4,low,none reported,variable
+CG-0196,Year 1,low,never,none,multivitamin,7.1,high,none reported,high refined carbs
+CG-0196,Year 2,low,never,none,none,6.3,low,none reported,high refined carbs
+CG-0196,Year 3,low,current,moderate,multivitamin,7.4,unknown,none reported,low iron intake
+CG-0197,Year 1,moderate,never,none,herbal supplement,5.1,moderate,recent cold,low iron intake
+CG-0197,Year 2,low,never,,,7.4,low,none reported,balanced
+CG-0197,Year 3,moderate,never,light,protein powder,4.5,low,none reported,unknown
+CG-0198,Year 1,moderate,current,unknown,protein powder,6.5,moderate,none reported,balanced
+CG-0198,Year 2,high,never,none,,3.8,high,none reported,balanced
+CG-0198,Year 3,moderate,current,none,none,7.2,high,recent cold,unknown
+CG-0199,Year 1,low,never,moderate,protein powder,7.7,moderate,none reported,variable
+CG-0199,Year 2,low,current,none,multivitamin,7.1,low,unknown,unknown
+CG-0199,Year 3,low,never,none,protein powder,5.2,moderate,none reported,high refined carbs
+CG-0200,Year 1,high,former,unknown,multivitamin,8.0,moderate,none reported,high refined carbs
+CG-0200,Year 2,low,unknown,missing,protein powder,9.0,moderate,unknown,high refined carbs
+CG-0200,Year 3,moderate,never,,multivitamin,8.5,low,none reported,high refined carbs
+CG-0201,Year 1,low,never,light,multivitamin,6.8,moderate,none reported,high refined carbs
+CG-0201,Year 2,moderate,never,light,none,7.5,moderate,none reported,balanced
+CG-0201,Year 3,low,never,none,none,7.8,high,none reported,unknown
+CG-0202,Year 1,unknown,never,light,none,7.0,moderate,none reported,balanced
+CG-0202,Year 2,moderate,current,none,unknown,6.6,low,none reported,balanced
+CG-0202,Year 3,high,unknown,light,none,6.1,high,none reported,high refined carbs
+CG-0203,Year 1,moderate,never,unknown,none,8.1,moderate,,balanced
+CG-0203,Year 2,unknown,never,moderate,protein powder,6.7,moderate,none reported,balanced
+CG-0203,Year 3,low,never,moderate,multivitamin,7.2,low,recent GI illness,variable
+CG-0204,Year 1,moderate,unknown,none,none,7.0,low,none reported,high refined carbs
+CG-0204,Year 2,moderate,,light,none,6.8,moderate,none reported,variable
+CG-0204,Year 3,low,former,none,none,7.1,unknown,none reported,high refined carbs
+CG-0205,Year 1,low,never,heavy,none,6.0,moderate,none reported,balanced
+CG-0205,Year 2,moderate,never,,none,7.6,moderate,recent GI illness,high refined carbs
+CG-0205,Year 3,high,never,moderate,,8.4,high,none reported,variable
+CG-0206,Year 1,low,never,none,herbal supplement,3.5,moderate,none reported,balanced
+CG-0206,Year 2,moderate,never,light,multivitamin,8.1,low,recent cold,unknown
+CG-0206,Year 3,moderate,unknown,moderate,none,7.4,high,recent cold,balanced
+CG-0207,Year 1,high,current,light,herbal supplement,5.7,unknown,recent cold,balanced
+CG-0207,Year 2,low,never,light,protein powder,6.1,high,recent cold,variable
+CG-0207,Year 3,low,current,light,protein powder,8.0,unknown,none reported,variable
+CG-0208,Year 1,low,former,light,herbal supplement,7.2,low,none reported,variable
+CG-0208,Year 2,moderate,unknown,none,none,6.8,low,none reported,variable
+CG-0208,Year 3,moderate,unknown,none,multivitamin,8.8,low,none reported,unknown
+CG-0209,Year 1,high,unknown,moderate,herbal supplement,7.0,moderate,recent cold,variable
+CG-0209,Year 2,low,never,moderate,protein powder,5.3,moderate,none reported,variable
+CG-0209,Year 3,moderate,unknown,,herbal supplement,6.1,high,none reported,balanced
+CG-0210,Year 1,high,never,light,protein powder,5.5,low,none reported,high refined carbs
+CG-0210,Year 2,moderate,current,light,multivitamin,5.9,low,none reported,balanced
+CG-0210,Year 3,moderate,never,,multivitamin,5.8,high,unknown,variable
+CG-0211,Year 1,low,never,light,none,5.2,high,none reported,balanced
+CG-0211,Year 2,moderate,never,none,unknown,7.3,moderate,none reported,balanced
+CG-0211,Year 3,moderate,never,moderate,multivitamin,5.2,moderate,none reported,high refined carbs
+CG-0212,Year 1,low,never,none,multivitamin,6.7,high,recent cold,balanced
+CG-0212,Year 2,moderate,never,moderate,unknown,5.9,unknown,recent cold,balanced
+CG-0212,Year 3,moderate,former,none,multivitamin,5.4,high,none reported,balanced
+CG-0213,Year 1,low,,none,none,6.1,low,unknown,balanced
+CG-0213,Year 2,low,former,none,none,8.1,high,recent cold,balanced
+CG-0213,Year 3,low,current,none,herbal supplement,5.5,high,none reported,balanced
+CG-0214,Year 1,moderate,former,moderate,multivitamin,7.0,moderate,unknown,unknown
+CG-0214,Year 2,moderate,unknown,none,unknown,8.0,low,none reported,balanced
+CG-0214,Year 3,moderate,never,,herbal supplement,7.4,moderate,none reported,high refined carbs
+CG-0215,Year 1,moderate,never,light,multivitamin,5.3,low,recent cold,high refined carbs
+CG-0215,Year 2,high,,none,none,6.5,low,none reported,variable
+CG-0215,Year 3,low,former,light,,5.4,unknown,none reported,balanced
+CG-0216,Year 1,moderate,,moderate,protein powder,6.0,moderate,recent cold,balanced
+CG-0216,Year 2,moderate,former,moderate,multivitamin,5.8,moderate,none reported,low iron intake
+CG-0216,Year 3,low,never,none,protein powder,8.5,moderate,none reported,high refined carbs
+CG-0217,Year 1,moderate,unknown,none,herbal supplement,5.6,moderate,recent GI illness,balanced
+CG-0217,Year 2,moderate,former,light,protein powder,6.1,moderate,,high refined carbs
+CG-0217,Year 3,low,former,light,none,7.8,high,none reported,high refined carbs
+CG-0218,Year 1,moderate,never,light,multivitamin,6.0,moderate,unknown,balanced
+CG-0218,Year 2,unknown,never,none,none,6.2,unknown,none reported,balanced
+CG-0218,Year 3,moderate,former,unknown,multivitamin,7.0,moderate,recent cold,balanced
+CG-0219,Year 1,unknown,never,light,none,5.9,moderate,recent cold,balanced
+CG-0219,Year 2,low,former,moderate,protein powder,7.3,high,none reported,balanced
+CG-0219,Year 3,low,never,none,none,7.7,moderate,none reported,variable
+CG-0220,Year 1,moderate,current,moderate,unknown,4.9,low,recent cold,balanced
+CG-0220,Year 2,low,former,none,herbal supplement,7.0,unknown,unknown,balanced
+CG-0220,Year 3,high,never,unknown,multivitamin,7.9,high,none reported,balanced
+CG-0221,Year 1,low,current,heavy,none,6.7,moderate,recent cold,balanced
+CG-0221,Year 2,high,never,light,multivitamin,7.0,moderate,none reported,balanced
+CG-0221,Year 3,low,unknown,light,none,6.2,moderate,recent GI illness,variable
+CG-0222,Year 1,moderate,current,heavy,none,5.2,high,unknown,balanced
+CG-0222,Year 2,unknown,former,none,none,7.5,low,none reported,high refined carbs
+CG-0222,Year 3,moderate,never,none,herbal supplement,5.7,moderate,none reported,high refined carbs
+CG-0223,Year 1,moderate,never,light,none,5.2,unknown,unknown,high refined carbs
+CG-0223,Year 2,unknown,,none,multivitamin,7.1,moderate,unknown,high refined carbs
+CG-0223,Year 3,high,never,heavy,unknown,8.1,moderate,unknown,variable
+CG-0224,Year 1,low,never,none,unknown,5.3,moderate,none reported,variable
+CG-0224,Year 2,high,never,none,herbal supplement,7.9,high,none reported,balanced
+CG-0224,Year 3,low,unknown,moderate,protein powder,5.3,low,,low iron intake
+CG-0225,Year 1,low,former,none,none,4.6,low,recent cold,low iron intake
+CG-0225,Year 2,low,former,light,protein powder,7.5,moderate,none reported,balanced
+CG-0225,Year 3,low,current,light,,6.1,moderate,none reported,balanced
+CG-0226,Year 1,high,never,light,unknown,7.8,low,,balanced
+CG-0226,Year 2,moderate,former,none,multivitamin,9.5,moderate,none reported,variable
+CG-0226,Year 3,moderate,current,moderate,herbal supplement,7.1,moderate,recent cold,unknown
+CG-0227,Year 1,moderate,former,none,unknown,7.3,moderate,recent cold,variable
+CG-0227,Year 2,low,never,light,unknown,7.4,moderate,none reported,variable
+CG-0227,Year 3,high,former,light,none,8.3,moderate,,high refined carbs
+CG-0228,Year 1,high,never,light,none,5.1,moderate,none reported,high refined carbs
+CG-0228,Year 2,low,never,moderate,unknown,7.6,high,none reported,variable
+CG-0228,Year 3,moderate,never,light,none,7.1,low,unknown,balanced
+CG-0229,Year 1,low,never,none,multivitamin,6.0,moderate,recent cold,balanced
+CG-0229,Year 2,moderate,never,light,protein powder,7.5,low,none reported,unknown
+CG-0229,Year 3,moderate,never,light,protein powder,9.2,moderate,none reported,low iron intake
+CG-0230,Year 1,high,never,none,none,6.8,moderate,,variable
+CG-0230,Year 2,moderate,unknown,light,herbal supplement,6.2,moderate,recent cold,high refined carbs
+CG-0230,Year 3,moderate,never,none,unknown,6.4,low,none reported,balanced
+CG-0231,Year 1,moderate,never,light,multivitamin,5.8,moderate,none reported,low iron intake
+CG-0231,Year 2,high,unknown,none,none,5.9,unknown,none reported,variable
+CG-0231,Year 3,high,never,light,multivitamin,6.3,moderate,unknown,balanced
+CG-0232,Year 1,moderate,former,none,multivitamin,7.9,moderate,none reported,balanced
+CG-0232,Year 2,low,never,light,unknown,5.3,moderate,recent GI illness,variable
+CG-0232,Year 3,moderate,never,moderate,protein powder,6.1,low,unknown,low iron intake
+CG-0233,Year 1,low,former,light,protein powder,5.6,unknown,unknown,variable
+CG-0233,Year 2,moderate,never,light,none,7.8,moderate,none reported,low iron intake
+CG-0233,Year 3,unknown,former,unknown,none,7.7,unknown,recent cold,unknown
+CG-0234,Year 1,low,unknown,light,multivitamin,5.1,moderate,unknown,unknown
+CG-0234,Year 2,unknown,never,moderate,none,6.8,low,none reported,high refined carbs
+CG-0234,Year 3,low,unknown,moderate,herbal supplement,7.7,high,none reported,variable
+CG-0235,Year 1,moderate,never,light,unknown,6.4,moderate,unknown,unknown
+CG-0235,Year 2,moderate,never,none,protein powder,7.8,moderate,none reported,variable
+CG-0235,Year 3,low,never,none,unknown,7.9,low,unknown,variable
+CG-0236,Year 1,low,never,light,herbal supplement,5.9,moderate,unknown,variable
+CG-0236,Year 2,low,never,light,,7.5,low,none reported,variable
+CG-0236,Year 3,unknown,never,light,none,6.3,low,recent cold,balanced
+CG-0237,Year 1,moderate,current,unknown,unknown,5.0,moderate,,variable
+CG-0237,Year 2,high,never,none,none,6.9,low,none reported,high refined carbs
+CG-0237,Year 3,unknown,current,light,herbal supplement,7.2,unknown,recent cold,balanced
+CG-0238,Year 1,moderate,never,none,none,6.2,low,none reported,balanced
+CG-0238,Year 2,unknown,never,none,none,6.7,unknown,unknown,high refined carbs
+CG-0238,Year 3,moderate,never,light,,6.8,moderate,,balanced
+CG-0239,Year 1,high,former,none,herbal supplement,6.2,moderate,recent GI illness,variable
+CG-0239,Year 2,low,never,,herbal supplement,5.9,unknown,unknown,unknown
+CG-0239,Year 3,low,never,none,none,8.0,moderate,none reported,variable
+CG-0240,Year 1,low,unknown,unknown,unknown,7.3,high,unknown,high refined carbs
+CG-0240,Year 2,high,never,moderate,none,7.7,low,unknown,variable
+CG-0240,Year 3,unknown,,heavy,herbal supplement,8.3,moderate,recent cold,variable
+CG-0241,Year 1,moderate,current,light,none,6.5,low,unknown,high refined carbs
+CG-0241,Year 2,high,never,unknown,none,5.5,unknown,none reported,variable
+CG-0241,Year 3,moderate,unknown,unknown,protein powder,7.2,moderate,unknown,high refined carbs
+CG-0242,Year 1,high,never,moderate,multivitamin,6.9,high,recent cold,balanced
+CG-0242,Year 2,high,never,light,multivitamin,8.0,moderate,none reported,variable
+CG-0242,Year 3,moderate,current,light,protein powder,8.2,moderate,unknown,variable
+CG-0243,Year 1,moderate,never,moderate,none,7.0,low,none reported,unknown
+CG-0243,Year 2,moderate,former,light,none,6.2,moderate,recent GI illness,balanced
+CG-0243,Year 3,low,never,light,multivitamin,8.0,moderate,,balanced
+CG-0244,Year 1,moderate,former,none,herbal supplement,5.8,low,none reported,balanced
+CG-0244,Year 2,moderate,never,none,protein powder,5.2,unknown,none reported,low iron intake
+CG-0244,Year 3,moderate,never,light,none,8.2,moderate,none reported,variable
+CG-0245,Year 1,low,former,none,multivitamin,5.6,moderate,none reported,variable
+CG-0245,Year 2,low,former,moderate,none,6.5,unknown,none reported,variable
+CG-0245,Year 3,moderate,never,light,protein powder,6.8,moderate,unknown,variable
+CG-0246,Year 1,low,never,none,none,7.6,unknown,unknown,unknown
+CG-0246,Year 2,moderate,never,light,multivitamin,7.6,moderate,recent cold,variable
+CG-0246,Year 3,moderate,never,heavy,multivitamin,7.1,moderate,unknown,balanced
+CG-0247,Year 1,moderate,current,none,none,4.6,moderate,unknown,high refined carbs
+CG-0247,Year 2,moderate,former,,herbal supplement,5.7,unknown,unknown,low iron intake
+CG-0247,Year 3,moderate,never,,unknown,7.0,moderate,none reported,high refined carbs
+CG-0248,Year 1,high,former,none,none,7.7,moderate,recent cold,variable
+CG-0248,Year 2,high,former,heavy,unknown,6.0,moderate,none reported,balanced
+CG-0248,Year 3,moderate,never,light,unknown,5.7,moderate,none reported,balanced
+CG-0249,Year 1,moderate,never,moderate,multivitamin,6.6,moderate,none reported,balanced
+CG-0249,Year 2,moderate,never,,none,6.1,moderate,none reported,high refined carbs
+CG-0249,Year 3,low,unknown,light,herbal supplement,7.0,low,recent GI illness,balanced
+CG-0250,Year 1,moderate,never,unknown,none,6.4,moderate,none reported,variable
+CG-0250,Year 2,low,former,,none,6.6,moderate,none reported,high refined carbs
+CG-0250,Year 3,moderate,former,moderate,none,5.7,moderate,none reported,balanced
+CG-0251,Year 1,high,never,moderate,,5.9,moderate,none reported,unknown
+CG-0251,Year 2,moderate,former,light,protein powder,6.1,moderate,recent GI illness,variable
+CG-0251,Year 3,moderate,former,heavy,none,8.2,moderate,none reported,balanced
+CG-0252,Year 1,moderate,unknown,unknown,herbal supplement,,moderate,recent cold,unknown
+CG-0252,Year 2,moderate,unknown,none,none,missing,low,recent cold,variable
+CG-0252,Year 3,moderate,current,heavy,none,,low,,unknown
+CG-0253,Year 1,low,former,light,protein powder,7.0,moderate,none reported,variable
+CG-0253,Year 2,moderate,never,none,protein powder,6.5,moderate,none reported,unknown
+CG-0253,Year 3,moderate,unknown,moderate,none,5.8,moderate,none reported,unknown
+CG-0254,Year 1,low,former,moderate,,6.5,moderate,unknown,variable
+CG-0254,Year 2,low,current,moderate,none,4.2,moderate,unknown,high refined carbs
+CG-0254,Year 3,moderate,former,light,none,7.5,moderate,none reported,balanced
+CG-0255,Year 1,low,,none,multivitamin,8.0,unknown,recent GI illness,variable
+CG-0255,Year 2,moderate,former,light,none,5.5,low,recent cold,variable
+CG-0255,Year 3,low,never,unknown,multivitamin,7.5,low,none reported,high refined carbs
+CG-0256,Year 1,moderate,never,moderate,multivitamin,4.6,moderate,none reported,low iron intake
+CG-0256,Year 2,moderate,never,light,none,8.3,moderate,none reported,balanced
+CG-0256,Year 3,moderate,never,none,none,5.9,moderate,unknown,balanced
+CG-0257,Year 1,moderate,current,unknown,multivitamin,unknown,high,none reported,high refined carbs
+CG-0257,Year 2,low,current,light,none,,low,unknown,balanced
+CG-0257,Year 3,low,current,moderate,unknown,,high,none reported,balanced
+CG-0258,Year 1,high,former,moderate,herbal supplement,unknown,moderate,none reported,unknown
+CG-0258,Year 2,high,former,light,herbal supplement,,moderate,none reported,balanced
+CG-0258,Year 3,moderate,never,none,unknown,,moderate,none reported,balanced
+CG-0259,Year 1,low,,light,herbal supplement,missing,unknown,unknown,low iron intake
+CG-0259,Year 2,high,unknown,moderate,herbal supplement,None,moderate,none reported,variable
+CG-0259,Year 3,moderate,never,light,none,,moderate,recent cold,balanced
+CG-0260,Year 1,moderate,former,none,multivitamin,None,moderate,none reported,variable
+CG-0260,Year 2,low,unknown,none,protein powder,,moderate,,variable
+CG-0260,Year 3,moderate,never,light,unknown,missing,high,none reported,high refined carbs
+CG-0261,Year 1,low,never,none,multivitamin,7.7,moderate,none reported,unknown
+CG-0261,Year 2,moderate,unknown,light,none,8.0,moderate,recent cold,balanced
+CG-0261,Year 3,unknown,current,light,none,4.9,high,,low iron intake
+CG-0262,Year 1,moderate,never,,protein powder,7.6,moderate,recent GI illness,high refined carbs
+CG-0262,Year 2,low,never,unknown,none,6.6,low,none reported,high refined carbs
+CG-0262,Year 3,low,never,none,none,9.1,moderate,none reported,balanced
+CG-0263,Year 1,moderate,never,light,protein powder,missing,low,unknown,unknown
+CG-0263,Year 2,low,never,light,none,,high,recent cold,balanced
+CG-0263,Year 3,low,never,moderate,multivitamin,,moderate,none reported,variable
+CG-0264,Year 1,moderate,unknown,none,multivitamin,7.2,high,none reported,balanced
+CG-0264,Year 2,low,never,moderate,none,7.2,low,,unknown
+CG-0264,Year 3,low,former,none,none,8.7,high,unknown,unknown
+CG-0265,Year 1,high,never,light,none,6.7,moderate,recent cold,balanced
+CG-0265,Year 2,high,never,moderate,unknown,6.6,moderate,unknown,variable
+CG-0265,Year 3,high,never,none,,8.3,unknown,none reported,balanced
+CG-0266,Year 1,moderate,never,none,none,7.0,low,unknown,unknown
+CG-0266,Year 2,high,never,none,multivitamin,6.9,moderate,recent GI illness,variable
+CG-0266,Year 3,low,never,light,none,7.0,moderate,,balanced
+CG-0267,Year 1,moderate,never,moderate,herbal supplement,None,unknown,none reported,balanced
+CG-0267,Year 2,moderate,,unknown,none,,moderate,none reported,variable
+CG-0267,Year 3,low,former,light,none,,moderate,recent cold,variable
+CG-0268,Year 1,low,former,heavy,none,6.5,unknown,none reported,variable
+CG-0268,Year 2,moderate,never,unknown,none,7.0,low,none reported,high refined carbs
+CG-0268,Year 3,high,never,light,unknown,5.9,moderate,unknown,balanced
+CG-0269,Year 1,low,never,,protein powder,6.4,moderate,unknown,balanced
+CG-0269,Year 2,moderate,former,moderate,multivitamin,7.1,low,none reported,variable
+CG-0269,Year 3,low,never,unknown,protein powder,7.1,moderate,none reported,balanced
+CG-0270,Year 1,unknown,unknown,light,,6.9,high,recent GI illness,unknown
+CG-0270,Year 2,moderate,,none,,6.1,unknown,unknown,balanced
+CG-0270,Year 3,moderate,former,none,,7.6,low,none reported,variable
+CG-0271,Year 1,high,former,unknown,unknown,6.3,low,recent cold,low iron intake
+CG-0271,Year 2,moderate,former,light,none,7.1,high,none reported,high refined carbs
+CG-0271,Year 3,moderate,never,unknown,multivitamin,6.8,moderate,none reported,variable
+CG-0272,Year 1,low,never,unknown,none,5.7,high,none reported,high refined carbs
+CG-0272,Year 2,moderate,never,light,none,6.5,unknown,,unknown
+CG-0272,Year 3,moderate,never,moderate,protein powder,7.0,moderate,recent GI illness,variable
+CG-0273,Year 1,moderate,former,none,multivitamin,6.4,high,recent cold,variable
+CG-0273,Year 2,high,never,light,none,6.0,low,none reported,balanced
+CG-0273,Year 3,moderate,never,,none,6.6,unknown,none reported,high refined carbs
+CG-0274,Year 1,moderate,never,moderate,none,unknown,low,none reported,balanced
+CG-0274,Year 2,moderate,never,heavy,multivitamin,,low,none reported,balanced
+CG-0274,Year 3,moderate,never,unknown,unknown,unknown,high,unknown,variable
+CG-0275,Year 1,low,never,moderate,none,7.4,moderate,none reported,variable
+CG-0275,Year 2,low,never,none,none,7.9,low,recent cold,balanced
+CG-0275,Year 3,low,never,none,unknown,7.1,moderate,unknown,balanced
+CG-0276,Year 1,low,never,light,protein powder,5.4,low,none reported,low iron intake
+CG-0276,Year 2,moderate,current,light,multivitamin,6.7,high,none reported,balanced
+CG-0276,Year 3,moderate,never,light,unknown,6.6,moderate,none reported,high refined carbs
+CG-0277,Year 1,moderate,never,none,none,unknown,moderate,none reported,high refined carbs
+CG-0277,Year 2,moderate,never,light,multivitamin,None,moderate,none reported,low iron intake
+CG-0277,Year 3,moderate,never,moderate,none,None,moderate,none reported,balanced
+CG-0278,Year 1,low,former,light,herbal supplement,5.4,low,none reported,balanced
+CG-0278,Year 2,moderate,never,moderate,unknown,8.0,low,,high refined carbs
+CG-0278,Year 3,low,never,light,none,7.7,low,none reported,variable
+CG-0279,Year 1,high,never,light,protein powder,6.8,low,recent cold,high refined carbs
+CG-0279,Year 2,moderate,never,light,herbal supplement,6.2,high,recent GI illness,variable
+CG-0279,Year 3,moderate,never,moderate,multivitamin,7.1,high,unknown,balanced
+CG-0280,Year 1,low,,none,none,unknown,moderate,none reported,variable
+CG-0280,Year 2,high,never,light,unknown,unknown,moderate,recent GI illness,high refined carbs
+CG-0280,Year 3,low,never,none,unknown,,moderate,recent cold,balanced
+CG-0281,Year 1,moderate,never,none,multivitamin,None,unknown,unknown,variable
+CG-0281,Year 2,low,former,moderate,multivitamin,unknown,high,none reported,variable
+CG-0281,Year 3,low,current,none,protein powder,,moderate,none reported,balanced
+CG-0282,Year 1,moderate,never,moderate,multivitamin,6.3,low,recent cold,unknown
+CG-0282,Year 2,moderate,unknown,light,none,6.1,moderate,none reported,balanced
+CG-0282,Year 3,moderate,never,moderate,none,7.0,moderate,recent GI illness,balanced
+CG-0283,Year 1,moderate,current,light,none,6.9,high,unknown,variable
+CG-0283,Year 2,high,never,none,multivitamin,6.7,moderate,none reported,unknown
+CG-0283,Year 3,low,current,none,none,6.7,moderate,recent cold,balanced
+CG-0284,Year 1,low,unknown,moderate,none,7.9,moderate,none reported,high refined carbs
+CG-0284,Year 2,moderate,former,unknown,herbal supplement,5.5,high,none reported,variable
+CG-0284,Year 3,high,current,light,protein powder,6.1,high,none reported,low iron intake
+CG-0285,Year 1,high,never,light,none,7.4,unknown,none reported,balanced
+CG-0285,Year 2,unknown,never,none,none,7.5,low,none reported,variable
+CG-0285,Year 3,unknown,current,light,none,7.1,moderate,recent cold,balanced
+CG-0286,Year 1,moderate,former,heavy,unknown,5.8,high,none reported,variable
+CG-0286,Year 2,high,never,none,herbal supplement,4.4,high,none reported,balanced
+CG-0286,Year 3,moderate,never,none,unknown,8.7,unknown,none reported,variable
+CG-0287,Year 1,low,,,,missing,moderate,unknown,balanced
+CG-0287,Year 2,low,former,none,none,missing,moderate,none reported,variable
+CG-0287,Year 3,low,current,none,herbal supplement,,low,none reported,unknown
+CG-0288,Year 1,moderate,former,heavy,herbal supplement,5.1,high,unknown,variable
+CG-0288,Year 2,moderate,current,light,none,6.7,high,recent cold,low iron intake
+CG-0288,Year 3,low,unknown,light,none,6.7,low,unknown,low iron intake
+CG-0289,Year 1,moderate,former,moderate,,6.5,low,none reported,variable
+CG-0289,Year 2,low,former,light,protein powder,7.1,high,,balanced
+CG-0289,Year 3,high,never,light,multivitamin,8.5,high,none reported,balanced
+CG-0290,Year 1,low,current,none,protein powder,7.4,moderate,unknown,unknown
+CG-0290,Year 2,moderate,never,,multivitamin,7.1,moderate,none reported,high refined carbs
+CG-0290,Year 3,moderate,never,none,none,7.7,high,none reported,balanced
+CG-0291,Year 1,moderate,never,light,none,,moderate,none reported,unknown
+CG-0291,Year 2,high,never,light,multivitamin,,high,none reported,variable
+CG-0291,Year 3,low,unknown,none,unknown,missing,moderate,unknown,high refined carbs
+CG-0292,Year 1,moderate,never,heavy,none,6.8,moderate,recent cold,balanced
+CG-0292,Year 2,high,never,unknown,none,6.2,low,none reported,balanced
+CG-0292,Year 3,low,never,light,unknown,8.1,moderate,none reported,balanced
+CG-0293,Year 1,high,never,none,unknown,6.9,moderate,none reported,balanced
+CG-0293,Year 2,low,unknown,none,protein powder,7.1,high,none reported,balanced
+CG-0293,Year 3,high,current,light,multivitamin,5.5,moderate,none reported,variable
+CG-0294,Year 1,moderate,former,light,herbal supplement,5.0,moderate,none reported,balanced
+CG-0294,Year 2,moderate,current,none,none,6.1,high,recent cold,variable
+CG-0294,Year 3,moderate,never,light,none,6.9,low,recent cold,balanced
+CG-0295,Year 1,low,never,none,none,,low,recent cold,variable
+CG-0295,Year 2,high,never,light,none,unknown,unknown,none reported,unknown
+CG-0295,Year 3,moderate,never,none,none,missing,high,none reported,unknown
+CG-0296,Year 1,moderate,never,light,,6.1,low,none reported,variable
+CG-0296,Year 2,low,former,light,unknown,7.3,unknown,none reported,variable
+CG-0296,Year 3,moderate,never,none,none,6.1,high,none reported,balanced
+CG-0297,Year 1,moderate,never,light,herbal supplement,9.1,low,recent GI illness,balanced
+CG-0297,Year 2,moderate,former,unknown,none,7.3,moderate,recent cold,low iron intake
+CG-0297,Year 3,high,former,none,unknown,8.0,low,none reported,variable
+CG-0298,Year 1,moderate,former,none,multivitamin,None,unknown,,high refined carbs
+CG-0298,Year 2,unknown,unknown,unknown,protein powder,,moderate,recent cold,variable
+CG-0298,Year 3,moderate,unknown,none,multivitamin,,moderate,none reported,high refined carbs
+CG-0299,Year 1,moderate,never,light,none,7.5,low,none reported,variable
+CG-0299,Year 2,high,never,light,none,5.4,moderate,none reported,variable
+CG-0299,Year 3,high,unknown,light,unknown,6.1,low,unknown,high refined carbs
+CG-0300,Year 1,low,former,moderate,none,6.1,unknown,none reported,variable
+CG-0300,Year 2,low,never,none,unknown,7.0,moderate,none reported,high refined carbs
+CG-0300,Year 3,low,never,unknown,herbal supplement,6.8,moderate,none reported,variable
+CG-0301,Year 1,low,unknown,moderate,multivitamin,5.3,moderate,recent cold,variable
+CG-0301,Year 2,unknown,unknown,light,,8.5,moderate,none reported,balanced
+CG-0301,Year 3,moderate,,none,none,6.8,high,unknown,high refined carbs
+CG-0302,Year 1,low,unknown,none,none,7.0,moderate,unknown,variable
+CG-0302,Year 2,moderate,never,light,multivitamin,6.4,low,none reported,balanced
+CG-0302,Year 3,moderate,never,heavy,none,7.4,moderate,none reported,low iron intake
+CG-0303,Year 1,low,unknown,light,unknown,7.2,moderate,none reported,unknown
+CG-0303,Year 2,unknown,former,moderate,none,5.7,low,none reported,balanced
+CG-0303,Year 3,low,never,light,none,6.4,low,none reported,balanced
+CG-0304,Year 1,moderate,former,light,protein powder,7.8,moderate,none reported,high refined carbs
+CG-0304,Year 2,high,current,none,multivitamin,6.5,low,recent GI illness,variable
+CG-0304,Year 3,moderate,never,moderate,,6.3,low,recent GI illness,balanced
+CG-0305,Year 1,low,never,none,multivitamin,7.6,moderate,none reported,balanced
+CG-0305,Year 2,unknown,,light,none,7.6,moderate,none reported,low iron intake
+CG-0305,Year 3,moderate,unknown,unknown,protein powder,7.9,moderate,none reported,balanced
+CG-0306,Year 1,moderate,never,light,multivitamin,7.6,unknown,unknown,balanced
+CG-0306,Year 2,moderate,current,none,none,7.8,moderate,none reported,balanced
+CG-0306,Year 3,low,never,unknown,none,6.6,unknown,none reported,balanced
+CG-0307,Year 1,moderate,unknown,moderate,herbal supplement,4.6,moderate,none reported,variable
+CG-0307,Year 2,low,unknown,none,unknown,6.7,moderate,none reported,variable
+CG-0307,Year 3,moderate,never,moderate,herbal supplement,6.8,moderate,unknown,balanced
+CG-0308,Year 1,high,unknown,light,multivitamin,7.8,low,none reported,balanced
+CG-0308,Year 2,high,never,,,7.3,low,none reported,high refined carbs
+CG-0308,Year 3,unknown,never,light,none,7.0,high,none reported,high refined carbs
+CG-0309,Year 1,low,unknown,none,protein powder,6.1,low,none reported,balanced
+CG-0309,Year 2,low,current,none,unknown,6.0,unknown,recent GI illness,low iron intake
+CG-0309,Year 3,high,never,unknown,protein powder,7.6,moderate,recent GI illness,high refined carbs
+CG-0310,Year 1,moderate,never,none,herbal supplement,6.3,unknown,unknown,balanced
+CG-0310,Year 2,high,current,,unknown,7.1,moderate,recent cold,unknown
+CG-0310,Year 3,unknown,never,moderate,none,8.4,low,recent GI illness,low iron intake
+CG-0311,Year 1,low,never,none,none,6.1,moderate,none reported,low iron intake
+CG-0311,Year 2,high,unknown,none,protein powder,4.2,high,recent GI illness,low iron intake
+CG-0311,Year 3,low,never,none,multivitamin,4.8,moderate,unknown,high refined carbs
+CG-0312,Year 1,moderate,former,moderate,unknown,8.2,moderate,none reported,variable
+CG-0312,Year 2,low,never,moderate,none,6.8,high,none reported,low iron intake
+CG-0312,Year 3,low,current,none,none,7.2,moderate,none reported,low iron intake
+CG-0313,Year 1,moderate,never,none,herbal supplement,7.7,low,recent cold,low iron intake
+CG-0313,Year 2,moderate,current,unknown,protein powder,7.1,low,recent GI illness,balanced
+CG-0313,Year 3,moderate,never,light,none,6.9,unknown,none reported,variable
+CG-0314,Year 1,high,former,light,multivitamin,7.0,unknown,none reported,low iron intake
+CG-0314,Year 2,unknown,former,none,unknown,6.3,moderate,none reported,high refined carbs
+CG-0314,Year 3,low,unknown,none,none,8.3,low,none reported,balanced
+CG-0315,Year 1,moderate,never,none,none,8.2,high,none reported,balanced
+CG-0315,Year 2,moderate,former,none,multivitamin,6.3,low,none reported,high refined carbs
+CG-0315,Year 3,moderate,current,light,protein powder,7.6,low,none reported,balanced
+CG-0316,Year 1,low,former,light,none,6.5,high,none reported,low iron intake
+CG-0316,Year 2,moderate,former,,protein powder,6.3,moderate,none reported,balanced
+CG-0316,Year 3,moderate,unknown,none,protein powder,6.4,moderate,unknown,variable
+CG-0317,Year 1,low,,,none,7.3,moderate,none reported,balanced
+CG-0317,Year 2,moderate,never,,none,8.0,high,unknown,balanced
+CG-0317,Year 3,unknown,never,none,multivitamin,8.5,unknown,recent GI illness,unknown
+CG-0318,Year 1,moderate,never,light,unknown,6.9,moderate,none reported,variable
+CG-0318,Year 2,moderate,former,moderate,none,7.9,high,recent cold,variable
+CG-0318,Year 3,low,former,moderate,multivitamin,7.7,low,unknown,high refined carbs
+CG-0319,Year 1,moderate,,moderate,protein powder,7.0,moderate,,high refined carbs
+CG-0319,Year 2,low,never,moderate,unknown,6.4,moderate,unknown,balanced
+CG-0319,Year 3,moderate,never,none,multivitamin,7.4,high,none reported,variable
+CG-0320,Year 1,low,former,light,none,7.2,moderate,none reported,unknown
+CG-0320,Year 2,moderate,unknown,heavy,unknown,5.5,high,none reported,variable
+CG-0320,Year 3,moderate,never,light,none,6.3,moderate,none reported,unknown
+CG-0321,Year 1,moderate,never,light,none,6.8,low,unknown,low iron intake
+CG-0321,Year 2,moderate,unknown,unknown,multivitamin,6.3,high,none reported,high refined carbs
+CG-0321,Year 3,moderate,,none,herbal supplement,6.1,moderate,none reported,balanced
+CG-0322,Year 1,low,former,light,protein powder,7.1,low,none reported,variable
+CG-0322,Year 2,moderate,never,light,none,7.1,moderate,none reported,low iron intake
+CG-0322,Year 3,low,never,none,protein powder,5.0,moderate,recent cold,unknown
+CG-0323,Year 1,low,never,,unknown,6.7,low,none reported,balanced
+CG-0323,Year 2,high,current,light,herbal supplement,5.9,low,unknown,variable
+CG-0323,Year 3,moderate,unknown,none,multivitamin,7.7,moderate,none reported,variable
+CG-0324,Year 1,high,unknown,moderate,multivitamin,5.6,moderate,none reported,balanced
+CG-0324,Year 2,moderate,never,moderate,protein powder,6.5,moderate,none reported,variable
+CG-0324,Year 3,low,current,light,unknown,6.2,low,none reported,high refined carbs
+CG-0325,Year 1,moderate,never,light,none,6.7,low,none reported,balanced
+CG-0325,Year 2,unknown,never,none,unknown,6.3,moderate,none reported,variable
+CG-0325,Year 3,moderate,never,light,,7.4,moderate,none reported,balanced
+CG-0326,Year 1,low,,moderate,none,7.3,moderate,recent GI illness,balanced
+CG-0326,Year 2,moderate,never,none,protein powder,7.9,low,unknown,variable
+CG-0326,Year 3,low,unknown,none,herbal supplement,7.6,moderate,none reported,variable
+CG-0327,Year 1,moderate,,unknown,herbal supplement,7.6,moderate,none reported,balanced
+CG-0327,Year 2,unknown,never,none,none,7.6,low,,variable
+CG-0327,Year 3,low,former,light,none,6.2,moderate,none reported,balanced
+CG-0328,Year 1,low,former,none,none,7.0,high,none reported,variable
+CG-0328,Year 2,high,current,light,none,7.0,moderate,recent cold,high refined carbs
+CG-0328,Year 3,moderate,never,moderate,protein powder,5.8,low,none reported,high refined carbs
+CG-0329,Year 1,low,former,none,herbal supplement,8.0,moderate,none reported,variable
+CG-0329,Year 2,moderate,never,none,protein powder,7.7,moderate,none reported,low iron intake
+CG-0329,Year 3,high,never,moderate,none,6.5,moderate,recent cold,unknown
+CG-0330,Year 1,moderate,unknown,light,none,7.8,moderate,none reported,unknown
+CG-0330,Year 2,moderate,current,moderate,none,7.4,unknown,recent cold,variable
+CG-0330,Year 3,low,unknown,none,unknown,9.4,low,none reported,high refined carbs
+CG-0331,Year 1,high,never,light,none,7.7,moderate,none reported,high refined carbs
+CG-0331,Year 2,moderate,former,,protein powder,7.9,moderate,recent cold,high refined carbs
+CG-0331,Year 3,low,never,light,multivitamin,7.3,moderate,none reported,low iron intake
+CG-0332,Year 1,moderate,never,heavy,protein powder,5.6,low,none reported,variable
+CG-0332,Year 2,moderate,never,light,none,6.7,moderate,recent cold,variable
+CG-0332,Year 3,low,never,moderate,none,5.1,moderate,unknown,balanced
+CG-0333,Year 1,low,never,,multivitamin,7.3,high,none reported,high refined carbs
+CG-0333,Year 2,low,current,none,protein powder,8.4,moderate,none reported,variable
+CG-0333,Year 3,low,never,moderate,none,6.9,moderate,recent cold,balanced
+CG-0334,Year 1,moderate,never,moderate,multivitamin,8.4,unknown,unknown,low iron intake
+CG-0334,Year 2,low,never,light,none,6.2,moderate,none reported,low iron intake
+CG-0334,Year 3,moderate,current,none,none,6.7,unknown,unknown,high refined carbs
+CG-0335,Year 1,moderate,never,none,,6.2,high,recent GI illness,high refined carbs
+CG-0335,Year 2,moderate,current,none,multivitamin,6.9,low,none reported,unknown
+CG-0335,Year 3,low,never,moderate,none,8.2,unknown,recent GI illness,variable
+CG-0336,Year 1,moderate,former,none,unknown,6.1,moderate,unknown,balanced
+CG-0336,Year 2,low,never,moderate,multivitamin,7.4,moderate,none reported,balanced
+CG-0336,Year 3,low,never,none,none,7.9,moderate,recent cold,high refined carbs
+CG-0337,Year 1,moderate,never,light,herbal supplement,7.7,moderate,recent cold,variable
+CG-0337,Year 2,high,never,light,none,6.9,moderate,unknown,balanced
+CG-0337,Year 3,moderate,never,heavy,none,6.0,low,none reported,balanced
+CG-0338,Year 1,low,former,moderate,none,6.2,low,unknown,variable
+CG-0338,Year 2,moderate,never,none,unknown,5.9,moderate,,variable
+CG-0338,Year 3,low,former,none,protein powder,7.7,moderate,recent cold,balanced
+CG-0339,Year 1,moderate,never,light,unknown,6.9,unknown,,low iron intake
+CG-0339,Year 2,moderate,unknown,moderate,none,5.4,low,recent GI illness,high refined carbs
+CG-0339,Year 3,high,former,none,none,5.9,moderate,recent cold,high refined carbs
+CG-0340,Year 1,low,current,light,herbal supplement,6.8,moderate,recent GI illness,low iron intake
+CG-0340,Year 2,moderate,never,unknown,none,5.9,high,recent GI illness,unknown
+CG-0340,Year 3,moderate,never,none,multivitamin,8.5,low,none reported,low iron intake
+CG-0341,Year 1,low,never,,multivitamin,6.1,low,unknown,balanced
+CG-0341,Year 2,high,never,moderate,none,8.5,moderate,none reported,high refined carbs
+CG-0341,Year 3,high,current,none,protein powder,8.1,moderate,none reported,high refined carbs
+CG-0342,Year 1,low,never,none,none,7.7,moderate,recent cold,high refined carbs
+CG-0342,Year 2,moderate,unknown,none,none,6.0,unknown,none reported,low iron intake
+CG-0342,Year 3,moderate,never,moderate,none,6.1,moderate,none reported,low iron intake
+CG-0343,Year 1,low,unknown,unknown,unknown,6.3,moderate,none reported,high refined carbs
+CG-0343,Year 2,high,never,light,unknown,4.9,low,,variable
+CG-0343,Year 3,moderate,never,unknown,none,5.9,moderate,none reported,unknown
+CG-0344,Year 1,low,never,light,herbal supplement,7.8,low,recent cold,balanced
+CG-0344,Year 2,moderate,never,,multivitamin,6.4,unknown,none reported,balanced
+CG-0344,Year 3,moderate,former,moderate,protein powder,7.0,moderate,,balanced
+CG-0345,Year 1,high,unknown,moderate,multivitamin,7.5,high,none reported,low iron intake
+CG-0345,Year 2,low,never,light,none,6.1,high,recent cold,balanced
+CG-0345,Year 3,high,never,unknown,none,5.3,high,unknown,balanced
+CG-0346,Year 1,moderate,never,none,none,5.8,moderate,,balanced
+CG-0346,Year 2,moderate,unknown,none,none,5.7,moderate,none reported,balanced
+CG-0346,Year 3,low,never,none,herbal supplement,7.5,moderate,unknown,balanced
+CG-0347,Year 1,low,never,none,protein powder,6.5,moderate,none reported,high refined carbs
+CG-0347,Year 2,moderate,never,light,none,7.3,low,none reported,variable
+CG-0347,Year 3,unknown,never,,unknown,6.6,high,recent GI illness,balanced
+CG-0348,Year 1,low,former,,none,8.1,low,none reported,balanced
+CG-0348,Year 2,high,former,light,none,7.5,high,unknown,balanced
+CG-0348,Year 3,moderate,former,heavy,none,5.8,moderate,none reported,high refined carbs
+CG-0349,Year 1,moderate,never,heavy,protein powder,7.5,moderate,unknown,unknown
+CG-0349,Year 2,high,current,light,multivitamin,7.2,moderate,unknown,variable
+CG-0349,Year 3,low,never,light,multivitamin,6.6,low,none reported,balanced
+CG-0350,Year 1,high,current,light,protein powder,5.4,high,none reported,balanced
+CG-0350,Year 2,moderate,never,,multivitamin,6.6,low,unknown,variable
+CG-0350,Year 3,low,never,none,herbal supplement,7.7,high,none reported,unknown
+CG-0351,Year 1,high,unknown,light,herbal supplement,5.0,moderate,none reported,balanced
+CG-0351,Year 2,moderate,never,heavy,herbal supplement,5.5,high,recent GI illness,variable
+CG-0351,Year 3,moderate,former,,protein powder,6.5,moderate,unknown,balanced
+CG-0352,Year 1,high,never,none,none,6.6,moderate,none reported,low iron intake
+CG-0352,Year 2,low,former,none,protein powder,8.7,moderate,none reported,high refined carbs
+CG-0352,Year 3,high,never,none,protein powder,7.7,low,none reported,high refined carbs
+CG-0353,Year 1,high,never,heavy,herbal supplement,5.9,moderate,none reported,balanced
+CG-0353,Year 2,high,never,none,unknown,7.3,high,none reported,balanced
+CG-0353,Year 3,unknown,never,,herbal supplement,6.9,high,none reported,variable
+CG-0354,Year 1,unknown,never,unknown,protein powder,5.5,unknown,recent cold,balanced
+CG-0354,Year 2,high,former,heavy,,5.0,high,none reported,high refined carbs
+CG-0354,Year 3,low,former,light,none,7.8,high,none reported,unknown
+CG-0355,Year 1,moderate,never,none,multivitamin,5.8,high,None,balanced
+CG-0355,Year 2,moderate,unknown,light,multivitamin,6.3,unknown,unknown,high refined carbs
+CG-0355,Year 3,moderate,current,none,none,7.2,low,,balanced
+CG-0356,Year 1,moderate,current,moderate,protein powder,6.3,high,missing,high refined carbs
+CG-0356,Year 2,moderate,former,moderate,none,6.7,moderate,unknown,variable
+CG-0356,Year 3,low,never,moderate,unknown,8.5,high,unknown,variable
+CG-0357,Year 1,low,never,moderate,protein powder,7.9,high,None,low iron intake
+CG-0357,Year 2,moderate,never,light,unknown,7.5,low,unknown,high refined carbs
+CG-0357,Year 3,moderate,unknown,light,multivitamin,6.9,low,,high refined carbs
+CG-0358,Year 1,unknown,never,,none,6.7,moderate,none reported,variable
+CG-0358,Year 2,moderate,,,none,6.8,high,none reported,high refined carbs
+CG-0358,Year 3,low,current,light,none,6.0,moderate,none reported,variable
+CG-0359,Year 1,low,,none,multivitamin,6.2,moderate,unknown,balanced
+CG-0359,Year 2,moderate,never,light,unknown,6.4,low,none reported,balanced
+CG-0359,Year 3,low,unknown,light,unknown,6.9,moderate,,variable
+CG-0360,Year 1,low,former,light,,6.9,high,none reported,variable
+CG-0360,Year 2,moderate,never,moderate,unknown,6.1,high,none reported,variable
+CG-0360,Year 3,unknown,never,light,,6.3,moderate,recent cold,balanced
+CG-0361,Year 1,low,unknown,none,none,5.0,moderate,missing,high refined carbs
+CG-0361,Year 2,low,former,none,unknown,7.1,low,,variable
+CG-0361,Year 3,low,never,moderate,herbal supplement,4.6,low,,variable
+CG-0362,Year 1,high,never,light,unknown,7.0,low,unknown,low iron intake
+CG-0362,Year 2,low,current,light,none,8.4,moderate,none reported,balanced
+CG-0362,Year 3,low,current,light,multivitamin,7.0,low,none reported,high refined carbs
+CG-0363,Year 1,moderate,unknown,moderate,none,7.5,low,,balanced
+CG-0363,Year 2,low,current,none,herbal supplement,8.0,moderate,,unknown
+CG-0363,Year 3,low,never,none,multivitamin,6.4,low,unknown,low iron intake
+CG-0364,Year 1,unknown,unknown,light,,6.8,moderate,,high refined carbs
+CG-0364,Year 2,moderate,never,heavy,protein powder,6.6,unknown,recent GI illness,variable
+CG-0364,Year 3,high,never,unknown,unknown,9.5,moderate,none reported,low iron intake
+CG-0365,Year 1,moderate,former,none,protein powder,7.6,low,unknown,high refined carbs
+CG-0365,Year 2,unknown,never,light,,5.8,moderate,,variable
+CG-0365,Year 3,low,,moderate,unknown,6.8,low,None,variable
+CG-0366,Year 1,low,never,none,unknown,7.0,unknown,none reported,low iron intake
+CG-0366,Year 2,high,never,none,protein powder,8.9,high,none reported,low iron intake
+CG-0366,Year 3,unknown,never,light,none,8.7,high,none reported,balanced
+CG-0367,Year 1,moderate,current,light,unknown,7.6,moderate,unknown,variable
+CG-0367,Year 2,high,never,moderate,multivitamin,8.1,moderate,unknown,balanced
+CG-0367,Year 3,moderate,never,moderate,none,7.0,moderate,none reported,variable
+CG-0368,Year 1,high,never,light,protein powder,9.0,moderate,recent cold,variable
+CG-0368,Year 2,moderate,unknown,light,protein powder,6.4,moderate,none reported,balanced
+CG-0368,Year 3,moderate,current,light,multivitamin,6.4,low,none reported,variable
+CG-0369,Year 1,low,never,light,multivitamin,6.6,low,,high refined carbs
+CG-0369,Year 2,moderate,never,moderate,unknown,6.4,moderate,missing,variable
+CG-0369,Year 3,moderate,never,,herbal supplement,8.0,high,,balanced
+CG-0370,Year 1,moderate,current,none,herbal supplement,7.3,unknown,missing,low iron intake
+CG-0370,Year 2,high,never,none,none,7.4,low,,balanced
+CG-0370,Year 3,low,never,light,unknown,7.8,moderate,unknown,variable
+CG-0371,Year 1,moderate,never,none,protein powder,5.4,moderate,unknown,low iron intake
+CG-0371,Year 2,high,never,light,multivitamin,6.1,high,none reported,variable
+CG-0371,Year 3,high,former,none,herbal supplement,6.7,unknown,unknown,low iron intake
+CG-0372,Year 1,moderate,never,light,none,7.9,moderate,None,high refined carbs
+CG-0372,Year 2,low,never,none,none,8.2,low,,variable
+CG-0372,Year 3,low,never,light,unknown,7.9,moderate,None,variable
+CG-0373,Year 1,unknown,never,none,unknown,7.0,low,unknown,variable
+CG-0373,Year 2,moderate,current,,none,5.7,moderate,unknown,low iron intake
+CG-0373,Year 3,low,current,none,herbal supplement,7.3,low,none reported,low iron intake
+CG-0374,Year 1,moderate,current,unknown,none,6.3,moderate,recent GI illness,variable
+CG-0374,Year 2,low,former,none,multivitamin,8.1,moderate,recent cold,balanced
+CG-0374,Year 3,low,never,moderate,unknown,7.7,moderate,,balanced
+CG-0375,Year 1,high,,none,none,5.6,moderate,recent cold,high refined carbs
+CG-0375,Year 2,low,never,light,none,7.5,unknown,none reported,high refined carbs
+CG-0375,Year 3,low,never,moderate,protein powder,7.7,moderate,unknown,unknown
+CG-0376,Year 1,high,never,light,protein powder,7.9,high,missing,variable
+CG-0376,Year 2,moderate,former,light,,7.4,moderate,,high refined carbs
+CG-0376,Year 3,unknown,,moderate,unknown,7.0,unknown,None,low iron intake
+CG-0377,Year 1,low,unknown,none,unknown,6.2,moderate,recent GI illness,high refined carbs
+CG-0377,Year 2,moderate,current,unknown,unknown,7.6,moderate,none reported,balanced
+CG-0377,Year 3,moderate,current,unknown,multivitamin,7.5,moderate,recent cold,balanced
+CG-0378,Year 1,high,,light,unknown,5.0,low,none reported,high refined carbs
+CG-0378,Year 2,moderate,unknown,light,none,7.9,unknown,recent cold,variable
+CG-0378,Year 3,low,never,,herbal supplement,7.5,high,recent GI illness,unknown
+CG-0379,Year 1,low,unknown,light,unknown,5.4,low,,unknown
+CG-0379,Year 2,high,unknown,none,none,8.0,low,,balanced
+CG-0379,Year 3,moderate,unknown,none,none,7.3,high,None,variable
+CG-0380,Year 1,moderate,unknown,light,none,5.9,moderate,,variable
+CG-0380,Year 2,moderate,never,light,protein powder,6.6,moderate,,high refined carbs
+CG-0380,Year 3,moderate,never,unknown,protein powder,7.6,unknown,,variable
+CG-0381,Year 1,moderate,former,,unknown,7.5,high,recent cold,balanced
+CG-0381,Year 2,moderate,never,unknown,none,5.8,moderate,unknown,high refined carbs
+CG-0381,Year 3,moderate,former,light,protein powder,4.1,moderate,none reported,variable
+CG-0382,Year 1,high,current,heavy,unknown,7.8,unknown,none reported,balanced
+CG-0382,Year 2,low,never,none,unknown,7.9,moderate,unknown,variable
+CG-0382,Year 3,low,current,light,,7.5,high,none reported,variable
+CG-0383,Year 1,low,never,none,multivitamin,6.5,moderate,unknown,high refined carbs
+CG-0383,Year 2,moderate,never,moderate,protein powder,7.4,high,recent cold,variable
+CG-0383,Year 3,high,never,unknown,multivitamin,6.4,low,none reported,variable
+CG-0384,Year 1,high,never,moderate,,7.0,moderate,none reported,unknown
+CG-0384,Year 2,low,never,none,unknown,5.4,unknown,recent GI illness,variable
+CG-0384,Year 3,moderate,never,light,multivitamin,6.4,low,recent GI illness,variable
+CG-0385,Year 1,moderate,never,light,protein powder,7.5,moderate,recent cold,unknown
+CG-0385,Year 2,low,unknown,light,,6.8,low,,low iron intake
+CG-0385,Year 3,high,unknown,none,multivitamin,6.8,unknown,recent cold,balanced
+CG-0386,Year 1,low,current,heavy,herbal supplement,5.2,high,None,balanced
+CG-0386,Year 2,low,never,none,protein powder,6.8,high,,unknown
+CG-0386,Year 3,moderate,never,unknown,multivitamin,5.5,unknown,unknown,variable
+CG-0387,Year 1,high,never,moderate,none,6.8,moderate,recent cold,low iron intake
+CG-0387,Year 2,moderate,former,unknown,none,6.3,moderate,recent cold,unknown
+CG-0387,Year 3,high,never,none,multivitamin,7.2,moderate,none reported,balanced
+CG-0388,Year 1,low,never,none,multivitamin,7.5,low,recent GI illness,variable
+CG-0388,Year 2,moderate,never,none,none,6.1,low,none reported,unknown
+CG-0388,Year 3,low,never,none,protein powder,8.2,moderate,none reported,variable
+CG-0389,Year 1,moderate,former,unknown,herbal supplement,6.1,unknown,recent cold,unknown
+CG-0389,Year 2,moderate,never,light,none,7.4,unknown,recent cold,variable
+CG-0389,Year 3,high,never,none,none,7.2,high,recent cold,balanced
+CG-0390,Year 1,moderate,unknown,none,herbal supplement,5.6,high,None,high refined carbs
+CG-0390,Year 2,moderate,never,moderate,none,7.1,moderate,,low iron intake
+CG-0390,Year 3,high,,light,herbal supplement,5.8,moderate,None,unknown
+CG-0391,Year 1,moderate,unknown,,protein powder,6.9,moderate,none reported,balanced
+CG-0391,Year 2,low,former,none,unknown,7.6,low,recent GI illness,variable
+CG-0391,Year 3,low,never,moderate,protein powder,5.8,moderate,none reported,low iron intake
+CG-0392,Year 1,low,never,,herbal supplement,5.3,moderate,none reported,balanced
+CG-0392,Year 2,moderate,never,none,unknown,7.0,high,none reported,balanced
+CG-0392,Year 3,low,,unknown,none,6.1,high,none reported,variable
+CG-0393,Year 1,moderate,former,unknown,multivitamin,6.5,moderate,none reported,balanced
+CG-0393,Year 2,unknown,never,moderate,herbal supplement,5.7,moderate,unknown,low iron intake
+CG-0393,Year 3,low,never,light,unknown,6.0,high,recent cold,balanced
+CG-0394,Year 1,moderate,unknown,none,multivitamin,6.4,moderate,unknown,balanced
+CG-0394,Year 2,low,,light,none,5.3,unknown,recent GI illness,variable
+CG-0394,Year 3,moderate,never,unknown,none,9.2,high,none reported,high refined carbs
+CG-0395,Year 1,moderate,current,moderate,none,6.1,moderate,recent cold,variable
+CG-0395,Year 2,high,never,moderate,none,6.1,low,none reported,balanced
+CG-0395,Year 3,unknown,unknown,moderate,multivitamin,5.5,moderate,recent cold,variable
+CG-0396,Year 1,low,never,heavy,protein powder,7.0,moderate,unknown,variable
+CG-0396,Year 2,high,current,none,none,7.2,moderate,,unknown
+CG-0396,Year 3,high,never,light,none,5.9,moderate,None,high refined carbs
+CG-0397,Year 1,low,never,none,unknown,7.8,high,none reported,variable
+CG-0397,Year 2,high,unknown,moderate,multivitamin,8.2,low,recent cold,balanced
+CG-0397,Year 3,low,unknown,none,none,8.0,high,none reported,low iron intake
+CG-0398,Year 1,unknown,unknown,unknown,none,6.8,unknown,missing,variable
+CG-0398,Year 2,moderate,never,none,protein powder,8.2,low,,variable
+CG-0398,Year 3,low,unknown,light,protein powder,5.5,low,,high refined carbs
+CG-0399,Year 1,low,never,unknown,multivitamin,6.9,moderate,recent cold,variable
+CG-0399,Year 2,high,unknown,light,multivitamin,7.1,unknown,unknown,low iron intake
+CG-0399,Year 3,low,former,light,none,7.9,moderate,none reported,unknown
+CG-0400,Year 1,moderate,never,light,multivitamin,6.6,moderate,,balanced
+CG-0400,Year 2,moderate,never,light,,4.3,unknown,,high refined carbs
+CG-0400,Year 3,moderate,never,moderate,herbal supplement,6.4,moderate,missing,variable

@@ -1,0 +1,33 @@
+# Prepare for a Healthcare Discussion
+
+**Patient:** CG-0001
+
+## Summary to Share
+
+The available record shows that both A1c and fasting glucose increased across three measurements. The latest recorded A1c was 6.5% on January 8, 2025, and the latest fasting glucose was 112.0 mg/dL on January 1, 2025. These patterns have high confidence, but they do not establish a diagnosis. Family history of diabetes needs to be added or confirmed because it may help a clinician understand the risk context.
+
+## Main Items to Discuss
+
+- **A1c increased over time:** A1c increased across the three available measurements. A1c reflects average blood-glucose exposure over the preceding few months. The latest recorded value was 6.5% on January 8, 2025.
+- **Family history of diabetes needs clarification:** The record identifies family history of diabetes as missing context that should be added or confirmed if available.
+- **Fasting glucose increased over time:** Fasting glucose increased across the three available measurements. It measures blood glucose after a period without food. The latest recorded value was 112.0 mg/dL on January 1, 2025.
+
+## Information to Collect, if Available
+
+- **Family History Diabetes:** Add or confirm family history diabetes if it is available. A healthcare professional can help determine whether it is relevant.
+
+## Questions to Ask
+
+1. How should the increasing A1c and fasting glucose patterns be understood alongside the available medical history, medications, physical findings, and other clinical context?
+2. Would confirmed family history of diabetes change how these patterns are interpreted?
+
+## Limitations
+
+- Each trend is based on three available measurements.
+- The evidence describes increasing laboratory patterns but does not establish a diagnosis.
+- Interpretation is limited because family history of diabetes has not been confirmed in the supplied record.
+- The output organizes the available records and does not replace review by a qualified healthcare professional.
+- This output organizes and explains the available records and does not establish a diagnosis.
+- The output is limited to the information supplied to CareGraph and may be incomplete.
+- A qualified healthcare professional should review findings that may affect clinical decisions.
+- Do not start, stop, or change medication based only on this output.

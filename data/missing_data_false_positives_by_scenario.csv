@@ -1,0 +1,9 @@
+scenario_type,false_positives
+cardiovascular_risk,94
+medication_safety,79
+inflammation_autoimmune_signal,50
+anemia_fatigue,41
+metabolic_risk,33
+kidney_safety,20
+liver_enzyme_trend,15
+thyroid_endocrine_pattern,1

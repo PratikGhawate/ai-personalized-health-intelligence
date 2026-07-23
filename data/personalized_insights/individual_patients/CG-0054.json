@@ -1,0 +1,390 @@
+{
+  "patient_id": "CG-0054",
+  "scenario_type": "cardiovascular_risk",
+  "health_summary": "The available record contains 15 laboratory measurements across 5 laboratory types. The record also includes vital signs, reported symptoms, lifestyle context, wearable information. 5 longitudinal trend results are available. 2 missing-context items were identified.",
+  "key_insights": [
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "HDL trend",
+      "summary": "HDL appears relatively stable across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 59.0 mg/dL on 2025-03-14 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": false
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "LDL trend",
+      "summary": "LDL appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 131.0 mg/dL on 2025-02-27 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "Lp(a) trend",
+      "summary": "Lp(a) appears to decrease across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 24.0 nmol/L on 2025-02-27 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "Total cholesterol trend",
+      "summary": "Total cholesterol appears relatively stable across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 206.0 mg/dL on 2025-03-11 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": false
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "Triglycerides trend",
+      "summary": "Triglycerides appears relatively stable across the available measurements.",
+      "evidence": "3 available measurement(s)",
+      "confidence": "high",
+      "requires_clinician_review": false
+    },
+    {
+      "insight_type": "important_missing_context",
+      "title": "Missing Family History Heart Disease",
+      "summary": "Family History Heart Disease may provide additional context for interpreting the available health information.",
+      "evidence": "Family history helps interpret inherited cardiovascular risk.",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "symptom_context",
+      "title": "Reported symptoms",
+      "summary": "The available record includes: fatigue. These should be interpreted with timing, severity, medications, and other clinical information.",
+      "evidence": "1 unique symptom(s) recorded",
+      "confidence": "medium",
+      "requires_clinician_review": true
+    }
+  ],
+  "trend_explanations": [
+    {
+      "lab_name": "HDL",
+      "normalized_lab_name": "hdl",
+      "trend": "stable",
+      "summary": "HDL appears relatively stable across the available measurements.",
+      "what_it_means": "HDL is one part of the lipid profile used to understand cardiovascular context.",
+      "evidence": "3 available measurement(s); latest available value: 59.0 mg/dL on 2025-03-14 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "59.0 mg/dL",
+      "latest_date": "2025-03-14 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": false,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "LDL",
+      "normalized_lab_name": "ldl",
+      "trend": "increasing",
+      "summary": "LDL appears to increase across the available measurements.",
+      "what_it_means": "LDL is one part of the lipid profile used to understand cardiovascular context.",
+      "evidence": "3 available measurement(s); latest available value: 131.0 mg/dL on 2025-02-27 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "131.0 mg/dL",
+      "latest_date": "2025-02-27 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "Lp(a)",
+      "normalized_lab_name": "lp_a",
+      "trend": "decreasing",
+      "summary": "Lp(a) appears to decrease across the available measurements.",
+      "what_it_means": "Lp(a) is a largely inherited cardiovascular marker whose interpretation depends on broader clinical context.",
+      "evidence": "3 available measurement(s); latest available value: 24.0 nmol/L on 2025-02-27 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "24.0 nmol/L",
+      "latest_date": "2025-02-27 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "Total cholesterol",
+      "normalized_lab_name": "total_cholesterol",
+      "trend": "stable",
+      "summary": "Total cholesterol appears relatively stable across the available measurements.",
+      "what_it_means": "Total cholesterol is interpreted together with LDL, HDL, triglycerides, and other cardiovascular context.",
+      "evidence": "3 available measurement(s); latest available value: 206.0 mg/dL on 2025-03-11 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "206.0 mg/dL",
+      "latest_date": "2025-03-11 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": false,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "Triglycerides",
+      "normalized_lab_name": "triglycerides",
+      "trend": "stable",
+      "summary": "Triglycerides appears relatively stable across the available measurements.",
+      "what_it_means": "Triglycerides are blood fats that are interpreted together with other metabolic and cardiovascular information.",
+      "evidence": "3 available measurement(s)",
+      "measurement_count": 3,
+      "latest_value": "",
+      "latest_date": "2025-03-02 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": false,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    }
+  ],
+  "missing_context": [
+    {
+      "field": "family_history_heart_disease",
+      "display_name": "Family History Heart Disease",
+      "priority": "high",
+      "reason": "Family history helps interpret inherited cardiovascular risk.",
+      "why_it_matters": "Family History Heart Disease may provide additional context for interpreting the available health information.",
+      "suggested_action": "Add or confirm family history heart disease if it is available. A healthcare professional can help determine whether it is relevant."
+    },
+    {
+      "field": "apob",
+      "display_name": "Apob",
+      "priority": "low",
+      "reason": "ApoB may provide additional cardiovascular risk context when available.",
+      "why_it_matters": "Apob may provide additional context for interpreting the available health information.",
+      "suggested_action": "Add or confirm apob if it is available. A healthcare professional can help determine whether it is relevant."
+    }
+  ],
+  "personalized_recommendations": [
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm family history heart disease if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Family History Heart Disease may provide additional context for interpreting the available health information.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:family_history_heart_disease"
+    },
+    {
+      "category": "care_navigation",
+      "recommendation": "Consider reviewing the observed changes in LDL, Lp(a) with a qualified healthcare professional, particularly if the pattern continues or is accompanied by symptoms.",
+      "rationale": "Changing laboratory patterns may require medical history, physical findings, medications, and other clinical context.",
+      "priority": "medium",
+      "risk_level": "moderate",
+      "requires_clinician_review": true,
+      "source": "changing_longitudinal_trends"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated LDL results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:ldl"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Lp(a) results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:lp_a"
+    },
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm apob if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Apob may provide additional context for interpreting the available health information.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:apob"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated HDL results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:hdl"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Total cholesterol results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:total_cholesterol"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Triglycerides results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:triglycerides"
+    }
+  ],
+  "monitoring_suggestions": [
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated LDL results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:ldl"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Lp(a) results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:lp_a"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated HDL results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:hdl"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Total cholesterol results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:total_cholesterol"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Triglycerides results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:triglycerides"
+    }
+  ],
+  "information_gathering": [
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm family history heart disease if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Family History Heart Disease may provide additional context for interpreting the available health information.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:family_history_heart_disease"
+    },
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm apob if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Apob may provide additional context for interpreting the available health information.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:apob"
+    }
+  ],
+  "care_navigation": [
+    {
+      "category": "care_navigation",
+      "recommendation": "Consider reviewing the observed changes in LDL, Lp(a) with a qualified healthcare professional, particularly if the pattern continues or is accompanied by symptoms.",
+      "rationale": "Changing laboratory patterns may require medical history, physical findings, medications, and other clinical context.",
+      "priority": "medium",
+      "risk_level": "moderate",
+      "requires_clinician_review": true,
+      "source": "changing_longitudinal_trends"
+    }
+  ],
+  "record_quality_recommendations": [],
+  "clinician_review_items": [
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review LDL trend",
+      "detail": "LDL appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 131.0 mg/dL on 2025-02-27 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review Lp(a) trend",
+      "detail": "Lp(a) appears to decrease across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 24.0 nmol/L on 2025-02-27 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "missing_context",
+      "title": "Clarify Family History Heart Disease",
+      "detail": "Family History Heart Disease may provide additional context for interpreting the available health information.",
+      "evidence": "Family history helps interpret inherited cardiovascular risk.",
+      "priority": "high"
+    }
+  ],
+  "doctor_questions": [
+    "Can we review the change in my LDL across the available measurements?",
+    "Can we review the change in my Lp(a) across the available measurements?",
+    "Would adding family history heart disease help interpret the available information?",
+    "Would adding apob help interpret the available information?",
+    "Could the timing of my reported symptoms be related to any laboratory, medication, lifestyle, or medical-history changes?",
+    "What additional information would be most useful before drawing conclusions from these records?"
+  ],
+  "confidence": {
+    "overall": "high",
+    "category_coverage": 0.875,
+    "available_data_categories": [
+      "labs",
+      "vitals",
+      "symptoms",
+      "lifestyle",
+      "family_history",
+      "medical_history",
+      "wearables"
+    ],
+    "missing_data_categories": [
+      "medications"
+    ],
+    "high_confidence_trends": 5,
+    "medium_confidence_trends": 0
+  },
+  "graph_evidence": {
+    "available": true,
+    "edge_count": 52,
+    "relationship_counts": {
+      "has_lifestyle_context": 10,
+      "has_wearable_signal": 10,
+      "has_medical_history": 8,
+      "has_lab": 5,
+      "has_trend": 5,
+      "has_detected_trend": 5,
+      "has_vital": 3,
+      "missing_context": 2,
+      "informs_question": 2,
+      "has_scenario": 1,
+      "has_symptom": 1
+    },
+    "evidence_examples": [
+      "HDL: 58.0 mg/dL",
+      "LDL: 101.0 mg/dL",
+      "Lp(a): 31.0 nmol/L",
+      "Total cholesterol: 199.0 mg/dL",
+      "Triglycerides: 144.0 mg/dL",
+      "HDL trend detected as stable",
+      "LDL trend detected as increasing",
+      "Lp(a) trend detected as decreasing",
+      "Total cholesterol trend detected as stable",
+      "Triglycerides trend detected as stable"
+    ]
+  },
+  "safety_notice": "This output organizes and explains the available records. It does not provide a diagnosis, prescribe treatment, or replace review by a qualified healthcare professional.",
+  "safety_review": {
+    "status": "ready_for_safety_review",
+    "violations": [],
+    "review_note": "A separate recommendation safety agent should review all user-facing output before release."
+  }
+}

@@ -1,0 +1,534 @@
+patient_id,scenario_type,missing_field,reason,priority
+CG-0001,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0002,Metabolic risk,blood_pressure,Blood pressure is needed to contextualize metabolic risk patterns.,high
+CG-0002,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0005,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0006,Metabolic risk,blood_pressure,Blood pressure is needed to contextualize metabolic risk patterns.,high
+CG-0006,Metabolic risk,longitudinal_A1c_value,"One or more A1c values are missing, preventing reliable synthetic trend classification.",high
+CG-0008,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0009,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0010,Metabolic risk,blood_pressure,Blood pressure is needed to contextualize metabolic risk patterns.,high
+CG-0012,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0013,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0014,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0015,Metabolic risk,blood_pressure,Blood pressure is needed to contextualize metabolic risk patterns.,high
+CG-0015,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0017,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0017,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0017,Metabolic risk,longitudinal_Fasting glucose_value,"One or more Fasting glucose values are missing, preventing reliable synthetic trend classification.",high
+CG-0018,Metabolic risk,blood_pressure,Blood pressure is needed to contextualize metabolic risk patterns.,high
+CG-0019,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0020,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0021,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0021,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0022,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0022,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0024,Metabolic risk,blood_pressure,Blood pressure is needed to contextualize metabolic risk patterns.,high
+CG-0025,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0026,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0026,Metabolic risk,longitudinal_Fasting glucose_value,"One or more Fasting glucose values are missing, preventing reliable synthetic trend classification.",high
+CG-0029,Metabolic risk,blood_pressure,Blood pressure is needed to contextualize metabolic risk patterns.,high
+CG-0030,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0030,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0032,Metabolic risk,blood_pressure,Blood pressure is needed to contextualize metabolic risk patterns.,high
+CG-0032,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0032,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0032,Metabolic risk,longitudinal_Fasting glucose_value,"One or more Fasting glucose values are missing, preventing reliable synthetic trend classification.",high
+CG-0033,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0033,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0034,Metabolic risk,blood_pressure,Blood pressure is needed to contextualize metabolic risk patterns.,high
+CG-0034,Metabolic risk,longitudinal_Fasting glucose_value,"One or more Fasting glucose values are missing, preventing reliable synthetic trend classification.",high
+CG-0035,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0036,Metabolic risk,blood_pressure,Blood pressure is needed to contextualize metabolic risk patterns.,high
+CG-0037,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0037,Metabolic risk,longitudinal_Fasting glucose_value,"One or more Fasting glucose values are missing, preventing reliable synthetic trend classification.",high
+CG-0038,Metabolic risk,blood_pressure,Blood pressure is needed to contextualize metabolic risk patterns.,high
+CG-0039,Metabolic risk,longitudinal_Fasting glucose_value,"One or more Fasting glucose values are missing, preventing reliable synthetic trend classification.",high
+CG-0040,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0040,Metabolic risk,longitudinal_A1c_value,"One or more A1c values are missing, preventing reliable synthetic trend classification.",high
+CG-0041,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0042,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0043,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0044,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0045,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0046,Metabolic risk,blood_pressure,Blood pressure is needed to contextualize metabolic risk patterns.,high
+CG-0046,Metabolic risk,sleep_context,Sleep context is optional but useful when fatigue or activity signals are nonspecific.,low
+CG-0047,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0048,Metabolic risk,blood_pressure,Blood pressure is needed to contextualize metabolic risk patterns.,high
+CG-0048,Metabolic risk,family_history_diabetes,Family history helps contextualize synthetic metabolic-risk summaries.,medium
+CG-0051,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0052,Cardiovascular risk,family_history_heart_disease,Family history helps contextualize lipid and blood-pressure patterns.,medium
+CG-0052,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0053,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0054,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0054,Cardiovascular risk,longitudinal_Triglycerides_value,"One or more Triglycerides values are missing, preventing reliable synthetic trend classification.",high
+CG-0055,Cardiovascular risk,family_history_heart_disease,Family history helps contextualize lipid and blood-pressure patterns.,medium
+CG-0055,Cardiovascular risk,longitudinal_LDL_value,"One or more LDL values are missing, preventing reliable synthetic trend classification.",high
+CG-0056,Cardiovascular risk,longitudinal_Triglycerides_value,"One or more Triglycerides values are missing, preventing reliable synthetic trend classification.",high
+CG-0057,Cardiovascular risk,family_history_heart_disease,Family history helps contextualize lipid and blood-pressure patterns.,medium
+CG-0058,Cardiovascular risk,family_history_heart_disease,Family history helps contextualize lipid and blood-pressure patterns.,medium
+CG-0058,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0058,Cardiovascular risk,longitudinal_LDL_value,"One or more LDL values are missing, preventing reliable synthetic trend classification.",high
+CG-0059,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0059,Cardiovascular risk,longitudinal_HDL_value,"One or more HDL values are missing, preventing reliable synthetic trend classification.",high
+CG-0060,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0061,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0062,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0063,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0064,Cardiovascular risk,longitudinal_Lp(a)_value,"One or more Lp(a) values are missing, preventing reliable synthetic trend classification.",high
+CG-0065,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0066,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0067,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0067,Cardiovascular risk,longitudinal_LDL_value,"One or more LDL values are missing, preventing reliable synthetic trend classification.",high
+CG-0068,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0068,Cardiovascular risk,family_history_heart_disease,Family history helps contextualize lipid and blood-pressure patterns.,medium
+CG-0068,Cardiovascular risk,longitudinal_HDL_value,"One or more HDL values are missing, preventing reliable synthetic trend classification.",high
+CG-0069,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0070,Cardiovascular risk,family_history_heart_disease,Family history helps contextualize lipid and blood-pressure patterns.,medium
+CG-0070,Cardiovascular risk,longitudinal_LDL_value,"One or more LDL values are missing, preventing reliable synthetic trend classification.",high
+CG-0071,Cardiovascular risk,smoking_status,Smoking status is relevant context for synthetic cardiovascular-risk interpretation.,high
+CG-0071,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0072,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0073,Cardiovascular risk,smoking_status,Smoking status is relevant context for synthetic cardiovascular-risk interpretation.,high
+CG-0073,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0074,Cardiovascular risk,family_history_heart_disease,Family history helps contextualize lipid and blood-pressure patterns.,medium
+CG-0074,Cardiovascular risk,longitudinal_Triglycerides_value,"One or more Triglycerides values are missing, preventing reliable synthetic trend classification.",high
+CG-0074,Cardiovascular risk,longitudinal_Lp(a)_value,"One or more Lp(a) values are missing, preventing reliable synthetic trend classification.",high
+CG-0075,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0075,Cardiovascular risk,smoking_status,Smoking status is relevant context for synthetic cardiovascular-risk interpretation.,high
+CG-0076,Cardiovascular risk,smoking_status,Smoking status is relevant context for synthetic cardiovascular-risk interpretation.,high
+CG-0077,Cardiovascular risk,family_history_heart_disease,Family history helps contextualize lipid and blood-pressure patterns.,medium
+CG-0077,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0077,Cardiovascular risk,longitudinal_Triglycerides_value,"One or more Triglycerides values are missing, preventing reliable synthetic trend classification.",high
+CG-0078,Cardiovascular risk,smoking_status,Smoking status is relevant context for synthetic cardiovascular-risk interpretation.,high
+CG-0078,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0078,Cardiovascular risk,longitudinal_Total cholesterol_value,"One or more Total cholesterol values are missing, preventing reliable synthetic trend classification.",high
+CG-0078,Cardiovascular risk,longitudinal_ApoB_value,"One or more ApoB values are missing, preventing reliable synthetic trend classification.",high
+CG-0079,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0080,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0081,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0083,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0084,Cardiovascular risk,smoking_status,Smoking status is relevant context for synthetic cardiovascular-risk interpretation.,high
+CG-0084,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0084,Cardiovascular risk,longitudinal_LDL_value,"One or more LDL values are missing, preventing reliable synthetic trend classification.",high
+CG-0085,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0085,Cardiovascular risk,longitudinal_Triglycerides_value,"One or more Triglycerides values are missing, preventing reliable synthetic trend classification.",high
+CG-0086,Cardiovascular risk,family_history_heart_disease,Family history helps contextualize lipid and blood-pressure patterns.,medium
+CG-0086,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0087,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0087,Cardiovascular risk,longitudinal_LDL_value,"One or more LDL values are missing, preventing reliable synthetic trend classification.",high
+CG-0089,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0089,Cardiovascular risk,family_history_heart_disease,Family history helps contextualize lipid and blood-pressure patterns.,medium
+CG-0089,Cardiovascular risk,longitudinal_HDL_value,"One or more HDL values are missing, preventing reliable synthetic trend classification.",high
+CG-0090,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0090,Cardiovascular risk,longitudinal_Triglycerides_value,"One or more Triglycerides values are missing, preventing reliable synthetic trend classification.",high
+CG-0091,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0091,Cardiovascular risk,smoking_status,Smoking status is relevant context for synthetic cardiovascular-risk interpretation.,high
+CG-0091,Cardiovascular risk,longitudinal_LDL_value,"One or more LDL values are missing, preventing reliable synthetic trend classification.",high
+CG-0092,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0092,Cardiovascular risk,longitudinal_Triglycerides_value,"One or more Triglycerides values are missing, preventing reliable synthetic trend classification.",high
+CG-0093,Cardiovascular risk,family_history_heart_disease,Family history helps contextualize lipid and blood-pressure patterns.,medium
+CG-0093,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0093,Cardiovascular risk,longitudinal_HDL_value,"One or more HDL values are missing, preventing reliable synthetic trend classification.",high
+CG-0094,Cardiovascular risk,longitudinal_Triglycerides_value,"One or more Triglycerides values are missing, preventing reliable synthetic trend classification.",high
+CG-0095,Cardiovascular risk,family_history_heart_disease,Family history helps contextualize lipid and blood-pressure patterns.,medium
+CG-0095,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0095,Cardiovascular risk,longitudinal_Triglycerides_value,"One or more Triglycerides values are missing, preventing reliable synthetic trend classification.",high
+CG-0096,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0096,Cardiovascular risk,longitudinal_Triglycerides_value,"One or more Triglycerides values are missing, preventing reliable synthetic trend classification.",high
+CG-0097,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0098,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0098,Cardiovascular risk,longitudinal_LDL_value,"One or more LDL values are missing, preventing reliable synthetic trend classification.",high
+CG-0098,Cardiovascular risk,longitudinal_Total cholesterol_value,"One or more Total cholesterol values are missing, preventing reliable synthetic trend classification.",high
+CG-0099,Cardiovascular risk,smoking_status,Smoking status is relevant context for synthetic cardiovascular-risk interpretation.,high
+CG-0099,Cardiovascular risk,longitudinal_HDL_value,"One or more HDL values are missing, preventing reliable synthetic trend classification.",high
+CG-0099,Cardiovascular risk,longitudinal_Lp(a)_value,"One or more Lp(a) values are missing, preventing reliable synthetic trend classification.",high
+CG-0100,Cardiovascular risk,ApoB_or_Lp(a),Optional advanced lipid context is absent or incomplete.,low
+CG-0102,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0103,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0103,Kidney safety,longitudinal_Creatinine_value,"One or more Creatinine values are missing, preventing reliable synthetic trend classification.",high
+CG-0105,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0105,Kidney safety,longitudinal_Creatinine_value,"One or more Creatinine values are missing, preventing reliable synthetic trend classification.",high
+CG-0106,Kidney safety,blood_pressure,Blood pressure is useful when reviewing kidney-function context.,high
+CG-0108,Kidney safety,longitudinal_eGFR_value,"One or more eGFR values are missing, preventing reliable synthetic trend classification.",high
+CG-0109,Kidney safety,blood_pressure,Blood pressure is useful when reviewing kidney-function context.,high
+CG-0109,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0109,Kidney safety,longitudinal_BUN_value,"One or more BUN values are missing, preventing reliable synthetic trend classification.",high
+CG-0113,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0113,Kidney safety,longitudinal_BUN_value,"One or more BUN values are missing, preventing reliable synthetic trend classification.",high
+CG-0114,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0116,Kidney safety,medication_list,Medication context is needed when reviewing kidney-safety patterns.,medium
+CG-0116,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0117,Kidney safety,medication_list,Medication context is needed when reviewing kidney-safety patterns.,medium
+CG-0117,Kidney safety,longitudinal_BUN_value,"One or more BUN values are missing, preventing reliable synthetic trend classification.",high
+CG-0118,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0119,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0120,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0120,Kidney safety,longitudinal_eGFR_value,"One or more eGFR values are missing, preventing reliable synthetic trend classification.",high
+CG-0121,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0122,Kidney safety,blood_pressure,Blood pressure is useful when reviewing kidney-function context.,high
+CG-0122,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0123,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0125,Kidney safety,blood_pressure,Blood pressure is useful when reviewing kidney-function context.,high
+CG-0125,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0125,Kidney safety,longitudinal_Creatinine_value,"One or more Creatinine values are missing, preventing reliable synthetic trend classification.",high
+CG-0125,Kidney safety,longitudinal_BUN_value,"One or more BUN values are missing, preventing reliable synthetic trend classification.",high
+CG-0127,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0128,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0128,Kidney safety,longitudinal_BUN_value,"One or more BUN values are missing, preventing reliable synthetic trend classification.",high
+CG-0129,Kidney safety,medication_list,Medication context is needed when reviewing kidney-safety patterns.,medium
+CG-0129,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0130,Kidney safety,longitudinal_Urine albumin_value,"One or more Urine albumin values are missing, preventing reliable synthetic trend classification.",high
+CG-0133,Kidney safety,blood_pressure,Blood pressure is useful when reviewing kidney-function context.,high
+CG-0134,Kidney safety,longitudinal_eGFR_value,"One or more eGFR values are missing, preventing reliable synthetic trend classification.",high
+CG-0136,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0136,Kidney safety,longitudinal_eGFR_value,"One or more eGFR values are missing, preventing reliable synthetic trend classification.",high
+CG-0137,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0138,Kidney safety,medication_list,Medication context is needed when reviewing kidney-safety patterns.,medium
+CG-0139,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0141,Kidney safety,medication_list,Medication context is needed when reviewing kidney-safety patterns.,medium
+CG-0141,Kidney safety,longitudinal_BUN_value,"One or more BUN values are missing, preventing reliable synthetic trend classification.",high
+CG-0142,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0143,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0144,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0146,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0147,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0149,Kidney safety,blood_pressure,Blood pressure is useful when reviewing kidney-function context.,high
+CG-0149,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0150,Kidney safety,urine_albumin,Urine albumin is a helpful companion field for kidney-safety context.,high
+CG-0152,Liver enzyme trend,alcohol_use,Alcohol-use context is absent or unknown for liver-enzyme trend interpretation.,high
+CG-0153,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0154,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0155,Liver enzyme trend,longitudinal_Bilirubin_value,"One or more Bilirubin values are missing, preventing reliable synthetic trend classification.",high
+CG-0158,Liver enzyme trend,longitudinal_ALT_value,"One or more ALT values are missing, preventing reliable synthetic trend classification.",high
+CG-0159,Liver enzyme trend,alcohol_use,Alcohol-use context is absent or unknown for liver-enzyme trend interpretation.,high
+CG-0160,Liver enzyme trend,alcohol_use,Alcohol-use context is absent or unknown for liver-enzyme trend interpretation.,high
+CG-0160,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0160,Liver enzyme trend,longitudinal_AST_value,"One or more AST values are missing, preventing reliable synthetic trend classification.",high
+CG-0161,Liver enzyme trend,longitudinal_AST_value,"One or more AST values are missing, preventing reliable synthetic trend classification.",high
+CG-0162,Liver enzyme trend,alcohol_use,Alcohol-use context is absent or unknown for liver-enzyme trend interpretation.,high
+CG-0163,Liver enzyme trend,alcohol_use,Alcohol-use context is absent or unknown for liver-enzyme trend interpretation.,high
+CG-0163,Liver enzyme trend,longitudinal_AST_value,"One or more AST values are missing, preventing reliable synthetic trend classification.",high
+CG-0164,Liver enzyme trend,medication_history,Medication history is incomplete for liver-enzyme context.,medium
+CG-0165,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0166,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0168,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0168,Liver enzyme trend,longitudinal_AST_value,"One or more AST values are missing, preventing reliable synthetic trend classification.",high
+CG-0168,Liver enzyme trend,longitudinal_ALP_value,"One or more ALP values are missing, preventing reliable synthetic trend classification.",high
+CG-0169,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0169,Liver enzyme trend,longitudinal_AST_value,"One or more AST values are missing, preventing reliable synthetic trend classification.",high
+CG-0169,Liver enzyme trend,longitudinal_ALP_value,"One or more ALP values are missing, preventing reliable synthetic trend classification.",high
+CG-0170,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0170,Liver enzyme trend,longitudinal_ALP_value,"One or more ALP values are missing, preventing reliable synthetic trend classification.",high
+CG-0171,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0172,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0173,Liver enzyme trend,medication_history,Medication history is incomplete for liver-enzyme context.,medium
+CG-0174,Liver enzyme trend,alcohol_use,Alcohol-use context is absent or unknown for liver-enzyme trend interpretation.,high
+CG-0175,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0176,Liver enzyme trend,alcohol_use,Alcohol-use context is absent or unknown for liver-enzyme trend interpretation.,high
+CG-0176,Liver enzyme trend,longitudinal_ALP_value,"One or more ALP values are missing, preventing reliable synthetic trend classification.",high
+CG-0177,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0178,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0178,Liver enzyme trend,longitudinal_Bilirubin_value,"One or more Bilirubin values are missing, preventing reliable synthetic trend classification.",high
+CG-0181,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0182,Liver enzyme trend,alcohol_use,Alcohol-use context is absent or unknown for liver-enzyme trend interpretation.,high
+CG-0182,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0183,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0184,Liver enzyme trend,medication_history,Medication history is incomplete for liver-enzyme context.,medium
+CG-0184,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0185,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0185,Liver enzyme trend,longitudinal_ALT_value,"One or more ALT values are missing, preventing reliable synthetic trend classification.",high
+CG-0186,Liver enzyme trend,longitudinal_ALP_value,"One or more ALP values are missing, preventing reliable synthetic trend classification.",high
+CG-0187,Liver enzyme trend,medication_history,Medication history is incomplete for liver-enzyme context.,medium
+CG-0188,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0189,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0189,Liver enzyme trend,longitudinal_AST_value,"One or more AST values are missing, preventing reliable synthetic trend classification.",high
+CG-0189,Liver enzyme trend,longitudinal_ALP_value,"One or more ALP values are missing, preventing reliable synthetic trend classification.",high
+CG-0191,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0191,Liver enzyme trend,longitudinal_Bilirubin_value,"One or more Bilirubin values are missing, preventing reliable synthetic trend classification.",high
+CG-0192,Liver enzyme trend,alcohol_use,Alcohol-use context is absent or unknown for liver-enzyme trend interpretation.,high
+CG-0193,Liver enzyme trend,alcohol_use,Alcohol-use context is absent or unknown for liver-enzyme trend interpretation.,high
+CG-0194,Liver enzyme trend,medication_history,Medication history is incomplete for liver-enzyme context.,medium
+CG-0194,Liver enzyme trend,longitudinal_ALT_value,"One or more ALT values are missing, preventing reliable synthetic trend classification.",high
+CG-0194,Liver enzyme trend,longitudinal_Bilirubin_value,"One or more Bilirubin values are missing, preventing reliable synthetic trend classification.",high
+CG-0195,Liver enzyme trend,supplement_history,Supplement history is absent or unknown for liver-enzyme context.,medium
+CG-0196,Liver enzyme trend,medication_history,Medication history is incomplete for liver-enzyme context.,medium
+CG-0196,Liver enzyme trend,longitudinal_ALT_value,"One or more ALT values are missing, preventing reliable synthetic trend classification.",high
+CG-0197,Liver enzyme trend,medication_history,Medication history is incomplete for liver-enzyme context.,medium
+CG-0197,Liver enzyme trend,longitudinal_Bilirubin_value,"One or more Bilirubin values are missing, preventing reliable synthetic trend classification.",high
+CG-0198,Liver enzyme trend,medication_history,Medication history is incomplete for liver-enzyme context.,medium
+CG-0199,Liver enzyme trend,longitudinal_ALP_value,"One or more ALP values are missing, preventing reliable synthetic trend classification.",high
+CG-0200,Liver enzyme trend,alcohol_use,Alcohol-use context is absent or unknown for liver-enzyme trend interpretation.,high
+CG-0200,Liver enzyme trend,longitudinal_ALP_value,"One or more ALP values are missing, preventing reliable synthetic trend classification.",high
+CG-0202,Anemia / fatigue,longitudinal_MCV_value,"One or more MCV values are missing, preventing reliable synthetic trend classification.",high
+CG-0204,Anemia / fatigue,symptom_duration,Symptom duration is missing for fatigue/dizziness context.,medium
+CG-0204,Anemia / fatigue,longitudinal_MCV_value,"One or more MCV values are missing, preventing reliable synthetic trend classification.",high
+CG-0205,Anemia / fatigue,symptom_duration,Symptom duration is missing for fatigue/dizziness context.,medium
+CG-0205,Anemia / fatigue,longitudinal_Hemoglobin_value,"One or more Hemoglobin values are missing, preventing reliable synthetic trend classification.",high
+CG-0207,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0207,Anemia / fatigue,longitudinal_B12_value,"One or more B12 values are missing, preventing reliable synthetic trend classification.",high
+CG-0208,Anemia / fatigue,symptom_duration,Symptom duration is missing for fatigue/dizziness context.,medium
+CG-0208,Anemia / fatigue,longitudinal_Ferritin_value,"One or more Ferritin values are missing, preventing reliable synthetic trend classification.",high
+CG-0209,Anemia / fatigue,B12_or_folate,B12 or folate context is incomplete for synthetic anemia/fatigue review.,medium
+CG-0210,Anemia / fatigue,B12_or_folate,B12 or folate context is incomplete for synthetic anemia/fatigue review.,medium
+CG-0210,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0212,Anemia / fatigue,longitudinal_Hematocrit_value,"One or more Hematocrit values are missing, preventing reliable synthetic trend classification.",high
+CG-0212,Anemia / fatigue,longitudinal_Ferritin_value,"One or more Ferritin values are missing, preventing reliable synthetic trend classification.",high
+CG-0213,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0214,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0214,Anemia / fatigue,longitudinal_Hemoglobin_value,"One or more Hemoglobin values are missing, preventing reliable synthetic trend classification.",high
+CG-0216,Anemia / fatigue,longitudinal_Folate_value,"One or more Folate values are missing, preventing reliable synthetic trend classification.",high
+CG-0217,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0217,Anemia / fatigue,longitudinal_Iron_value,"One or more Iron values are missing, preventing reliable synthetic trend classification.",high
+CG-0218,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0219,Anemia / fatigue,longitudinal_Hemoglobin_value,"One or more Hemoglobin values are missing, preventing reliable synthetic trend classification.",high
+CG-0220,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0220,Anemia / fatigue,longitudinal_Hemoglobin_value,"One or more Hemoglobin values are missing, preventing reliable synthetic trend classification.",high
+CG-0221,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0222,Anemia / fatigue,B12_or_folate,B12 or folate context is incomplete for synthetic anemia/fatigue review.,medium
+CG-0222,Anemia / fatigue,longitudinal_MCV_value,"One or more MCV values are missing, preventing reliable synthetic trend classification.",high
+CG-0223,Anemia / fatigue,longitudinal_Hematocrit_value,"One or more Hematocrit values are missing, preventing reliable synthetic trend classification.",high
+CG-0223,Anemia / fatigue,longitudinal_B12_value,"One or more B12 values are missing, preventing reliable synthetic trend classification.",high
+CG-0224,Anemia / fatigue,B12_or_folate,B12 or folate context is incomplete for synthetic anemia/fatigue review.,medium
+CG-0224,Anemia / fatigue,longitudinal_Ferritin_value,"One or more Ferritin values are missing, preventing reliable synthetic trend classification.",high
+CG-0225,Anemia / fatigue,longitudinal_Ferritin_value,"One or more Ferritin values are missing, preventing reliable synthetic trend classification.",high
+CG-0226,Anemia / fatigue,symptom_duration,Symptom duration is missing for fatigue/dizziness context.,medium
+CG-0227,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0227,Anemia / fatigue,longitudinal_Hemoglobin_value,"One or more Hemoglobin values are missing, preventing reliable synthetic trend classification.",high
+CG-0228,Anemia / fatigue,symptom_duration,Symptom duration is missing for fatigue/dizziness context.,medium
+CG-0229,Anemia / fatigue,B12_or_folate,B12 or folate context is incomplete for synthetic anemia/fatigue review.,medium
+CG-0230,Anemia / fatigue,longitudinal_Ferritin_value,"One or more Ferritin values are missing, preventing reliable synthetic trend classification.",high
+CG-0231,Anemia / fatigue,symptom_duration,Symptom duration is missing for fatigue/dizziness context.,medium
+CG-0231,Anemia / fatigue,longitudinal_Folate_value,"One or more Folate values are missing, preventing reliable synthetic trend classification.",high
+CG-0232,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0232,Anemia / fatigue,longitudinal_Hematocrit_value,"One or more Hematocrit values are missing, preventing reliable synthetic trend classification.",high
+CG-0233,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0233,Anemia / fatigue,symptom_duration,Symptom duration is missing for fatigue/dizziness context.,medium
+CG-0234,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0235,Anemia / fatigue,B12_or_folate,B12 or folate context is incomplete for synthetic anemia/fatigue review.,medium
+CG-0235,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0235,Anemia / fatigue,symptom_duration,Symptom duration is missing for fatigue/dizziness context.,medium
+CG-0235,Anemia / fatigue,longitudinal_Iron_value,"One or more Iron values are missing, preventing reliable synthetic trend classification.",high
+CG-0236,Anemia / fatigue,symptom_duration,Symptom duration is missing for fatigue/dizziness context.,medium
+CG-0236,Anemia / fatigue,longitudinal_Hemoglobin_value,"One or more Hemoglobin values are missing, preventing reliable synthetic trend classification.",high
+CG-0236,Anemia / fatigue,longitudinal_Hematocrit_value,"One or more Hematocrit values are missing, preventing reliable synthetic trend classification.",high
+CG-0236,Anemia / fatigue,longitudinal_Ferritin_value,"One or more Ferritin values are missing, preventing reliable synthetic trend classification.",high
+CG-0237,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0237,Anemia / fatigue,symptom_duration,Symptom duration is missing for fatigue/dizziness context.,medium
+CG-0238,Anemia / fatigue,longitudinal_Ferritin_value,"One or more Ferritin values are missing, preventing reliable synthetic trend classification.",high
+CG-0239,Anemia / fatigue,symptom_duration,Symptom duration is missing for fatigue/dizziness context.,medium
+CG-0240,Anemia / fatigue,B12_or_folate,B12 or folate context is incomplete for synthetic anemia/fatigue review.,medium
+CG-0240,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0240,Anemia / fatigue,symptom_duration,Symptom duration is missing for fatigue/dizziness context.,medium
+CG-0240,Anemia / fatigue,longitudinal_MCV_value,"One or more MCV values are missing, preventing reliable synthetic trend classification.",high
+CG-0241,Anemia / fatigue,longitudinal_Folate_value,"One or more Folate values are missing, preventing reliable synthetic trend classification.",high
+CG-0242,Anemia / fatigue,B12_or_folate,B12 or folate context is incomplete for synthetic anemia/fatigue review.,medium
+CG-0242,Anemia / fatigue,longitudinal_Iron_value,"One or more Iron values are missing, preventing reliable synthetic trend classification.",high
+CG-0244,Anemia / fatigue,longitudinal_Ferritin_value,"One or more Ferritin values are missing, preventing reliable synthetic trend classification.",high
+CG-0244,Anemia / fatigue,longitudinal_B12_value,"One or more B12 values are missing, preventing reliable synthetic trend classification.",high
+CG-0244,Anemia / fatigue,longitudinal_Folate_value,"One or more Folate values are missing, preventing reliable synthetic trend classification.",high
+CG-0245,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0246,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0246,Anemia / fatigue,symptom_duration,Symptom duration is missing for fatigue/dizziness context.,medium
+CG-0246,Anemia / fatigue,longitudinal_Folate_value,"One or more Folate values are missing, preventing reliable synthetic trend classification.",high
+CG-0247,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0248,Anemia / fatigue,longitudinal_Ferritin_value,"One or more Ferritin values are missing, preventing reliable synthetic trend classification.",high
+CG-0248,Anemia / fatigue,longitudinal_Folate_value,"One or more Folate values are missing, preventing reliable synthetic trend classification.",high
+CG-0249,Anemia / fatigue,B12_or_folate,B12 or folate context is incomplete for synthetic anemia/fatigue review.,medium
+CG-0250,Anemia / fatigue,ferritin,Ferritin is absent or incomplete despite fatigue/anemia context.,high
+CG-0250,Anemia / fatigue,longitudinal_B12_value,"One or more B12 values are missing, preventing reliable synthetic trend classification.",high
+CG-0251,Thyroid / endocrine pattern,medication_supplement_context,Medication/supplement context is incomplete for thyroid-pattern review.,medium
+CG-0252,Thyroid / endocrine pattern,sleep_issues_context,Sleep context is missing despite fatigue/resting-heart-rate context.,medium
+CG-0255,Thyroid / endocrine pattern,medication_supplement_context,Medication/supplement context is incomplete for thyroid-pattern review.,medium
+CG-0256,Thyroid / endocrine pattern,Free T4,Free T4 is absent or incomplete despite thyroid-pattern context.,high
+CG-0256,Thyroid / endocrine pattern,medication_supplement_context,Medication/supplement context is incomplete for thyroid-pattern review.,medium
+CG-0257,Thyroid / endocrine pattern,sleep_issues_context,Sleep context is missing despite fatigue/resting-heart-rate context.,medium
+CG-0258,Thyroid / endocrine pattern,sleep_issues_context,Sleep context is missing despite fatigue/resting-heart-rate context.,medium
+CG-0259,Thyroid / endocrine pattern,sleep_issues_context,Sleep context is missing despite fatigue/resting-heart-rate context.,medium
+CG-0260,Thyroid / endocrine pattern,sleep_issues_context,Sleep context is missing despite fatigue/resting-heart-rate context.,medium
+CG-0261,Thyroid / endocrine pattern,Free T4,Free T4 is absent or incomplete despite thyroid-pattern context.,high
+CG-0262,Thyroid / endocrine pattern,medication_supplement_context,Medication/supplement context is incomplete for thyroid-pattern review.,medium
+CG-0263,Thyroid / endocrine pattern,sleep_issues_context,Sleep context is missing despite fatigue/resting-heart-rate context.,medium
+CG-0265,Thyroid / endocrine pattern,medication_supplement_context,Medication/supplement context is incomplete for thyroid-pattern review.,medium
+CG-0266,Thyroid / endocrine pattern,medication_supplement_context,Medication/supplement context is incomplete for thyroid-pattern review.,medium
+CG-0267,Thyroid / endocrine pattern,Free T4,Free T4 is absent or incomplete despite thyroid-pattern context.,high
+CG-0267,Thyroid / endocrine pattern,sleep_issues_context,Sleep context is missing despite fatigue/resting-heart-rate context.,medium
+CG-0271,Thyroid / endocrine pattern,Free T4,Free T4 is absent or incomplete despite thyroid-pattern context.,high
+CG-0272,Thyroid / endocrine pattern,medication_supplement_context,Medication/supplement context is incomplete for thyroid-pattern review.,medium
+CG-0273,Thyroid / endocrine pattern,Free T4,Free T4 is absent or incomplete despite thyroid-pattern context.,high
+CG-0274,Thyroid / endocrine pattern,sleep_issues_context,Sleep context is missing despite fatigue/resting-heart-rate context.,medium
+CG-0275,Thyroid / endocrine pattern,longitudinal_Free T4_value,"One or more Free T4 values are missing, preventing reliable synthetic trend classification.",high
+CG-0276,Thyroid / endocrine pattern,Free T4,Free T4 is absent or incomplete despite thyroid-pattern context.,high
+CG-0276,Thyroid / endocrine pattern,longitudinal_Free T3_value,"One or more Free T3 values are missing, preventing reliable synthetic trend classification.",high
+CG-0277,Thyroid / endocrine pattern,Free T4,Free T4 is absent or incomplete despite thyroid-pattern context.,high
+CG-0277,Thyroid / endocrine pattern,sleep_issues_context,Sleep context is missing despite fatigue/resting-heart-rate context.,medium
+CG-0279,Thyroid / endocrine pattern,longitudinal_Free T4_value,"One or more Free T4 values are missing, preventing reliable synthetic trend classification.",high
+CG-0280,Thyroid / endocrine pattern,Free T4,Free T4 is absent or incomplete despite thyroid-pattern context.,high
+CG-0280,Thyroid / endocrine pattern,sleep_issues_context,Sleep context is missing despite fatigue/resting-heart-rate context.,medium
+CG-0281,Thyroid / endocrine pattern,sleep_issues_context,Sleep context is missing despite fatigue/resting-heart-rate context.,medium
+CG-0283,Thyroid / endocrine pattern,longitudinal_Free T4_value,"One or more Free T4 values are missing, preventing reliable synthetic trend classification.",high
+CG-0285,Thyroid / endocrine pattern,longitudinal_TSH_value,"One or more TSH values are missing, preventing reliable synthetic trend classification.",high
+CG-0286,Thyroid / endocrine pattern,medication_supplement_context,Medication/supplement context is incomplete for thyroid-pattern review.,medium
+CG-0286,Thyroid / endocrine pattern,longitudinal_TSH_value,"One or more TSH values are missing, preventing reliable synthetic trend classification.",high
+CG-0286,Thyroid / endocrine pattern,longitudinal_Free T4_value,"One or more Free T4 values are missing, preventing reliable synthetic trend classification.",high
+CG-0287,Thyroid / endocrine pattern,sleep_issues_context,Sleep context is missing despite fatigue/resting-heart-rate context.,medium
+CG-0288,Thyroid / endocrine pattern,medication_supplement_context,Medication/supplement context is incomplete for thyroid-pattern review.,medium
+CG-0288,Thyroid / endocrine pattern,longitudinal_Free T3_value,"One or more Free T3 values are missing, preventing reliable synthetic trend classification.",high
+CG-0290,Thyroid / endocrine pattern,medication_supplement_context,Medication/supplement context is incomplete for thyroid-pattern review.,medium
+CG-0290,Thyroid / endocrine pattern,longitudinal_Free T4_value,"One or more Free T4 values are missing, preventing reliable synthetic trend classification.",high
+CG-0291,Thyroid / endocrine pattern,sleep_issues_context,Sleep context is missing despite fatigue/resting-heart-rate context.,medium
+CG-0292,Thyroid / endocrine pattern,Free T4,Free T4 is absent or incomplete despite thyroid-pattern context.,high
+CG-0295,Thyroid / endocrine pattern,medication_supplement_context,Medication/supplement context is incomplete for thyroid-pattern review.,medium
+CG-0295,Thyroid / endocrine pattern,sleep_issues_context,Sleep context is missing despite fatigue/resting-heart-rate context.,medium
+CG-0298,Thyroid / endocrine pattern,sleep_issues_context,Sleep context is missing despite fatigue/resting-heart-rate context.,medium
+CG-0298,Thyroid / endocrine pattern,longitudinal_Free T4_value,"One or more Free T4 values are missing, preventing reliable synthetic trend classification.",high
+CG-0298,Thyroid / endocrine pattern,longitudinal_Free T3_value,"One or more Free T3 values are missing, preventing reliable synthetic trend classification.",high
+CG-0299,Thyroid / endocrine pattern,Free T4,Free T4 is absent or incomplete despite thyroid-pattern context.,high
+CG-0300,Thyroid / endocrine pattern,longitudinal_Free T3_value,"One or more Free T3 values are missing, preventing reliable synthetic trend classification.",high
+CG-0301,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0301,Medication safety / side-effect context,medication_frequency,Medication frequency is missing or inconsistently formatted.,high
+CG-0302,Medication safety / side-effect context,allergies,Allergy context is absent or unknown.,medium
+CG-0302,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0303,Medication safety / side-effect context,medication_frequency,Medication frequency is missing or inconsistently formatted.,high
+CG-0303,Medication safety / side-effect context,longitudinal_eGFR_value,"One or more eGFR values are missing, preventing reliable synthetic trend classification.",high
+CG-0305,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0305,Medication safety / side-effect context,longitudinal_ALT_value,"One or more ALT values are missing, preventing reliable synthetic trend classification.",high
+CG-0306,Medication safety / side-effect context,allergies,Allergy context is absent or unknown.,medium
+CG-0306,Medication safety / side-effect context,longitudinal_AST_value,"One or more AST values are missing, preventing reliable synthetic trend classification.",high
+CG-0307,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0308,Medication safety / side-effect context,allergies,Allergy context is absent or unknown.,medium
+CG-0309,Medication safety / side-effect context,allergies,Allergy context is absent or unknown.,medium
+CG-0309,Medication safety / side-effect context,longitudinal_eGFR_value,"One or more eGFR values are missing, preventing reliable synthetic trend classification.",high
+CG-0309,Medication safety / side-effect context,longitudinal_ALT_value,"One or more ALT values are missing, preventing reliable synthetic trend classification.",high
+CG-0310,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0310,Medication safety / side-effect context,longitudinal_eGFR_value,"One or more eGFR values are missing, preventing reliable synthetic trend classification.",high
+CG-0311,Medication safety / side-effect context,longitudinal_Creatinine_value,"One or more Creatinine values are missing, preventing reliable synthetic trend classification.",high
+CG-0311,Medication safety / side-effect context,longitudinal_ALT_value,"One or more ALT values are missing, preventing reliable synthetic trend classification.",high
+CG-0312,Medication safety / side-effect context,allergies,Allergy context is absent or unknown.,medium
+CG-0314,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0315,Medication safety / side-effect context,medication_frequency,Medication frequency is missing or inconsistently formatted.,high
+CG-0316,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0316,Medication safety / side-effect context,longitudinal_ALT_value,"One or more ALT values are missing, preventing reliable synthetic trend classification.",high
+CG-0317,Medication safety / side-effect context,medication_start_date,"Medication start date is missing, limiting symptom-timing review.",medium
+CG-0317,Medication safety / side-effect context,longitudinal_eGFR_value,"One or more eGFR values are missing, preventing reliable synthetic trend classification.",high
+CG-0318,Medication safety / side-effect context,medication_frequency,Medication frequency is missing or inconsistently formatted.,high
+CG-0318,Medication safety / side-effect context,medication_start_date,"Medication start date is missing, limiting symptom-timing review.",medium
+CG-0319,Medication safety / side-effect context,allergies,Allergy context is absent or unknown.,medium
+CG-0319,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0320,Medication safety / side-effect context,longitudinal_eGFR_value,"One or more eGFR values are missing, preventing reliable synthetic trend classification.",high
+CG-0321,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0321,Medication safety / side-effect context,longitudinal_Creatinine_value,"One or more Creatinine values are missing, preventing reliable synthetic trend classification.",high
+CG-0322,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0323,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0325,Medication safety / side-effect context,allergies,Allergy context is absent or unknown.,medium
+CG-0326,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0326,Medication safety / side-effect context,medication_frequency,Medication frequency is missing or inconsistently formatted.,high
+CG-0327,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0327,Medication safety / side-effect context,medication_frequency,Medication frequency is missing or inconsistently formatted.,high
+CG-0327,Medication safety / side-effect context,longitudinal_Creatinine_value,"One or more Creatinine values are missing, preventing reliable synthetic trend classification.",high
+CG-0328,Medication safety / side-effect context,medication_start_date,"Medication start date is missing, limiting symptom-timing review.",medium
+CG-0328,Medication safety / side-effect context,longitudinal_AST_value,"One or more AST values are missing, preventing reliable synthetic trend classification.",high
+CG-0329,Medication safety / side-effect context,medication_frequency,Medication frequency is missing or inconsistently formatted.,high
+CG-0330,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0330,Medication safety / side-effect context,longitudinal_eGFR_value,"One or more eGFR values are missing, preventing reliable synthetic trend classification.",high
+CG-0331,Medication safety / side-effect context,medication_frequency,Medication frequency is missing or inconsistently formatted.,high
+CG-0331,Medication safety / side-effect context,longitudinal_ALT_value,"One or more ALT values are missing, preventing reliable synthetic trend classification.",high
+CG-0332,Medication safety / side-effect context,longitudinal_Creatinine_value,"One or more Creatinine values are missing, preventing reliable synthetic trend classification.",high
+CG-0334,Medication safety / side-effect context,allergies,Allergy context is absent or unknown.,medium
+CG-0334,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0334,Medication safety / side-effect context,longitudinal_AST_value,"One or more AST values are missing, preventing reliable synthetic trend classification.",high
+CG-0335,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0337,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0338,Medication safety / side-effect context,longitudinal_eGFR_value,"One or more eGFR values are missing, preventing reliable synthetic trend classification.",high
+CG-0341,Medication safety / side-effect context,longitudinal_AST_value,"One or more AST values are missing, preventing reliable synthetic trend classification.",high
+CG-0342,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0342,Medication safety / side-effect context,medication_frequency,Medication frequency is missing or inconsistently formatted.,high
+CG-0342,Medication safety / side-effect context,medication_start_date,"Medication start date is missing, limiting symptom-timing review.",medium
+CG-0344,Medication safety / side-effect context,longitudinal_Creatinine_value,"One or more Creatinine values are missing, preventing reliable synthetic trend classification.",high
+CG-0345,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0345,Medication safety / side-effect context,medication_frequency,Medication frequency is missing or inconsistently formatted.,high
+CG-0345,Medication safety / side-effect context,longitudinal_AST_value,"One or more AST values are missing, preventing reliable synthetic trend classification.",high
+CG-0346,Medication safety / side-effect context,medication_start_date,"Medication start date is missing, limiting symptom-timing review.",medium
+CG-0348,Medication safety / side-effect context,allergies,Allergy context is absent or unknown.,medium
+CG-0348,Medication safety / side-effect context,medication_start_date,"Medication start date is missing, limiting symptom-timing review.",medium
+CG-0348,Medication safety / side-effect context,longitudinal_eGFR_value,"One or more eGFR values are missing, preventing reliable synthetic trend classification.",high
+CG-0349,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0350,Medication safety / side-effect context,allergies,Allergy context is absent or unknown.,medium
+CG-0350,Medication safety / side-effect context,medication_dose,Medication dose is missing or inconsistently formatted.,high
+CG-0350,Medication safety / side-effect context,medication_frequency,Medication frequency is missing or inconsistently formatted.,high
+CG-0351,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0352,Inflammation / autoimmune signal,symptom_duration,Symptom duration is missing for joint pain/rash/fatigue context.,medium
+CG-0353,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0354,Inflammation / autoimmune signal,longitudinal_ESR_value,"One or more ESR values are missing, preventing reliable synthetic trend classification.",high
+CG-0354,Inflammation / autoimmune signal,longitudinal_WBC_value,"One or more WBC values are missing, preventing reliable synthetic trend classification.",high
+CG-0354,Inflammation / autoimmune signal,longitudinal_ANA_value,"One or more ANA values are missing, preventing reliable synthetic trend classification.",high
+CG-0355,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high
+CG-0355,Inflammation / autoimmune signal,longitudinal_CRP_value,"One or more CRP values are missing, preventing reliable synthetic trend classification.",high
+CG-0356,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high
+CG-0356,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0357,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high
+CG-0357,Inflammation / autoimmune signal,longitudinal_ESR_value,"One or more ESR values are missing, preventing reliable synthetic trend classification.",high
+CG-0358,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0359,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0359,Inflammation / autoimmune signal,longitudinal_CRP_value,"One or more CRP values are missing, preventing reliable synthetic trend classification.",high
+CG-0360,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0361,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high
+CG-0361,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0361,Inflammation / autoimmune signal,longitudinal_CRP_value,"One or more CRP values are missing, preventing reliable synthetic trend classification.",high
+CG-0362,Inflammation / autoimmune signal,longitudinal_ESR_value,"One or more ESR values are missing, preventing reliable synthetic trend classification.",high
+CG-0362,Inflammation / autoimmune signal,longitudinal_WBC_value,"One or more WBC values are missing, preventing reliable synthetic trend classification.",high
+CG-0363,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high
+CG-0363,Inflammation / autoimmune signal,longitudinal_CRP_value,"One or more CRP values are missing, preventing reliable synthetic trend classification.",high
+CG-0364,Inflammation / autoimmune signal,symptom_duration,Symptom duration is missing for joint pain/rash/fatigue context.,medium
+CG-0364,Inflammation / autoimmune signal,longitudinal_ANA_value,"One or more ANA values are missing, preventing reliable synthetic trend classification.",high
+CG-0365,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high
+CG-0365,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0366,Inflammation / autoimmune signal,symptom_duration,Symptom duration is missing for joint pain/rash/fatigue context.,medium
+CG-0366,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0367,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0368,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0369,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0369,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high
+CG-0370,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high
+CG-0371,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0372,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0372,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high
+CG-0372,Inflammation / autoimmune signal,symptom_duration,Symptom duration is missing for joint pain/rash/fatigue context.,medium
+CG-0372,Inflammation / autoimmune signal,longitudinal_ESR_value,"One or more ESR values are missing, preventing reliable synthetic trend classification.",high
+CG-0374,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0375,Inflammation / autoimmune signal,symptom_duration,Symptom duration is missing for joint pain/rash/fatigue context.,medium
+CG-0375,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0376,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high
+CG-0377,Inflammation / autoimmune signal,symptom_duration,Symptom duration is missing for joint pain/rash/fatigue context.,medium
+CG-0378,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0379,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high
+CG-0380,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high
+CG-0380,Inflammation / autoimmune signal,symptom_duration,Symptom duration is missing for joint pain/rash/fatigue context.,medium
+CG-0380,Inflammation / autoimmune signal,longitudinal_CRP_value,"One or more CRP values are missing, preventing reliable synthetic trend classification.",high
+CG-0381,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0382,Inflammation / autoimmune signal,symptom_duration,Symptom duration is missing for joint pain/rash/fatigue context.,medium
+CG-0383,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0383,Inflammation / autoimmune signal,symptom_duration,Symptom duration is missing for joint pain/rash/fatigue context.,medium
+CG-0383,Inflammation / autoimmune signal,longitudinal_CRP_value,"One or more CRP values are missing, preventing reliable synthetic trend classification.",high
+CG-0384,Inflammation / autoimmune signal,symptom_duration,Symptom duration is missing for joint pain/rash/fatigue context.,medium
+CG-0385,Inflammation / autoimmune signal,symptom_duration,Symptom duration is missing for joint pain/rash/fatigue context.,medium
+CG-0386,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high
+CG-0387,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0388,Inflammation / autoimmune signal,symptom_duration,Symptom duration is missing for joint pain/rash/fatigue context.,medium
+CG-0389,Inflammation / autoimmune signal,symptom_duration,Symptom duration is missing for joint pain/rash/fatigue context.,medium
+CG-0390,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high
+CG-0390,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0391,Inflammation / autoimmune signal,symptom_duration,Symptom duration is missing for joint pain/rash/fatigue context.,medium
+CG-0392,Inflammation / autoimmune signal,symptom_duration,Symptom duration is missing for joint pain/rash/fatigue context.,medium
+CG-0392,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0393,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0394,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0395,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0395,Inflammation / autoimmune signal,longitudinal_CRP_value,"One or more CRP values are missing, preventing reliable synthetic trend classification.",high
+CG-0396,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high
+CG-0396,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0397,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0397,Inflammation / autoimmune signal,symptom_duration,Symptom duration is missing for joint pain/rash/fatigue context.,medium
+CG-0398,Inflammation / autoimmune signal,ANA,Optional ANA context is absent or incomplete.,medium
+CG-0398,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high
+CG-0400,Inflammation / autoimmune signal,infection_history,Infection history is absent despite inflammatory-marker context.,high

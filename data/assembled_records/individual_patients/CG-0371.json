@@ -1,0 +1,449 @@
+{
+  "patient_id": "CG-0371",
+  "scenario_type": "inflammation_autoimmune_signal",
+  "profile": {
+    "patient_id": "CG-0371",
+    "scenario_type": "inflammation_autoimmune_signal",
+    "age": 38,
+    "sex": "male",
+    "race_ethnicity_synthetic": "White",
+    "height_cm": 180.3,
+    "synthetic_context_summary": "38-year-old male in inflammation / autoimmune signal scenario with increasing CRP over three synthetic years, no major planned missing fields. reports joint pain for several weeks.",
+    "data_generation_note": "Completely synthetic record for CareGraph testing; not clinical advice."
+  },
+  "encounters": [
+    {
+      "encounter_id": "ENC-CG-0371-1",
+      "patient_id": "CG-0371",
+      "encounter_year": "Year 1",
+      "encounter_date": "2023-03-03 00:00:00",
+      "encounter_type": "telehealth",
+      "notes": "partial intake"
+    },
+    {
+      "encounter_id": "ENC-CG-0371-2",
+      "patient_id": "CG-0371",
+      "encounter_year": "Year 2",
+      "encounter_date": "2024-03-31 00:00:00",
+      "encounter_type": "lab review",
+      "notes": "partial intake"
+    },
+    {
+      "encounter_id": "ENC-CG-0371-3",
+      "patient_id": "CG-0371",
+      "encounter_year": "Year 3",
+      "encounter_date": "2025-02-03 00:00:00",
+      "encounter_type": "annual visit",
+      "notes": "partial intake"
+    }
+  ],
+  "labs": [
+    {
+      "lab_id": "LAB-CG-0371-1-CRP",
+      "patient_id": "CG-0371",
+      "encounter_id": "ENC-CG-0371-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-03-04 00:00:00",
+      "lab_name": "C reactive protein",
+      "canonical_lab_name": "CRP",
+      "lab_value": "8.5",
+      "unit": "mg/L",
+      "reference_range_low": NaN,
+      "reference_range_high": 3.0,
+      "source": "scanned report"
+    },
+    {
+      "lab_id": "LAB-CG-0371-2-CRP",
+      "patient_id": "CG-0371",
+      "encounter_id": "ENC-CG-0371-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-03-23 00:00:00",
+      "lab_name": "C reactive protein",
+      "canonical_lab_name": "CRP",
+      "lab_value": "11.6",
+      "unit": "mg/L",
+      "reference_range_low": NaN,
+      "reference_range_high": 3.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0371-3-CRP",
+      "patient_id": "CG-0371",
+      "encounter_id": "ENC-CG-0371-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-02-13 00:00:00",
+      "lab_name": "C-reactive protein",
+      "canonical_lab_name": "CRP",
+      "lab_value": "13.9",
+      "unit": "mg/L",
+      "reference_range_low": NaN,
+      "reference_range_high": 3.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0371-1-ESR",
+      "patient_id": "CG-0371",
+      "encounter_id": "ENC-CG-0371-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-03-10 00:00:00",
+      "lab_name": "Erythrocyte sedimentation rate",
+      "canonical_lab_name": "ESR",
+      "lab_value": "6.0",
+      "unit": "mm/hr",
+      "reference_range_low": NaN,
+      "reference_range_high": 20.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0371-2-ESR",
+      "patient_id": "CG-0371",
+      "encounter_id": "ENC-CG-0371-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-03-31 00:00:00",
+      "lab_name": "ESR",
+      "canonical_lab_name": "ESR",
+      "lab_value": "13.0",
+      "unit": "mm/hr",
+      "reference_range_low": NaN,
+      "reference_range_high": 20.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0371-3-ESR",
+      "patient_id": "CG-0371",
+      "encounter_id": "ENC-CG-0371-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-02-12 00:00:00",
+      "lab_name": "ESR",
+      "canonical_lab_name": "ESR",
+      "lab_value": "16.0",
+      "unit": "mm/hr",
+      "reference_range_low": NaN,
+      "reference_range_high": 20.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0371-1-WBC",
+      "patient_id": "CG-0371",
+      "encounter_id": "ENC-CG-0371-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-03-11 00:00:00",
+      "lab_name": "Leukocytes",
+      "canonical_lab_name": "WBC",
+      "lab_value": "7.3",
+      "unit": "10^3/uL",
+      "reference_range_low": 4.0,
+      "reference_range_high": 11.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0371-2-WBC",
+      "patient_id": "CG-0371",
+      "encounter_id": "ENC-CG-0371-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-03-28 00:00:00",
+      "lab_name": "WBC",
+      "canonical_lab_name": "WBC",
+      "lab_value": "7.2",
+      "unit": "10^3/uL",
+      "reference_range_low": 4.0,
+      "reference_range_high": 11.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0371-3-WBC",
+      "patient_id": "CG-0371",
+      "encounter_id": "ENC-CG-0371-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-01-28 00:00:00",
+      "lab_name": "Leukocytes",
+      "canonical_lab_name": "WBC",
+      "lab_value": "7.1",
+      "unit": "10^3/uL",
+      "reference_range_low": 4.0,
+      "reference_range_high": 11.0,
+      "source": "manual entry"
+    }
+  ],
+  "trends": [
+    {
+      "patient_id": "CG-0371",
+      "lab_name": "CRP",
+      "predicted_trend": "increasing"
+    },
+    {
+      "patient_id": "CG-0371",
+      "lab_name": "ESR",
+      "predicted_trend": "increasing"
+    },
+    {
+      "patient_id": "CG-0371",
+      "lab_name": "WBC",
+      "predicted_trend": "stable"
+    }
+  ],
+  "missing_context": [
+    {
+      "patient_id": "CG-0371",
+      "scenario_type": "inflammation_autoimmune_signal",
+      "missing_field": "symptom_duration",
+      "reason": "Symptom duration helps interpret inflammatory symptoms.",
+      "priority": "medium"
+    },
+    {
+      "patient_id": "CG-0371",
+      "scenario_type": "inflammation_autoimmune_signal",
+      "missing_field": "infection_history",
+      "reason": "Infection history helps avoid overinterpreting inflammatory markers.",
+      "priority": "high"
+    }
+  ],
+  "symptoms": [
+    {
+      "patient_id": "CG-0371",
+      "symptom_id": "SYM-CG-0371-02",
+      "symptom_name": "fatigue",
+      "present": "yes",
+      "severity_0_to_10": 3,
+      "onset_date": "2022-12-05 00:00:00",
+      "duration_text": "3 months",
+      "notes": "intermittent"
+    },
+    {
+      "patient_id": "CG-0371",
+      "symptom_id": "SYM-CG-0371-01",
+      "symptom_name": "joint pain",
+      "present": "yes",
+      "severity_0_to_10": 3,
+      "onset_date": "2023-01-16 00:00:00",
+      "duration_text": "several weeks",
+      "notes": "intermittent"
+    }
+  ],
+  "medications": [
+    {
+      "patient_id": "CG-0371",
+      "medication_id": "MED-CG-0371-01",
+      "medication_name": "ibuprofen",
+      "dose": null,
+      "frequency": "daily",
+      "start_date": "2023-03-23 00:00:00",
+      "stop_date": null,
+      "source": "encounter note",
+      "temporal_relationship_to_symptom": "started_after_symptom_onset"
+    }
+  ],
+  "vitals": [
+    {
+      "patient_id": "CG-0371",
+      "encounter_id": "ENC-CG-0371-1",
+      "encounter_year": "Year 1",
+      "systolic_bp": "114",
+      "diastolic_bp": "83",
+      "blood_pressure": "114/83",
+      "weight_kg": "61.2",
+      "bmi": "18.8",
+      "height_cm": 180.3,
+      "resting_heart_rate": null,
+      "vital_data_quality_note": "complete"
+    },
+    {
+      "patient_id": "CG-0371",
+      "encounter_id": "ENC-CG-0371-2",
+      "encounter_year": "Year 2",
+      "systolic_bp": "113",
+      "diastolic_bp": "78",
+      "blood_pressure": "113/78",
+      "weight_kg": "61.2",
+      "bmi": "18.8",
+      "height_cm": 180.3,
+      "resting_heart_rate": "65",
+      "vital_data_quality_note": "manual entry"
+    },
+    {
+      "patient_id": "CG-0371",
+      "encounter_id": "ENC-CG-0371-3",
+      "encounter_year": "Year 3",
+      "systolic_bp": "unknown",
+      "diastolic_bp": "81",
+      "blood_pressure": null,
+      "weight_kg": "61.0",
+      "bmi": "18.8",
+      "height_cm": 180.3,
+      "resting_heart_rate": "57",
+      "vital_data_quality_note": "complete"
+    }
+  ],
+  "lifestyle": [
+    {
+      "patient_id": "CG-0371",
+      "encounter_year": "Year 1",
+      "activity_level": "moderate",
+      "smoking_status": "never",
+      "alcohol_use": "none",
+      "supplement_history": "protein powder",
+      "sleep_hours_reported": "5.4",
+      "stress_level": "moderate",
+      "recent_illness_or_infection_history": "unknown",
+      "diet_context": "low iron intake"
+    },
+    {
+      "patient_id": "CG-0371",
+      "encounter_year": "Year 2",
+      "activity_level": "high",
+      "smoking_status": "never",
+      "alcohol_use": "light",
+      "supplement_history": "multivitamin",
+      "sleep_hours_reported": "6.1",
+      "stress_level": "high",
+      "recent_illness_or_infection_history": "none reported",
+      "diet_context": "variable"
+    },
+    {
+      "patient_id": "CG-0371",
+      "encounter_year": "Year 3",
+      "activity_level": "high",
+      "smoking_status": "former",
+      "alcohol_use": "none",
+      "supplement_history": "herbal supplement",
+      "sleep_hours_reported": "6.7",
+      "stress_level": "unknown",
+      "recent_illness_or_infection_history": "unknown",
+      "diet_context": "low iron intake"
+    }
+  ],
+  "family_history": [
+    {
+      "patient_id": "CG-0371",
+      "family_history_id": "FH-CG-0371-01",
+      "relative": "mother",
+      "condition": "diabetes",
+      "status": "present",
+      "notes": "self-reported"
+    },
+    {
+      "patient_id": "CG-0371",
+      "family_history_id": "FH-CG-0371-02",
+      "relative": "grandparent",
+      "condition": "heart disease",
+      "status": "present",
+      "notes": "not asked this visit"
+    },
+    {
+      "patient_id": "CG-0371",
+      "family_history_id": "FH-CG-0371-03",
+      "relative": "father",
+      "condition": "kidney disease",
+      "status": "absent",
+      "notes": "self-reported"
+    },
+    {
+      "patient_id": "CG-0371",
+      "family_history_id": "FH-CG-0371-04",
+      "relative": "sibling",
+      "condition": "autoimmune disease",
+      "status": "absent",
+      "notes": null
+    }
+  ],
+  "medical_history": [
+    {
+      "patient_id": "CG-0371",
+      "condition_name": "diabetes history",
+      "status": "not_reported",
+      "source": "patient-reported",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0371",
+      "condition_name": "hypertension history",
+      "status": "reported",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0371",
+      "condition_name": "kidney condition history",
+      "status": "unknown",
+      "source": "patient-reported",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0371",
+      "condition_name": "liver condition history",
+      "status": "unknown",
+      "source": "patient-reported",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0371",
+      "condition_name": "thyroid condition history",
+      "status": "not_reported",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0371",
+      "condition_name": "anemia history",
+      "status": null,
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0371",
+      "condition_name": "autoimmune condition history",
+      "status": "not_reported",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0371",
+      "condition_name": "allergies",
+      "status": "none reported",
+      "source": "patient-reported",
+      "notes": null
+    }
+  ],
+  "wearables": [
+    {
+      "patient_id": "CG-0371",
+      "encounter_year": "Year 1",
+      "resting_heart_rate": "62",
+      "hrv_ms": "59",
+      "sleep_hours": "5.7",
+      "steps": "11639",
+      "activity_minutes": "22",
+      "wearable_data_quality": "manual import"
+    },
+    {
+      "patient_id": "CG-0371",
+      "encounter_year": "Year 2",
+      "resting_heart_rate": "65",
+      "hrv_ms": "64",
+      "sleep_hours": "6.3",
+      "steps": null,
+      "activity_minutes": "33",
+      "wearable_data_quality": "complete"
+    },
+    {
+      "patient_id": "CG-0371",
+      "encounter_year": "Year 3",
+      "resting_heart_rate": "67",
+      "hrv_ms": "62",
+      "sleep_hours": "6.2",
+      "steps": "10118",
+      "activity_minutes": "24",
+      "wearable_data_quality": "device not worn"
+    }
+  ],
+  "record_summary": {
+    "num_encounters": 3,
+    "num_labs": 9,
+    "num_trends": 3,
+    "num_missing_context_flags": 2,
+    "num_symptoms": 2,
+    "num_medications": 1,
+    "num_vitals": 3,
+    "num_wearable_rows": 3
+  }
+}

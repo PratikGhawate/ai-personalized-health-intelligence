@@ -1,0 +1,726 @@
+patient_id,symptom_id,symptom_name,present,severity_0_to_10,onset_date,duration_text,notes
+CG-0001,SYM-CG-0001-01,fatigue,yes,1,2022-11-25,3 months,
+CG-0001,SYM-CG-0001-02,increased thirst,yes,1,2023-03-26,unknown,worse with poor sleep
+CG-0001,SYM-CG-0001-03,none reported,no,0,2023-03-28,2 weeks,nonspecific
+CG-0002,SYM-CG-0002-01,increased thirst,yes,2,2022-12-05,several weeks,intermittent
+CG-0002,SYM-CG-0002-02,none reported,no,0,2022-11-16,2 weeks,intermittent
+CG-0003,SYM-CG-0003-01,fatigue,yes,4,2023-01-04,2 months,intermittent
+CG-0003,SYM-CG-0003-02,increased thirst,yes,1,2022-11-29,2 weeks,not linked to clear trigger
+CG-0003,SYM-CG-0003-03,none reported,no,0,2022-12-06,2 weeks,
+CG-0004,SYM-CG-0004-01,none reported,no,0,2023-01-10,1 month,intermittent
+CG-0005,SYM-CG-0005-01,fatigue,yes,7,2023-03-07,,intermittent
+CG-0006,SYM-CG-0006-01,fatigue,yes,5,2022-09-26,1 month,
+CG-0007,SYM-CG-0007-01,increased thirst,yes,5,2022-12-28,2 weeks,worse with poor sleep
+CG-0007,SYM-CG-0007-02,fatigue,yes,4,2022-12-02,2 months,nonspecific
+CG-0008,SYM-CG-0008-01,fatigue,yes,1,2022-12-10,2 months,
+CG-0009,SYM-CG-0009-01,fatigue,yes,6,2023-01-11,2 weeks,not linked to clear trigger
+CG-0010,SYM-CG-0010-01,none reported,no,0,2023-01-23,2 months,
+CG-0010,SYM-CG-0010-02,fatigue,yes,6,2023-01-04,2 months,worse with poor sleep
+CG-0011,SYM-CG-0011-01,increased thirst,yes,5,2023-02-11,3 months,worse with poor sleep
+CG-0011,SYM-CG-0011-02,none reported,no,0,2022-11-02,1 month,
+CG-0012,SYM-CG-0012-01,none reported,no,0,2022-12-20,intermittent,intermittent
+CG-0012,SYM-CG-0012-02,increased thirst,yes,6,2022-12-26,unknown,nonspecific
+CG-0013,SYM-CG-0013-01,none reported,no,0,2022-12-03,,worse with poor sleep
+CG-0014,SYM-CG-0014-01,none reported,no,0,2022-12-06,2 months,intermittent
+CG-0014,SYM-CG-0014-02,increased thirst,yes,5,2022-09-19,intermittent,nonspecific
+CG-0014,SYM-CG-0014-03,fatigue,yes,3,2023-01-14,1 month,
+CG-0015,SYM-CG-0015-01,increased thirst,yes,3,2022-10-13,intermittent,not linked to clear trigger
+CG-0016,SYM-CG-0016-01,none reported,no,0,2022-09-13,3 months,nonspecific
+CG-0016,SYM-CG-0016-02,fatigue,yes,1,2022-10-17,1 month,intermittent
+CG-0017,SYM-CG-0017-01,fatigue,yes,4,2022-12-25,2 weeks,nonspecific
+CG-0017,SYM-CG-0017-02,increased thirst,yes,7,2023-01-01,intermittent,worse with poor sleep
+CG-0018,SYM-CG-0018-01,increased thirst,yes,1,2022-10-26,2 weeks,nonspecific
+CG-0019,SYM-CG-0019-01,none reported,no,0,2022-10-09,2 months,not linked to clear trigger
+CG-0019,SYM-CG-0019-02,increased thirst,yes,1,2022-12-19,,worse with poor sleep
+CG-0020,SYM-CG-0020-01,increased thirst,yes,1,2022-09-05,2 months,
+CG-0020,SYM-CG-0020-02,fatigue,yes,3,2022-11-20,intermittent,
+CG-0021,SYM-CG-0021-01,none reported,no,0,2023-03-31,2 months,nonspecific
+CG-0022,SYM-CG-0022-01,increased thirst,yes,4,2022-10-31,unknown,intermittent
+CG-0023,SYM-CG-0023-01,fatigue,yes,1,2022-12-08,1 month,
+CG-0023,SYM-CG-0023-02,none reported,no,0,2022-12-15,,not linked to clear trigger
+CG-0024,SYM-CG-0024-01,fatigue,yes,2,2023-01-30,2 months,worse with poor sleep
+CG-0024,SYM-CG-0024-02,none reported,no,0,2022-11-18,intermittent,nonspecific
+CG-0024,SYM-CG-0024-03,increased thirst,yes,4,2023-03-01,2 months,not linked to clear trigger
+CG-0025,SYM-CG-0025-01,none reported,no,0,2022-11-13,2 months,not linked to clear trigger
+CG-0026,SYM-CG-0026-01,none reported,no,0,2022-10-16,,nonspecific
+CG-0027,SYM-CG-0027-01,fatigue,yes,6,2022-11-11,2 weeks,nonspecific
+CG-0028,SYM-CG-0028-01,increased thirst,yes,6,2022-09-20,2 weeks,intermittent
+CG-0028,SYM-CG-0028-02,none reported,no,0,2023-01-14,2 months,not linked to clear trigger
+CG-0029,SYM-CG-0029-01,fatigue,yes,3,2022-10-20,several weeks,
+CG-0030,SYM-CG-0030-01,increased thirst,yes,3,2023-01-19,,intermittent
+CG-0030,SYM-CG-0030-02,none reported,no,0,2022-09-17,unknown,intermittent
+CG-0030,SYM-CG-0030-03,fatigue,yes,1,2022-12-03,1 month,worse with poor sleep
+CG-0031,SYM-CG-0031-01,fatigue,yes,6,2022-10-25,3 months,nonspecific
+CG-0031,SYM-CG-0031-02,none reported,no,0,2023-03-27,2 months,intermittent
+CG-0031,SYM-CG-0031-03,increased thirst,yes,4,2022-12-28,2 weeks,not linked to clear trigger
+CG-0032,SYM-CG-0032-01,increased thirst,yes,3,2022-11-24,1 month,worse with poor sleep
+CG-0032,SYM-CG-0032-02,fatigue,yes,5,2023-04-08,unknown,nonspecific
+CG-0032,SYM-CG-0032-03,none reported,no,0,2022-12-11,intermittent,nonspecific
+CG-0033,SYM-CG-0033-01,increased thirst,yes,5,2022-11-11,3 months,intermittent
+CG-0034,SYM-CG-0034-01,fatigue,yes,7,None,3 months,worse with poor sleep
+CG-0034,SYM-CG-0034-02,none reported,no,0,,several weeks,intermittent
+CG-0035,SYM-CG-0035-01,increased thirst,yes,1,,1 month,not linked to clear trigger
+CG-0036,SYM-CG-0036-01,fatigue,yes,4,2022-12-30,,nonspecific
+CG-0037,SYM-CG-0037-01,increased thirst,yes,1,2023-02-09,2 months,not linked to clear trigger
+CG-0038,SYM-CG-0038-01,increased thirst,yes,4,2023-02-03,2 months,nonspecific
+CG-0038,SYM-CG-0038-02,fatigue,yes,2,unknown,unknown,not linked to clear trigger
+CG-0039,SYM-CG-0039-01,increased thirst,yes,4,2022-10-02,2 weeks,intermittent
+CG-0039,SYM-CG-0039-02,fatigue,yes,3,2022-12-15,,nonspecific
+CG-0040,SYM-CG-0040-01,none reported,no,0,2023-02-11,3 months,nonspecific
+CG-0040,SYM-CG-0040-02,fatigue,yes,7,2022-12-18,2 weeks,intermittent
+CG-0041,SYM-CG-0041-01,fatigue,yes,1,2022-09-15,2 weeks,not linked to clear trigger
+CG-0041,SYM-CG-0041-02,none reported,no,0,2022-12-19,unknown,not linked to clear trigger
+CG-0042,SYM-CG-0042-01,increased thirst,yes,3,2023-03-25,1 month,nonspecific
+CG-0042,SYM-CG-0042-02,none reported,no,0,2023-03-30,unknown,
+CG-0042,SYM-CG-0042-03,fatigue,yes,1,2023-02-03,1 month,nonspecific
+CG-0043,SYM-CG-0043-01,none reported,no,0,2022-12-20,unknown,intermittent
+CG-0043,SYM-CG-0043-02,increased thirst,yes,5,2022-09-05,3 months,nonspecific
+CG-0044,SYM-CG-0044-01,increased thirst,yes,2,2022-11-26,unknown,intermittent
+CG-0045,SYM-CG-0045-01,fatigue,yes,7,2023-02-14,2 months,intermittent
+CG-0045,SYM-CG-0045-02,increased thirst,yes,1,2022-12-19,1 month,intermittent
+CG-0045,SYM-CG-0045-03,none reported,no,0,2023-01-07,several weeks,nonspecific
+CG-0046,SYM-CG-0046-01,none reported,no,0,2022-10-05,2 weeks,nonspecific
+CG-0046,SYM-CG-0046-02,increased thirst,yes,2,2023-02-19,3 months,nonspecific
+CG-0047,SYM-CG-0047-01,fatigue,yes,7,2022-08-18,1 month,nonspecific
+CG-0048,SYM-CG-0048-01,fatigue,yes,6,2023-01-01,1 month,not linked to clear trigger
+CG-0048,SYM-CG-0048-02,increased thirst,yes,1,2022-11-16,intermittent,
+CG-0049,SYM-CG-0049-01,fatigue,yes,5,,2 months,nonspecific
+CG-0050,SYM-CG-0050-01,increased thirst,yes,2,2022-08-13,intermittent,
+CG-0050,SYM-CG-0050-02,fatigue,yes,3,2022-10-02,2 months,
+CG-0051,SYM-CG-0051-01,fatigue,yes,2,2023-03-27,unknown,nonspecific
+CG-0051,SYM-CG-0051-02,none reported,no,0,2022-12-17,2 weeks,worse with poor sleep
+CG-0051,SYM-CG-0051-03,shortness of breath on exertion,yes,7,2022-12-07,unknown,worse with poor sleep
+CG-0052,SYM-CG-0052-01,none reported,no,0,2022-09-26,several weeks,
+CG-0052,SYM-CG-0052-02,fatigue,yes,4,2022-08-15,2 weeks,not linked to clear trigger
+CG-0053,SYM-CG-0053-01,shortness of breath on exertion,yes,7,2022-12-26,3 months,nonspecific
+CG-0053,SYM-CG-0053-02,fatigue,yes,4,2023-02-28,,worse with poor sleep
+CG-0054,SYM-CG-0054-01,fatigue,yes,2,2022-11-11,2 weeks,not linked to clear trigger
+CG-0055,SYM-CG-0055-01,fatigue,yes,2,2022-07-31,intermittent,nonspecific
+CG-0055,SYM-CG-0055-02,shortness of breath on exertion,yes,6,2022-11-09,1 month,intermittent
+CG-0055,SYM-CG-0055-03,none reported,no,0,2022-08-13,2 months,not linked to clear trigger
+CG-0056,SYM-CG-0056-01,none reported,no,0,2022-12-08,1 month,not linked to clear trigger
+CG-0056,SYM-CG-0056-02,fatigue,yes,3,2023-01-01,2 months,nonspecific
+CG-0057,SYM-CG-0057-01,fatigue,yes,4,2022-07-12,intermittent,nonspecific
+CG-0057,SYM-CG-0057-02,shortness of breath on exertion,yes,4,2022-08-19,intermittent,
+CG-0058,SYM-CG-0058-01,shortness of breath on exertion,yes,1,2022-12-30,intermittent,nonspecific
+CG-0058,SYM-CG-0058-02,fatigue,yes,2,2022-09-12,1 month,not linked to clear trigger
+CG-0059,SYM-CG-0059-01,none reported,no,0,2023-03-12,1 month,not linked to clear trigger
+CG-0059,SYM-CG-0059-02,shortness of breath on exertion,yes,7,2022-11-03,1 month,nonspecific
+CG-0060,SYM-CG-0060-01,none reported,no,0,,intermittent,not linked to clear trigger
+CG-0061,SYM-CG-0061-01,shortness of breath on exertion,yes,3,2022-09-01,intermittent,
+CG-0061,SYM-CG-0061-02,fatigue,yes,6,2022-10-20,1 month,nonspecific
+CG-0062,SYM-CG-0062-01,fatigue,yes,2,2022-11-22,intermittent,nonspecific
+CG-0062,SYM-CG-0062-02,shortness of breath on exertion,yes,1,2023-03-24,2 months,not linked to clear trigger
+CG-0063,SYM-CG-0063-01,shortness of breath on exertion,yes,1,2022-09-16,,nonspecific
+CG-0064,SYM-CG-0064-01,fatigue,yes,6,2022-12-16,2 months,nonspecific
+CG-0065,SYM-CG-0065-01,none reported,no,0,2023-01-11,several weeks,intermittent
+CG-0065,SYM-CG-0065-02,fatigue,yes,1,2022-09-26,2 months,nonspecific
+CG-0066,SYM-CG-0066-01,fatigue,yes,6,,2 months,nonspecific
+CG-0066,SYM-CG-0066-02,none reported,no,0,2022-12-09,1 month,worse with poor sleep
+CG-0066,SYM-CG-0066-03,shortness of breath on exertion,yes,5,2023-01-10,2 months,not linked to clear trigger
+CG-0067,SYM-CG-0067-01,none reported,no,0,2022-09-15,,worse with poor sleep
+CG-0068,SYM-CG-0068-01,shortness of breath on exertion,yes,3,2023-01-14,1 month,intermittent
+CG-0069,SYM-CG-0069-01,none reported,no,0,2022-11-17,2 months,not linked to clear trigger
+CG-0070,SYM-CG-0070-01,shortness of breath on exertion,yes,6,2022-10-12,3 months,worse with poor sleep
+CG-0071,SYM-CG-0071-01,fatigue,yes,7,2022-12-23,3 months,not linked to clear trigger
+CG-0071,SYM-CG-0071-02,none reported,no,0,2022-12-09,several weeks,nonspecific
+CG-0072,SYM-CG-0072-01,none reported,no,0,2023-02-25,2 weeks,nonspecific
+CG-0072,SYM-CG-0072-02,shortness of breath on exertion,yes,6,2023-01-24,3 months,nonspecific
+CG-0072,SYM-CG-0072-03,fatigue,yes,6,2022-12-07,2 months,nonspecific
+CG-0073,SYM-CG-0073-01,fatigue,yes,6,2022-09-06,3 months,nonspecific
+CG-0073,SYM-CG-0073-02,shortness of breath on exertion,yes,6,2022-10-12,several weeks,not linked to clear trigger
+CG-0073,SYM-CG-0073-03,none reported,no,0,2023-02-07,3 months,
+CG-0074,SYM-CG-0074-01,fatigue,yes,2,missing,unknown,not linked to clear trigger
+CG-0075,SYM-CG-0075-01,none reported,no,0,unknown,3 months,intermittent
+CG-0075,SYM-CG-0075-02,fatigue,yes,1,2022-11-07,2 months,nonspecific
+CG-0076,SYM-CG-0076-01,fatigue,yes,4,2022-09-04,3 months,nonspecific
+CG-0077,SYM-CG-0077-01,none reported,no,0,2022-12-23,1 month,
+CG-0077,SYM-CG-0077-02,fatigue,yes,6,2022-11-25,,intermittent
+CG-0078,SYM-CG-0078-01,fatigue,yes,5,2022-12-14,several weeks,nonspecific
+CG-0078,SYM-CG-0078-02,none reported,no,0,2023-01-29,2 months,not linked to clear trigger
+CG-0079,SYM-CG-0079-01,none reported,no,0,2022-12-16,2 weeks,worse with poor sleep
+CG-0079,SYM-CG-0079-02,fatigue,yes,3,2022-12-12,1 month,not linked to clear trigger
+CG-0080,SYM-CG-0080-01,none reported,no,0,2022-10-12,1 month,nonspecific
+CG-0081,SYM-CG-0081-01,fatigue,yes,6,2022-12-03,1 month,intermittent
+CG-0082,SYM-CG-0082-01,shortness of breath on exertion,yes,6,2022-10-15,2 weeks,intermittent
+CG-0082,SYM-CG-0082-02,none reported,no,0,2022-08-21,3 months,worse with poor sleep
+CG-0083,SYM-CG-0083-01,none reported,no,0,2022-11-25,3 months,nonspecific
+CG-0083,SYM-CG-0083-02,shortness of breath on exertion,yes,2,2022-11-30,3 months,nonspecific
+CG-0083,SYM-CG-0083-03,fatigue,yes,1,2022-09-21,1 month,
+CG-0084,SYM-CG-0084-01,none reported,no,0,2022-10-23,3 months,not linked to clear trigger
+CG-0085,SYM-CG-0085-01,none reported,no,0,2023-01-08,,worse with poor sleep
+CG-0085,SYM-CG-0085-02,shortness of breath on exertion,yes,3,2022-11-25,3 months,nonspecific
+CG-0086,SYM-CG-0086-01,shortness of breath on exertion,yes,6,2022-09-02,2 weeks,worse with poor sleep
+CG-0086,SYM-CG-0086-02,fatigue,yes,3,2022-12-23,intermittent,not linked to clear trigger
+CG-0087,SYM-CG-0087-01,shortness of breath on exertion,yes,2,2022-11-08,2 months,
+CG-0087,SYM-CG-0087-02,fatigue,yes,4,2022-09-11,3 months,intermittent
+CG-0088,SYM-CG-0088-01,none reported,no,0,2022-11-15,2 months,intermittent
+CG-0088,SYM-CG-0088-02,shortness of breath on exertion,yes,1,2023-01-21,several weeks,nonspecific
+CG-0089,SYM-CG-0089-01,fatigue,yes,5,None,3 months,intermittent
+CG-0089,SYM-CG-0089-02,none reported,no,0,2022-08-12,unknown,worse with poor sleep
+CG-0090,SYM-CG-0090-01,none reported,no,0,2022-11-13,1 month,not linked to clear trigger
+CG-0090,SYM-CG-0090-02,shortness of breath on exertion,yes,1,2022-09-08,1 month,worse with poor sleep
+CG-0091,SYM-CG-0091-01,none reported,no,0,2023-03-30,,worse with poor sleep
+CG-0092,SYM-CG-0092-01,none reported,no,0,2022-12-23,,nonspecific
+CG-0092,SYM-CG-0092-02,fatigue,yes,7,2022-12-09,3 months,nonspecific
+CG-0093,SYM-CG-0093-01,fatigue,yes,3,2022-10-20,3 months,not linked to clear trigger
+CG-0094,SYM-CG-0094-01,none reported,no,0,2023-01-12,,intermittent
+CG-0094,SYM-CG-0094-02,fatigue,yes,6,2022-11-16,2 months,nonspecific
+CG-0095,SYM-CG-0095-01,none reported,no,0,2022-09-23,,worse with poor sleep
+CG-0096,SYM-CG-0096-01,fatigue,yes,4,2023-03-02,several weeks,not linked to clear trigger
+CG-0096,SYM-CG-0096-02,shortness of breath on exertion,yes,7,,intermittent,intermittent
+CG-0097,SYM-CG-0097-01,shortness of breath on exertion,yes,6,2022-10-01,3 months,
+CG-0098,SYM-CG-0098-01,none reported,no,0,2022-09-22,2 months,
+CG-0098,SYM-CG-0098-02,fatigue,yes,7,2022-09-09,2 months,
+CG-0099,SYM-CG-0099-01,fatigue,yes,2,2023-02-24,intermittent,intermittent
+CG-0100,SYM-CG-0100-01,shortness of breath on exertion,yes,7,2023-01-11,2 months,
+CG-0100,SYM-CG-0100-02,none reported,no,0,,several weeks,nonspecific
+CG-0101,SYM-CG-0101-01,leg swelling,yes,4,2022-10-05,several weeks,
+CG-0101,SYM-CG-0101-02,fatigue,yes,6,2022-12-31,1 month,not linked to clear trigger
+CG-0102,SYM-CG-0102-01,fatigue,yes,5,2022-11-25,intermittent,nonspecific
+CG-0102,SYM-CG-0102-02,none reported,no,0,2023-01-31,2 months,not linked to clear trigger
+CG-0103,SYM-CG-0103-01,leg swelling,yes,5,2022-12-09,2 months,nonspecific
+CG-0103,SYM-CG-0103-02,fatigue,yes,6,2022-11-07,several weeks,
+CG-0104,SYM-CG-0104-01,fatigue,yes,3,2022-12-30,1 month,
+CG-0104,SYM-CG-0104-02,none reported,no,0,2022-08-16,,nonspecific
+CG-0105,SYM-CG-0105-01,none reported,no,0,None,2 weeks,not linked to clear trigger
+CG-0106,SYM-CG-0106-01,none reported,no,0,2023-02-07,1 month,nonspecific
+CG-0106,SYM-CG-0106-02,fatigue,yes,3,2022-12-29,3 months,nonspecific
+CG-0107,SYM-CG-0107-01,none reported,no,0,2022-11-24,1 month,nonspecific
+CG-0108,SYM-CG-0108-01,leg swelling,yes,3,2022-10-20,1 month,intermittent
+CG-0108,SYM-CG-0108-02,none reported,no,0,2022-12-28,1 month,
+CG-0109,SYM-CG-0109-01,fatigue,yes,5,2022-12-01,3 months,nonspecific
+CG-0109,SYM-CG-0109-02,leg swelling,yes,4,2022-11-05,2 months,not linked to clear trigger
+CG-0110,SYM-CG-0110-01,none reported,no,0,2022-11-24,unknown,intermittent
+CG-0110,SYM-CG-0110-02,leg swelling,yes,4,2022-12-04,2 months,nonspecific
+CG-0110,SYM-CG-0110-03,fatigue,yes,7,2022-10-17,2 weeks,nonspecific
+CG-0111,SYM-CG-0111-01,leg swelling,yes,4,2022-11-16,intermittent,worse with poor sleep
+CG-0111,SYM-CG-0111-02,none reported,no,0,2022-09-03,unknown,not linked to clear trigger
+CG-0111,SYM-CG-0111-03,fatigue,yes,1,2022-11-23,3 months,intermittent
+CG-0112,SYM-CG-0112-01,leg swelling,yes,1,2023-01-01,unknown,nonspecific
+CG-0112,SYM-CG-0112-02,none reported,no,0,2022-08-09,2 months,
+CG-0113,SYM-CG-0113-01,none reported,no,0,2023-02-22,3 months,worse with poor sleep
+CG-0113,SYM-CG-0113-02,leg swelling,yes,1,2023-03-21,2 months,intermittent
+CG-0114,SYM-CG-0114-01,leg swelling,yes,2,2023-02-06,unknown,nonspecific
+CG-0114,SYM-CG-0114-02,fatigue,yes,5,2023-01-29,1 month,not linked to clear trigger
+CG-0115,SYM-CG-0115-01,none reported,no,0,2023-01-05,2 months,nonspecific
+CG-0115,SYM-CG-0115-02,fatigue,yes,6,2022-09-18,1 month,nonspecific
+CG-0116,SYM-CG-0116-01,none reported,no,0,2022-11-03,2 months,
+CG-0116,SYM-CG-0116-02,leg swelling,yes,1,2022-09-30,3 months,
+CG-0117,SYM-CG-0117-01,leg swelling,yes,7,2022-11-08,intermittent,
+CG-0117,SYM-CG-0117-02,fatigue,yes,3,2023-01-23,1 month,nonspecific
+CG-0118,SYM-CG-0118-01,leg swelling,yes,3,2022-09-30,several weeks,nonspecific
+CG-0118,SYM-CG-0118-02,none reported,no,0,2023-01-29,2 months,nonspecific
+CG-0119,SYM-CG-0119-01,fatigue,yes,6,None,2 months,worse with poor sleep
+CG-0119,SYM-CG-0119-02,none reported,no,0,2023-01-28,intermittent,intermittent
+CG-0120,SYM-CG-0120-01,fatigue,yes,1,2022-11-22,2 weeks,worse with poor sleep
+CG-0120,SYM-CG-0120-02,leg swelling,yes,5,2022-12-02,1 month,worse with poor sleep
+CG-0121,SYM-CG-0121-01,none reported,no,0,,several weeks,worse with poor sleep
+CG-0121,SYM-CG-0121-02,leg swelling,yes,2,2022-10-19,2 weeks,worse with poor sleep
+CG-0122,SYM-CG-0122-01,none reported,no,0,2022-11-26,,
+CG-0122,SYM-CG-0122-02,fatigue,yes,7,2022-12-17,2 weeks,not linked to clear trigger
+CG-0123,SYM-CG-0123-01,none reported,no,0,2022-09-20,several weeks,worse with poor sleep
+CG-0123,SYM-CG-0123-02,fatigue,yes,5,2022-10-19,several weeks,nonspecific
+CG-0123,SYM-CG-0123-03,leg swelling,yes,6,2023-01-23,1 month,intermittent
+CG-0124,SYM-CG-0124-01,leg swelling,yes,7,2022-11-22,2 months,not linked to clear trigger
+CG-0124,SYM-CG-0124-02,none reported,no,0,2022-12-18,unknown,nonspecific
+CG-0125,SYM-CG-0125-01,fatigue,yes,3,2022-12-30,unknown,nonspecific
+CG-0125,SYM-CG-0125-02,leg swelling,yes,2,unknown,intermittent,worse with poor sleep
+CG-0126,SYM-CG-0126-01,none reported,no,0,2022-11-16,several weeks,worse with poor sleep
+CG-0126,SYM-CG-0126-02,leg swelling,yes,4,2022-09-07,unknown,worse with poor sleep
+CG-0127,SYM-CG-0127-01,leg swelling,yes,4,2022-12-27,unknown,intermittent
+CG-0127,SYM-CG-0127-02,none reported,no,0,2022-11-08,2 weeks,nonspecific
+CG-0128,SYM-CG-0128-01,none reported,no,0,2022-12-06,2 weeks,not linked to clear trigger
+CG-0128,SYM-CG-0128-02,fatigue,yes,4,2023-01-04,2 months,intermittent
+CG-0129,SYM-CG-0129-01,none reported,no,0,2022-10-26,1 month,worse with poor sleep
+CG-0129,SYM-CG-0129-02,leg swelling,yes,2,2023-01-19,3 months,nonspecific
+CG-0130,SYM-CG-0130-01,leg swelling,yes,2,,2 months,nonspecific
+CG-0130,SYM-CG-0130-02,none reported,no,0,2022-09-14,,intermittent
+CG-0131,SYM-CG-0131-01,none reported,no,0,2022-11-04,2 weeks,intermittent
+CG-0132,SYM-CG-0132-01,none reported,no,0,2022-09-30,1 month,nonspecific
+CG-0132,SYM-CG-0132-02,leg swelling,yes,3,2023-01-09,3 months,intermittent
+CG-0133,SYM-CG-0133-01,fatigue,yes,1,2022-11-16,2 months,nonspecific
+CG-0134,SYM-CG-0134-01,leg swelling,yes,6,2022-09-02,2 months,not linked to clear trigger
+CG-0135,SYM-CG-0135-01,none reported,no,0,2022-08-13,1 month,intermittent
+CG-0135,SYM-CG-0135-02,leg swelling,yes,3,2022-09-18,1 month,not linked to clear trigger
+CG-0136,SYM-CG-0136-01,fatigue,yes,1,2023-02-04,3 months,
+CG-0137,SYM-CG-0137-01,leg swelling,yes,2,2023-01-04,3 months,
+CG-0137,SYM-CG-0137-02,fatigue,yes,6,2022-11-16,unknown,intermittent
+CG-0138,SYM-CG-0138-01,none reported,no,0,2022-12-15,2 months,intermittent
+CG-0138,SYM-CG-0138-02,fatigue,yes,3,2023-02-04,2 months,nonspecific
+CG-0139,SYM-CG-0139-01,fatigue,yes,1,2022-12-16,2 weeks,worse with poor sleep
+CG-0140,SYM-CG-0140-01,none reported,no,0,2022-12-09,2 months,
+CG-0141,SYM-CG-0141-01,fatigue,yes,2,2022-12-27,2 months,nonspecific
+CG-0141,SYM-CG-0141-02,none reported,no,0,2022-11-25,,nonspecific
+CG-0141,SYM-CG-0141-03,leg swelling,yes,1,2022-08-13,unknown,nonspecific
+CG-0142,SYM-CG-0142-01,leg swelling,yes,1,,1 month,intermittent
+CG-0142,SYM-CG-0142-02,none reported,no,0,2022-12-01,2 months,nonspecific
+CG-0142,SYM-CG-0142-03,fatigue,yes,4,2023-02-21,,
+CG-0143,SYM-CG-0143-01,none reported,no,0,2023-03-31,3 months,nonspecific
+CG-0144,SYM-CG-0144-01,fatigue,yes,6,2022-11-02,2 weeks,
+CG-0145,SYM-CG-0145-01,none reported,no,0,unknown,1 month,intermittent
+CG-0146,SYM-CG-0146-01,none reported,no,0,2022-09-20,several weeks,intermittent
+CG-0146,SYM-CG-0146-02,fatigue,yes,1,2022-09-04,intermittent,not linked to clear trigger
+CG-0147,SYM-CG-0147-01,none reported,no,0,2023-02-03,several weeks,nonspecific
+CG-0148,SYM-CG-0148-01,fatigue,yes,6,2022-12-30,2 months,nonspecific
+CG-0148,SYM-CG-0148-02,leg swelling,yes,1,2022-09-28,intermittent,intermittent
+CG-0149,SYM-CG-0149-01,none reported,no,0,2023-01-19,1 month,not linked to clear trigger
+CG-0150,SYM-CG-0150-01,fatigue,yes,5,2022-09-08,several weeks,worse with poor sleep
+CG-0151,SYM-CG-0151-01,abdominal discomfort,yes,2,2022-11-30,1 month,not linked to clear trigger
+CG-0152,SYM-CG-0152-01,abdominal discomfort,yes,6,2022-10-24,,nonspecific
+CG-0152,SYM-CG-0152-02,none reported,no,0,2022-10-30,intermittent,nonspecific
+CG-0152,SYM-CG-0152-03,fatigue,yes,4,2022-12-22,3 months,not linked to clear trigger
+CG-0153,SYM-CG-0153-01,abdominal discomfort,yes,2,2023-03-07,2 months,worse with poor sleep
+CG-0153,SYM-CG-0153-02,fatigue,yes,6,2023-03-09,several weeks,worse with poor sleep
+CG-0154,SYM-CG-0154-01,none reported,no,0,2023-02-19,2 weeks,worse with poor sleep
+CG-0154,SYM-CG-0154-02,fatigue,yes,7,2022-10-16,intermittent,worse with poor sleep
+CG-0155,SYM-CG-0155-01,fatigue,yes,4,2023-02-12,2 months,nonspecific
+CG-0155,SYM-CG-0155-02,none reported,no,0,2022-11-11,1 month,intermittent
+CG-0156,SYM-CG-0156-01,abdominal discomfort,yes,6,2022-11-17,2 months,
+CG-0156,SYM-CG-0156-02,fatigue,yes,6,2022-11-30,1 month,not linked to clear trigger
+CG-0157,SYM-CG-0157-01,none reported,no,0,2022-08-15,2 months,nonspecific
+CG-0158,SYM-CG-0158-01,none reported,no,0,2023-01-16,intermittent,nonspecific
+CG-0158,SYM-CG-0158-02,fatigue,yes,5,2022-11-19,1 month,
+CG-0159,SYM-CG-0159-01,fatigue,yes,3,2022-11-14,2 months,
+CG-0159,SYM-CG-0159-02,none reported,no,0,2022-11-10,3 months,intermittent
+CG-0160,SYM-CG-0160-01,abdominal discomfort,yes,5,2022-11-29,intermittent,
+CG-0160,SYM-CG-0160-02,fatigue,yes,6,2022-11-26,several weeks,nonspecific
+CG-0160,SYM-CG-0160-03,none reported,no,0,missing,1 month,nonspecific
+CG-0161,SYM-CG-0161-01,abdominal discomfort,yes,6,2022-10-06,intermittent,nonspecific
+CG-0162,SYM-CG-0162-01,none reported,no,0,2023-03-06,several weeks,worse with poor sleep
+CG-0163,SYM-CG-0163-01,abdominal discomfort,yes,5,2022-11-21,,
+CG-0164,SYM-CG-0164-01,fatigue,yes,7,2023-01-09,2 months,nonspecific
+CG-0165,SYM-CG-0165-01,none reported,no,0,2023-01-10,,
+CG-0166,SYM-CG-0166-01,fatigue,yes,2,2022-12-16,3 months,worse with poor sleep
+CG-0167,SYM-CG-0167-01,none reported,no,0,2022-11-23,2 months,nonspecific
+CG-0167,SYM-CG-0167-02,fatigue,yes,7,,1 month,nonspecific
+CG-0167,SYM-CG-0167-03,abdominal discomfort,yes,2,2023-03-25,several weeks,
+CG-0168,SYM-CG-0168-01,fatigue,yes,5,2022-11-22,2 weeks,intermittent
+CG-0169,SYM-CG-0169-01,none reported,no,0,2023-01-02,unknown,nonspecific
+CG-0170,SYM-CG-0170-01,fatigue,yes,7,2022-11-04,3 months,nonspecific
+CG-0171,SYM-CG-0171-01,fatigue,yes,4,2022-12-09,2 months,not linked to clear trigger
+CG-0171,SYM-CG-0171-02,abdominal discomfort,yes,6,2023-02-21,2 months,not linked to clear trigger
+CG-0172,SYM-CG-0172-01,fatigue,yes,7,2022-12-05,intermittent,nonspecific
+CG-0172,SYM-CG-0172-02,none reported,no,0,2023-01-22,unknown,
+CG-0173,SYM-CG-0173-01,none reported,no,0,2022-11-20,2 weeks,worse with poor sleep
+CG-0173,SYM-CG-0173-02,fatigue,yes,2,missing,2 weeks,nonspecific
+CG-0173,SYM-CG-0173-03,abdominal discomfort,yes,6,2023-02-04,1 month,
+CG-0174,SYM-CG-0174-01,abdominal discomfort,yes,1,2023-01-05,several weeks,not linked to clear trigger
+CG-0174,SYM-CG-0174-02,none reported,no,0,missing,1 month,worse with poor sleep
+CG-0174,SYM-CG-0174-03,fatigue,yes,6,2022-12-27,unknown,
+CG-0175,SYM-CG-0175-01,fatigue,yes,4,2022-12-25,3 months,
+CG-0175,SYM-CG-0175-02,abdominal discomfort,yes,2,2023-02-17,2 months,
+CG-0176,SYM-CG-0176-01,none reported,no,0,unknown,3 months,
+CG-0176,SYM-CG-0176-02,fatigue,yes,2,2022-11-04,intermittent,nonspecific
+CG-0177,SYM-CG-0177-01,abdominal discomfort,yes,5,2022-12-10,2 months,intermittent
+CG-0177,SYM-CG-0177-02,none reported,no,0,2022-10-13,3 months,intermittent
+CG-0177,SYM-CG-0177-03,fatigue,yes,1,missing,1 month,nonspecific
+CG-0178,SYM-CG-0178-01,fatigue,yes,4,2022-12-20,intermittent,intermittent
+CG-0178,SYM-CG-0178-02,none reported,no,0,2023-01-20,intermittent,worse with poor sleep
+CG-0178,SYM-CG-0178-03,abdominal discomfort,yes,2,2023-02-11,unknown,nonspecific
+CG-0179,SYM-CG-0179-01,none reported,no,0,2022-12-27,unknown,nonspecific
+CG-0180,SYM-CG-0180-01,none reported,no,0,2022-11-11,2 weeks,nonspecific
+CG-0181,SYM-CG-0181-01,abdominal discomfort,yes,1,2023-01-13,1 month,not linked to clear trigger
+CG-0181,SYM-CG-0181-02,none reported,no,0,2022-10-15,2 weeks,nonspecific
+CG-0181,SYM-CG-0181-03,fatigue,yes,7,2023-01-08,2 weeks,worse with poor sleep
+CG-0182,SYM-CG-0182-01,abdominal discomfort,yes,6,2023-03-08,2 months,not linked to clear trigger
+CG-0182,SYM-CG-0182-02,fatigue,yes,4,2022-12-25,several weeks,
+CG-0183,SYM-CG-0183-01,none reported,no,0,,2 weeks,nonspecific
+CG-0183,SYM-CG-0183-02,abdominal discomfort,yes,4,2022-10-26,several weeks,nonspecific
+CG-0184,SYM-CG-0184-01,abdominal discomfort,yes,6,2022-08-21,several weeks,worse with poor sleep
+CG-0184,SYM-CG-0184-02,none reported,no,0,2022-11-08,1 month,
+CG-0184,SYM-CG-0184-03,fatigue,yes,7,2022-12-16,unknown,worse with poor sleep
+CG-0185,SYM-CG-0185-01,none reported,no,0,2022-10-15,intermittent,worse with poor sleep
+CG-0185,SYM-CG-0185-02,fatigue,yes,6,2022-11-01,2 weeks,
+CG-0186,SYM-CG-0186-01,abdominal discomfort,yes,3,2022-11-27,2 months,worse with poor sleep
+CG-0186,SYM-CG-0186-02,none reported,no,0,2022-10-09,2 months,
+CG-0187,SYM-CG-0187-01,none reported,no,0,2023-01-21,1 month,
+CG-0187,SYM-CG-0187-02,abdominal discomfort,yes,5,2022-12-14,2 months,nonspecific
+CG-0188,SYM-CG-0188-01,none reported,no,0,,several weeks,worse with poor sleep
+CG-0188,SYM-CG-0188-02,abdominal discomfort,yes,4,2022-12-06,1 month,nonspecific
+CG-0189,SYM-CG-0189-01,fatigue,yes,6,2022-11-11,unknown,nonspecific
+CG-0190,SYM-CG-0190-01,none reported,no,0,2022-12-18,unknown,not linked to clear trigger
+CG-0190,SYM-CG-0190-02,fatigue,yes,1,2022-09-29,unknown,nonspecific
+CG-0191,SYM-CG-0191-01,abdominal discomfort,yes,2,2022-11-02,several weeks,intermittent
+CG-0191,SYM-CG-0191-02,fatigue,yes,3,2022-11-14,2 months,nonspecific
+CG-0192,SYM-CG-0192-01,none reported,no,0,2022-12-15,1 month,worse with poor sleep
+CG-0193,SYM-CG-0193-01,abdominal discomfort,yes,2,2023-01-10,intermittent,intermittent
+CG-0194,SYM-CG-0194-01,abdominal discomfort,yes,2,2022-10-30,several weeks,intermittent
+CG-0195,SYM-CG-0195-01,none reported,no,0,2023-01-11,1 month,worse with poor sleep
+CG-0195,SYM-CG-0195-02,abdominal discomfort,yes,7,2022-10-04,1 month,nonspecific
+CG-0195,SYM-CG-0195-03,fatigue,yes,4,2022-12-17,2 months,not linked to clear trigger
+CG-0196,SYM-CG-0196-01,none reported,no,0,2022-12-06,3 months,worse with poor sleep
+CG-0196,SYM-CG-0196-02,fatigue,yes,3,2022-12-09,2 weeks,not linked to clear trigger
+CG-0197,SYM-CG-0197-01,fatigue,yes,6,2022-11-07,3 months,intermittent
+CG-0197,SYM-CG-0197-02,none reported,no,0,2022-09-28,2 months,worse with poor sleep
+CG-0198,SYM-CG-0198-01,none reported,no,0,2022-11-02,3 months,nonspecific
+CG-0198,SYM-CG-0198-02,abdominal discomfort,yes,6,2022-10-19,several weeks,not linked to clear trigger
+CG-0199,SYM-CG-0199-01,none reported,no,0,missing,2 months,intermittent
+CG-0199,SYM-CG-0199-02,fatigue,yes,2,2022-08-14,2 weeks,worse with poor sleep
+CG-0199,SYM-CG-0199-03,abdominal discomfort,yes,6,2022-11-07,2 weeks,
+CG-0200,SYM-CG-0200-01,abdominal discomfort,yes,1,2022-11-08,1 month,nonspecific
+CG-0201,SYM-CG-0201-01,dizziness,yes,3,2022-09-18,several weeks,nonspecific
+CG-0201,SYM-CG-0201-02,fatigue,yes,6,2022-09-13,1 month,intermittent
+CG-0202,SYM-CG-0202-01,fatigue,yes,5,2022-08-03,several weeks,intermittent
+CG-0203,SYM-CG-0203-01,dizziness,yes,3,2022-11-15,several weeks,nonspecific
+CG-0203,SYM-CG-0203-02,fatigue,yes,1,2023-01-31,2 months,intermittent
+CG-0204,SYM-CG-0204-01,fatigue,yes,5,2022-11-04,unknown,intermittent
+CG-0205,SYM-CG-0205-01,dizziness,yes,3,2022-11-25,None,not linked to clear trigger
+CG-0206,SYM-CG-0206-01,dizziness,yes,5,2022-08-18,2 weeks,nonspecific
+CG-0206,SYM-CG-0206-02,shortness of breath on exertion,yes,5,2022-08-20,2 weeks,nonspecific
+CG-0207,SYM-CG-0207-01,dizziness,yes,1,2023-02-09,intermittent,nonspecific
+CG-0208,SYM-CG-0208-01,fatigue,yes,7,2023-01-04,missing,worse with poor sleep
+CG-0208,SYM-CG-0208-02,dizziness,yes,6,2022-11-03,2 weeks,
+CG-0208,SYM-CG-0208-03,shortness of breath on exertion,yes,4,,,nonspecific
+CG-0209,SYM-CG-0209-01,dizziness,yes,2,2022-12-22,2 weeks,nonspecific
+CG-0210,SYM-CG-0210-01,shortness of breath on exertion,yes,4,2022-12-18,3 months,not linked to clear trigger
+CG-0211,SYM-CG-0211-01,dizziness,yes,6,unknown,2 weeks,not linked to clear trigger
+CG-0212,SYM-CG-0212-01,fatigue,yes,6,2022-12-06,2 months,nonspecific
+CG-0212,SYM-CG-0212-02,shortness of breath on exertion,yes,1,2023-02-23,2 weeks,nonspecific
+CG-0212,SYM-CG-0212-03,dizziness,yes,4,2023-03-11,2 months,nonspecific
+CG-0213,SYM-CG-0213-01,fatigue,yes,1,None,intermittent,nonspecific
+CG-0213,SYM-CG-0213-02,dizziness,yes,2,2022-12-19,1 month,nonspecific
+CG-0214,SYM-CG-0214-01,fatigue,yes,4,2023-01-13,,nonspecific
+CG-0214,SYM-CG-0214-02,dizziness,yes,7,2022-09-11,,intermittent
+CG-0215,SYM-CG-0215-01,shortness of breath on exertion,yes,4,2022-12-30,several weeks,nonspecific
+CG-0216,SYM-CG-0216-01,fatigue,yes,2,2022-09-03,2 months,nonspecific
+CG-0216,SYM-CG-0216-02,shortness of breath on exertion,yes,5,2022-11-07,intermittent,intermittent
+CG-0217,SYM-CG-0217-01,dizziness,yes,5,2023-02-12,intermittent,
+CG-0217,SYM-CG-0217-02,fatigue,yes,2,2023-02-17,2 weeks,
+CG-0218,SYM-CG-0218-01,shortness of breath on exertion,yes,2,2022-10-24,2 months,nonspecific
+CG-0219,SYM-CG-0219-01,shortness of breath on exertion,yes,4,2022-08-09,3 months,worse with poor sleep
+CG-0219,SYM-CG-0219-02,dizziness,yes,6,2022-12-21,1 month,
+CG-0220,SYM-CG-0220-01,shortness of breath on exertion,yes,1,,intermittent,worse with poor sleep
+CG-0220,SYM-CG-0220-02,dizziness,yes,4,2022-10-29,1 month,not linked to clear trigger
+CG-0221,SYM-CG-0221-01,fatigue,yes,7,2022-08-20,3 months,not linked to clear trigger
+CG-0221,SYM-CG-0221-02,dizziness,yes,1,2022-10-10,several weeks,nonspecific
+CG-0222,SYM-CG-0222-01,dizziness,yes,1,2022-10-17,2 weeks,nonspecific
+CG-0222,SYM-CG-0222-02,fatigue,yes,7,2022-09-18,3 months,worse with poor sleep
+CG-0223,SYM-CG-0223-01,shortness of breath on exertion,yes,1,2022-09-19,2 months,intermittent
+CG-0223,SYM-CG-0223-02,dizziness,yes,2,2022-10-21,2 months,not linked to clear trigger
+CG-0224,SYM-CG-0224-01,dizziness,yes,5,2022-10-11,2 months,intermittent
+CG-0225,SYM-CG-0225-01,shortness of breath on exertion,yes,6,2022-12-31,1 month,not linked to clear trigger
+CG-0226,SYM-CG-0226-01,shortness of breath on exertion,yes,2,2022-12-21,None,nonspecific
+CG-0226,SYM-CG-0226-02,dizziness,yes,7,,2 months,
+CG-0227,SYM-CG-0227-01,dizziness,yes,1,2022-10-07,unknown,worse with poor sleep
+CG-0227,SYM-CG-0227-02,shortness of breath on exertion,yes,2,2022-11-29,2 weeks,worse with poor sleep
+CG-0228,SYM-CG-0228-01,shortness of breath on exertion,yes,5,2023-02-19,missing,nonspecific
+CG-0228,SYM-CG-0228-02,dizziness,yes,6,2023-02-02,2 weeks,intermittent
+CG-0229,SYM-CG-0229-01,fatigue,yes,2,2022-10-11,2 weeks,nonspecific
+CG-0230,SYM-CG-0230-01,shortness of breath on exertion,yes,5,,3 months,intermittent
+CG-0231,SYM-CG-0231-01,fatigue,yes,2,2022-08-20,,nonspecific
+CG-0231,SYM-CG-0231-02,shortness of breath on exertion,yes,3,2022-10-20,2 months,not linked to clear trigger
+CG-0232,SYM-CG-0232-01,dizziness,yes,1,2022-11-10,2 months,worse with poor sleep
+CG-0232,SYM-CG-0232-02,shortness of breath on exertion,yes,7,2022-09-28,intermittent,nonspecific
+CG-0233,SYM-CG-0233-01,fatigue,yes,6,2022-11-11,,nonspecific
+CG-0233,SYM-CG-0233-02,dizziness,yes,1,2023-01-10,,not linked to clear trigger
+CG-0233,SYM-CG-0233-03,shortness of breath on exertion,yes,4,2022-11-10,2 months,intermittent
+CG-0234,SYM-CG-0234-01,shortness of breath on exertion,yes,1,2022-11-21,2 months,not linked to clear trigger
+CG-0234,SYM-CG-0234-02,dizziness,yes,3,2022-10-29,,nonspecific
+CG-0234,SYM-CG-0234-03,fatigue,yes,7,2022-10-10,3 months,nonspecific
+CG-0235,SYM-CG-0235-01,dizziness,yes,6,unknown,None,nonspecific
+CG-0236,SYM-CG-0236-01,fatigue,yes,5,2023-02-01,unknown,not linked to clear trigger
+CG-0236,SYM-CG-0236-02,dizziness,yes,7,,2 months,nonspecific
+CG-0236,SYM-CG-0236-03,shortness of breath on exertion,yes,1,2022-11-19,several weeks,nonspecific
+CG-0237,SYM-CG-0237-01,dizziness,yes,3,2022-12-20,unknown,nonspecific
+CG-0238,SYM-CG-0238-01,dizziness,yes,1,2022-09-22,,intermittent
+CG-0239,SYM-CG-0239-01,fatigue,yes,4,2022-10-08,,
+CG-0239,SYM-CG-0239-02,dizziness,yes,7,2022-12-02,2 months,
+CG-0240,SYM-CG-0240-01,shortness of breath on exertion,yes,4,2022-10-25,,intermittent
+CG-0241,SYM-CG-0241-01,dizziness,yes,7,2022-11-30,3 months,nonspecific
+CG-0241,SYM-CG-0241-02,fatigue,yes,4,2022-09-07,2 weeks,
+CG-0242,SYM-CG-0242-01,shortness of breath on exertion,yes,1,2023-02-12,1 month,
+CG-0242,SYM-CG-0242-02,dizziness,yes,7,2022-12-17,intermittent,intermittent
+CG-0243,SYM-CG-0243-01,dizziness,yes,2,2023-02-02,2 months,intermittent
+CG-0243,SYM-CG-0243-02,fatigue,yes,5,missing,2 weeks,nonspecific
+CG-0244,SYM-CG-0244-01,fatigue,yes,5,2022-10-06,2 weeks,nonspecific
+CG-0245,SYM-CG-0245-01,fatigue,yes,4,2022-12-08,3 months,worse with poor sleep
+CG-0246,SYM-CG-0246-01,fatigue,yes,1,2022-11-09,None,nonspecific
+CG-0247,SYM-CG-0247-01,dizziness,yes,6,2022-12-15,unknown,nonspecific
+CG-0247,SYM-CG-0247-02,fatigue,yes,3,2022-10-16,2 months,nonspecific
+CG-0247,SYM-CG-0247-03,shortness of breath on exertion,yes,6,2023-02-09,1 month,worse with poor sleep
+CG-0248,SYM-CG-0248-01,shortness of breath on exertion,yes,5,2022-10-08,unknown,intermittent
+CG-0249,SYM-CG-0249-01,shortness of breath on exertion,yes,4,2022-10-27,intermittent,worse with poor sleep
+CG-0250,SYM-CG-0250-01,shortness of breath on exertion,yes,2,2022-11-15,1 month,
+CG-0251,SYM-CG-0251-01,sleep issues,yes,3,2023-04-11,2 weeks,nonspecific
+CG-0251,SYM-CG-0251-02,fatigue,yes,7,2023-01-30,several weeks,nonspecific
+CG-0252,SYM-CG-0252-01,sleep issues,yes,3,2023-01-25,2 weeks,nonspecific
+CG-0252,SYM-CG-0252-02,weight change,yes,1,2022-12-16,1 month,
+CG-0253,SYM-CG-0253-01,sleep issues,yes,7,2023-01-03,intermittent,intermittent
+CG-0253,SYM-CG-0253-02,weight change,yes,6,2022-09-16,1 month,nonspecific
+CG-0253,SYM-CG-0253-03,fatigue,yes,5,2022-10-12,several weeks,worse with poor sleep
+CG-0254,SYM-CG-0254-01,weight change,yes,6,2023-02-12,2 months,
+CG-0254,SYM-CG-0254-02,sleep issues,yes,7,2022-09-19,1 month,intermittent
+CG-0254,SYM-CG-0254-03,fatigue,yes,7,2022-11-26,1 month,
+CG-0255,SYM-CG-0255-01,weight change,yes,7,2023-01-18,2 months,nonspecific
+CG-0256,SYM-CG-0256-01,weight change,yes,5,2022-12-15,1 month,nonspecific
+CG-0256,SYM-CG-0256-02,fatigue,yes,5,unknown,intermittent,not linked to clear trigger
+CG-0257,SYM-CG-0257-01,weight change,yes,6,2022-09-12,1 month,not linked to clear trigger
+CG-0257,SYM-CG-0257-02,sleep issues,yes,4,2022-09-23,1 month,not linked to clear trigger
+CG-0257,SYM-CG-0257-03,fatigue,yes,1,2023-01-04,intermittent,intermittent
+CG-0258,SYM-CG-0258-01,fatigue,yes,4,2022-11-13,2 months,nonspecific
+CG-0258,SYM-CG-0258-02,sleep issues,yes,4,2023-03-08,2 weeks,intermittent
+CG-0258,SYM-CG-0258-03,weight change,yes,6,2022-10-11,intermittent,intermittent
+CG-0259,SYM-CG-0259-01,sleep issues,yes,4,2023-01-07,several weeks,intermittent
+CG-0259,SYM-CG-0259-02,weight change,yes,1,None,3 months,nonspecific
+CG-0259,SYM-CG-0259-03,fatigue,yes,4,2022-12-08,unknown,nonspecific
+CG-0260,SYM-CG-0260-01,weight change,yes,2,2022-11-24,2 months,nonspecific
+CG-0260,SYM-CG-0260-02,sleep issues,yes,1,2022-08-19,unknown,not linked to clear trigger
+CG-0261,SYM-CG-0261-01,weight change,yes,7,2023-01-04,several weeks,nonspecific
+CG-0262,SYM-CG-0262-01,weight change,yes,7,2022-07-24,2 months,not linked to clear trigger
+CG-0263,SYM-CG-0263-01,sleep issues,yes,2,2022-10-04,2 months,nonspecific
+CG-0263,SYM-CG-0263-02,weight change,yes,3,unknown,several weeks,not linked to clear trigger
+CG-0264,SYM-CG-0264-01,sleep issues,yes,7,2022-08-17,intermittent,worse with poor sleep
+CG-0264,SYM-CG-0264-02,weight change,yes,5,unknown,1 month,worse with poor sleep
+CG-0265,SYM-CG-0265-01,sleep issues,yes,2,2022-10-25,2 months,intermittent
+CG-0265,SYM-CG-0265-02,fatigue,yes,2,2022-12-20,,intermittent
+CG-0266,SYM-CG-0266-01,fatigue,yes,2,2023-01-30,3 months,not linked to clear trigger
+CG-0266,SYM-CG-0266-02,sleep issues,yes,2,2022-09-18,2 weeks,nonspecific
+CG-0266,SYM-CG-0266-03,weight change,yes,4,2023-01-21,several weeks,nonspecific
+CG-0267,SYM-CG-0267-01,sleep issues,yes,2,2022-12-28,several weeks,intermittent
+CG-0268,SYM-CG-0268-01,weight change,yes,4,,2 weeks,worse with poor sleep
+CG-0268,SYM-CG-0268-02,fatigue,yes,5,2022-10-29,several weeks,intermittent
+CG-0268,SYM-CG-0268-03,sleep issues,yes,6,2023-01-23,2 weeks,nonspecific
+CG-0269,SYM-CG-0269-01,sleep issues,yes,5,2022-12-26,several weeks,nonspecific
+CG-0270,SYM-CG-0270-01,weight change,yes,4,2023-02-04,2 weeks,
+CG-0270,SYM-CG-0270-02,fatigue,yes,5,2022-09-25,2 months,not linked to clear trigger
+CG-0271,SYM-CG-0271-01,fatigue,yes,6,2022-09-20,1 month,intermittent
+CG-0271,SYM-CG-0271-02,weight change,yes,3,2022-08-26,3 months,intermittent
+CG-0272,SYM-CG-0272-01,weight change,yes,3,2022-10-04,intermittent,intermittent
+CG-0273,SYM-CG-0273-01,weight change,yes,7,2023-01-24,1 month,nonspecific
+CG-0273,SYM-CG-0273-02,fatigue,yes,3,2022-10-12,3 months,not linked to clear trigger
+CG-0274,SYM-CG-0274-01,fatigue,yes,3,2022-09-01,1 month,nonspecific
+CG-0275,SYM-CG-0275-01,weight change,yes,1,2023-04-01,2 weeks,not linked to clear trigger
+CG-0275,SYM-CG-0275-02,sleep issues,yes,2,2022-11-04,2 weeks,worse with poor sleep
+CG-0275,SYM-CG-0275-03,fatigue,yes,4,2023-03-30,several weeks,worse with poor sleep
+CG-0276,SYM-CG-0276-01,fatigue,yes,1,2022-12-16,1 month,nonspecific
+CG-0277,SYM-CG-0277-01,fatigue,yes,3,2023-03-09,2 months,nonspecific
+CG-0278,SYM-CG-0278-01,fatigue,yes,1,2023-01-18,several weeks,
+CG-0278,SYM-CG-0278-02,sleep issues,yes,1,unknown,intermittent,intermittent
+CG-0279,SYM-CG-0279-01,weight change,yes,3,2022-10-25,1 month,nonspecific
+CG-0280,SYM-CG-0280-01,weight change,yes,3,2022-09-17,3 months,nonspecific
+CG-0280,SYM-CG-0280-02,fatigue,yes,6,2022-12-26,,nonspecific
+CG-0281,SYM-CG-0281-01,weight change,yes,5,2022-09-22,1 month,intermittent
+CG-0281,SYM-CG-0281-02,sleep issues,yes,4,2022-08-19,2 months,not linked to clear trigger
+CG-0282,SYM-CG-0282-01,weight change,yes,3,2022-11-02,1 month,not linked to clear trigger
+CG-0282,SYM-CG-0282-02,fatigue,yes,3,2022-09-29,several weeks,nonspecific
+CG-0283,SYM-CG-0283-01,fatigue,yes,2,2023-02-14,several weeks,not linked to clear trigger
+CG-0283,SYM-CG-0283-02,weight change,yes,7,None,unknown,nonspecific
+CG-0284,SYM-CG-0284-01,sleep issues,yes,3,2023-01-31,3 months,nonspecific
+CG-0284,SYM-CG-0284-02,fatigue,yes,7,2022-12-21,1 month,intermittent
+CG-0285,SYM-CG-0285-01,weight change,yes,5,2022-11-03,intermittent,intermittent
+CG-0286,SYM-CG-0286-01,sleep issues,yes,2,2022-12-04,3 months,worse with poor sleep
+CG-0286,SYM-CG-0286-02,fatigue,yes,5,,,not linked to clear trigger
+CG-0287,SYM-CG-0287-01,sleep issues,yes,3,2022-12-14,unknown,nonspecific
+CG-0287,SYM-CG-0287-02,fatigue,yes,6,2022-12-25,2 weeks,intermittent
+CG-0288,SYM-CG-0288-01,weight change,yes,1,,3 months,intermittent
+CG-0288,SYM-CG-0288-02,sleep issues,yes,7,2022-11-23,1 month,nonspecific
+CG-0289,SYM-CG-0289-01,fatigue,yes,2,2023-01-16,1 month,nonspecific
+CG-0290,SYM-CG-0290-01,sleep issues,yes,1,2022-08-08,2 months,not linked to clear trigger
+CG-0291,SYM-CG-0291-01,sleep issues,yes,7,unknown,unknown,worse with poor sleep
+CG-0292,SYM-CG-0292-01,fatigue,yes,4,2022-11-11,unknown,nonspecific
+CG-0292,SYM-CG-0292-02,weight change,yes,3,2023-01-21,2 months,intermittent
+CG-0293,SYM-CG-0293-01,weight change,yes,2,2022-12-13,2 weeks,worse with poor sleep
+CG-0293,SYM-CG-0293-02,sleep issues,yes,3,2022-08-31,2 weeks,worse with poor sleep
+CG-0294,SYM-CG-0294-01,sleep issues,yes,3,2022-11-02,2 months,
+CG-0294,SYM-CG-0294-02,weight change,yes,5,2022-12-06,2 weeks,nonspecific
+CG-0295,SYM-CG-0295-01,weight change,yes,1,missing,1 month,nonspecific
+CG-0295,SYM-CG-0295-02,fatigue,yes,7,2022-12-07,1 month,nonspecific
+CG-0296,SYM-CG-0296-01,sleep issues,yes,6,2022-12-27,2 months,intermittent
+CG-0296,SYM-CG-0296-02,fatigue,yes,5,missing,intermittent,worse with poor sleep
+CG-0296,SYM-CG-0296-03,weight change,yes,2,2023-03-29,several weeks,nonspecific
+CG-0297,SYM-CG-0297-01,sleep issues,yes,6,2022-09-06,2 months,intermittent
+CG-0297,SYM-CG-0297-02,weight change,yes,7,2022-09-09,2 months,
+CG-0298,SYM-CG-0298-01,sleep issues,yes,6,2023-01-11,2 weeks,not linked to clear trigger
+CG-0298,SYM-CG-0298-02,weight change,yes,7,2022-12-01,1 month,worse with poor sleep
+CG-0299,SYM-CG-0299-01,sleep issues,yes,6,2022-09-06,2 weeks,intermittent
+CG-0300,SYM-CG-0300-01,weight change,yes,4,2022-11-07,2 months,intermittent
+CG-0300,SYM-CG-0300-02,sleep issues,yes,1,2022-10-15,3 months,
+CG-0301,SYM-CG-0301-01,muscle aches,yes,4,2022-09-27,2 months,nonspecific
+CG-0301,SYM-CG-0301-02,fatigue,yes,6,2023-02-06,2 weeks,intermittent
+CG-0302,SYM-CG-0302-01,fatigue,yes,5,2023-02-04,several weeks,nonspecific
+CG-0303,SYM-CG-0303-01,rash,yes,6,2023-02-16,intermittent,
+CG-0303,SYM-CG-0303-02,fatigue,yes,2,2022-11-28,intermittent,not linked to clear trigger
+CG-0303,SYM-CG-0303-03,muscle aches,yes,4,2023-02-06,2 months,nonspecific
+CG-0304,SYM-CG-0304-01,muscle aches,yes,7,2022-09-23,2 weeks,not linked to clear trigger
+CG-0304,SYM-CG-0304-02,rash,yes,2,2022-11-10,2 months,nonspecific
+CG-0305,SYM-CG-0305-01,muscle aches,yes,3,2022-09-07,3 months,intermittent
+CG-0305,SYM-CG-0305-02,fatigue,yes,4,2023-01-11,2 weeks,nonspecific
+CG-0306,SYM-CG-0306-01,nausea,yes,3,2023-03-09,several weeks,intermittent
+CG-0306,SYM-CG-0306-02,rash,yes,2,unknown,1 month,worse with poor sleep
+CG-0307,SYM-CG-0307-01,fatigue,yes,4,None,2 weeks,worse with poor sleep
+CG-0308,SYM-CG-0308-01,fatigue,yes,6,2022-12-11,3 months,nonspecific
+CG-0309,SYM-CG-0309-01,rash,yes,4,2023-01-01,2 months,nonspecific
+CG-0309,SYM-CG-0309-02,fatigue,yes,1,2022-09-08,2 weeks,not linked to clear trigger
+CG-0310,SYM-CG-0310-01,rash,yes,5,2022-12-10,unknown,not linked to clear trigger
+CG-0310,SYM-CG-0310-02,fatigue,yes,4,2022-08-30,unknown,worse with poor sleep
+CG-0310,SYM-CG-0310-03,muscle aches,yes,5,2022-12-31,1 month,worse with poor sleep
+CG-0311,SYM-CG-0311-01,muscle aches,yes,2,2022-12-18,2 weeks,nonspecific
+CG-0312,SYM-CG-0312-01,fatigue,yes,6,None,intermittent,nonspecific
+CG-0312,SYM-CG-0312-02,muscle aches,yes,1,2022-12-24,2 weeks,not linked to clear trigger
+CG-0313,SYM-CG-0313-01,fatigue,yes,1,2022-11-22,2 weeks,worse with poor sleep
+CG-0313,SYM-CG-0313-02,nausea,yes,1,2022-11-07,3 months,nonspecific
+CG-0314,SYM-CG-0314-01,rash,yes,7,2023-03-06,2 months,worse with poor sleep
+CG-0314,SYM-CG-0314-02,fatigue,yes,5,2022-10-21,unknown,intermittent
+CG-0315,SYM-CG-0315-01,rash,yes,1,,2 weeks,nonspecific
+CG-0315,SYM-CG-0315-02,fatigue,yes,3,2023-01-09,2 weeks,worse with poor sleep
+CG-0315,SYM-CG-0315-03,nausea,yes,7,,1 month,intermittent
+CG-0316,SYM-CG-0316-01,nausea,yes,4,2022-11-24,3 months,intermittent
+CG-0316,SYM-CG-0316-02,muscle aches,yes,4,2023-02-18,2 months,intermittent
+CG-0317,SYM-CG-0317-01,nausea,yes,3,2022-09-17,,not linked to clear trigger
+CG-0318,SYM-CG-0318-01,rash,yes,6,2022-10-14,2 months,worse with poor sleep
+CG-0319,SYM-CG-0319-01,muscle aches,yes,7,2023-02-01,1 month,nonspecific
+CG-0320,SYM-CG-0320-01,rash,yes,2,2022-12-20,several weeks,nonspecific
+CG-0320,SYM-CG-0320-02,fatigue,yes,5,2023-01-17,3 months,not linked to clear trigger
+CG-0321,SYM-CG-0321-01,nausea,yes,4,2023-02-18,unknown,not linked to clear trigger
+CG-0321,SYM-CG-0321-02,rash,yes,2,2023-03-15,several weeks,
+CG-0322,SYM-CG-0322-01,muscle aches,yes,2,2022-11-13,intermittent,nonspecific
+CG-0322,SYM-CG-0322-02,nausea,yes,5,2022-12-26,,worse with poor sleep
+CG-0322,SYM-CG-0322-03,rash,yes,6,2022-10-19,1 month,not linked to clear trigger
+CG-0323,SYM-CG-0323-01,muscle aches,yes,5,2023-03-03,several weeks,
+CG-0323,SYM-CG-0323-02,rash,yes,4,None,1 month,nonspecific
+CG-0323,SYM-CG-0323-03,fatigue,yes,3,2023-01-30,intermittent,not linked to clear trigger
+CG-0324,SYM-CG-0324-01,rash,yes,1,2023-02-16,2 weeks,
+CG-0325,SYM-CG-0325-01,rash,yes,3,2023-02-09,2 months,not linked to clear trigger
+CG-0325,SYM-CG-0325-02,fatigue,yes,1,missing,intermittent,not linked to clear trigger
+CG-0326,SYM-CG-0326-01,nausea,yes,3,2023-03-11,intermittent,nonspecific
+CG-0326,SYM-CG-0326-02,muscle aches,yes,3,2023-03-18,3 months,not linked to clear trigger
+CG-0327,SYM-CG-0327-01,rash,yes,1,2022-09-20,1 month,not linked to clear trigger
+CG-0327,SYM-CG-0327-02,nausea,yes,7,,intermittent,not linked to clear trigger
+CG-0328,SYM-CG-0328-01,nausea,yes,2,2022-08-10,2 months,nonspecific
+CG-0328,SYM-CG-0328-02,rash,yes,3,2022-11-17,3 months,
+CG-0328,SYM-CG-0328-03,fatigue,yes,3,2022-11-15,3 months,worse with poor sleep
+CG-0329,SYM-CG-0329-01,rash,yes,3,2022-12-19,3 months,intermittent
+CG-0329,SYM-CG-0329-02,fatigue,yes,7,2022-11-02,unknown,intermittent
+CG-0330,SYM-CG-0330-01,rash,yes,5,2023-02-04,2 months,intermittent
+CG-0330,SYM-CG-0330-02,nausea,yes,2,2023-01-15,2 months,intermittent
+CG-0331,SYM-CG-0331-01,rash,yes,1,2023-02-25,1 month,nonspecific
+CG-0331,SYM-CG-0331-02,muscle aches,yes,3,2022-12-17,1 month,intermittent
+CG-0332,SYM-CG-0332-01,muscle aches,yes,5,2022-10-22,intermittent,nonspecific
+CG-0332,SYM-CG-0332-02,fatigue,yes,4,2022-10-15,2 months,worse with poor sleep
+CG-0333,SYM-CG-0333-01,muscle aches,yes,4,2023-01-13,1 month,not linked to clear trigger
+CG-0333,SYM-CG-0333-02,fatigue,yes,4,2022-11-01,several weeks,nonspecific
+CG-0334,SYM-CG-0334-01,nausea,yes,7,2022-09-14,intermittent,not linked to clear trigger
+CG-0334,SYM-CG-0334-02,rash,yes,5,2022-09-07,1 month,nonspecific
+CG-0335,SYM-CG-0335-01,fatigue,yes,7,2022-09-19,2 months,nonspecific
+CG-0335,SYM-CG-0335-02,nausea,yes,6,2022-08-31,3 months,nonspecific
+CG-0335,SYM-CG-0335-03,muscle aches,yes,3,2022-07-14,1 month,
+CG-0336,SYM-CG-0336-01,muscle aches,yes,7,2022-11-28,2 months,
+CG-0336,SYM-CG-0336-02,fatigue,yes,7,,several weeks,nonspecific
+CG-0336,SYM-CG-0336-03,rash,yes,1,unknown,intermittent,worse with poor sleep
+CG-0337,SYM-CG-0337-01,fatigue,yes,3,2022-10-10,2 months,intermittent
+CG-0338,SYM-CG-0338-01,fatigue,yes,7,2022-12-09,intermittent,intermittent
+CG-0338,SYM-CG-0338-02,muscle aches,yes,6,2022-08-30,several weeks,intermittent
+CG-0339,SYM-CG-0339-01,muscle aches,yes,2,2022-09-01,,not linked to clear trigger
+CG-0340,SYM-CG-0340-01,fatigue,yes,4,2022-11-21,2 months,worse with poor sleep
+CG-0340,SYM-CG-0340-02,nausea,yes,7,2022-09-01,1 month,nonspecific
+CG-0341,SYM-CG-0341-01,rash,yes,7,2022-10-14,1 month,intermittent
+CG-0341,SYM-CG-0341-02,fatigue,yes,5,2022-10-29,1 month,nonspecific
+CG-0341,SYM-CG-0341-03,muscle aches,yes,1,2022-09-01,3 months,nonspecific
+CG-0342,SYM-CG-0342-01,rash,yes,3,2022-11-19,2 weeks,nonspecific
+CG-0343,SYM-CG-0343-01,muscle aches,yes,4,2022-07-29,unknown,
+CG-0344,SYM-CG-0344-01,nausea,yes,5,2022-08-21,several weeks,not linked to clear trigger
+CG-0345,SYM-CG-0345-01,nausea,yes,3,2022-12-16,intermittent,nonspecific
+CG-0346,SYM-CG-0346-01,muscle aches,yes,4,,1 month,
+CG-0347,SYM-CG-0347-01,muscle aches,yes,2,,2 weeks,worse with poor sleep
+CG-0347,SYM-CG-0347-02,fatigue,yes,3,2022-10-30,2 weeks,intermittent
+CG-0348,SYM-CG-0348-01,muscle aches,yes,1,2022-10-17,1 month,nonspecific
+CG-0349,SYM-CG-0349-01,nausea,yes,4,2023-01-07,2 weeks,nonspecific
+CG-0349,SYM-CG-0349-02,fatigue,yes,5,2022-12-17,intermittent,nonspecific
+CG-0350,SYM-CG-0350-01,muscle aches,yes,5,2023-03-07,1 month,
+CG-0350,SYM-CG-0350-02,rash,yes,5,2022-10-19,2 weeks,nonspecific
+CG-0351,SYM-CG-0351-01,joint pain,yes,3,2023-03-18,2 months,not linked to clear trigger
+CG-0351,SYM-CG-0351-02,fatigue,yes,7,2023-02-20,several weeks,intermittent
+CG-0352,SYM-CG-0352-01,fever history,yes,5,2022-12-15,,not linked to clear trigger
+CG-0352,SYM-CG-0352-02,rash,yes,3,2022-10-28,several weeks,intermittent
+CG-0352,SYM-CG-0352-03,fatigue,yes,1,missing,1 month,not linked to clear trigger
+CG-0353,SYM-CG-0353-01,fatigue,yes,7,2023-01-11,2 months,not linked to clear trigger
+CG-0353,SYM-CG-0353-02,fever history,yes,1,2022-11-24,intermittent,nonspecific
+CG-0354,SYM-CG-0354-01,fatigue,yes,5,2022-11-06,intermittent,nonspecific
+CG-0354,SYM-CG-0354-02,joint pain,yes,5,2022-11-30,1 month,worse with poor sleep
+CG-0355,SYM-CG-0355-01,rash,yes,6,2022-10-19,2 weeks,
+CG-0356,SYM-CG-0356-01,fever history,yes,7,2023-03-13,,
+CG-0357,SYM-CG-0357-01,fatigue,yes,4,2023-01-26,2 months,nonspecific
+CG-0357,SYM-CG-0357-02,fever history,yes,4,,,not linked to clear trigger
+CG-0358,SYM-CG-0358-01,joint pain,yes,5,2022-10-31,2 months,not linked to clear trigger
+CG-0359,SYM-CG-0359-01,fever history,yes,5,2022-10-05,2 months,
+CG-0359,SYM-CG-0359-02,joint pain,yes,3,2023-01-19,unknown,nonspecific
+CG-0360,SYM-CG-0360-01,fever history,yes,7,2023-01-15,,intermittent
+CG-0360,SYM-CG-0360-02,joint pain,yes,1,2023-02-12,2 months,not linked to clear trigger
+CG-0361,SYM-CG-0361-01,fever history,yes,6,2022-12-22,2 months,worse with poor sleep
+CG-0361,SYM-CG-0361-02,rash,yes,5,2022-11-29,1 month,nonspecific
+CG-0362,SYM-CG-0362-01,fever history,yes,4,2022-11-29,1 month,nonspecific
+CG-0362,SYM-CG-0362-02,fatigue,yes,1,2022-09-27,,worse with poor sleep
+CG-0363,SYM-CG-0363-01,joint pain,yes,5,2022-12-18,,worse with poor sleep
+CG-0364,SYM-CG-0364-01,fever history,yes,3,2022-10-18,None,worse with poor sleep
+CG-0365,SYM-CG-0365-01,fever history,yes,1,2022-10-04,3 months,worse with poor sleep
+CG-0365,SYM-CG-0365-02,rash,yes,7,2023-01-24,2 months,
+CG-0365,SYM-CG-0365-03,joint pain,yes,7,2022-12-21,several weeks,nonspecific
+CG-0366,SYM-CG-0366-01,fever history,yes,7,2022-11-04,,worse with poor sleep
+CG-0367,SYM-CG-0367-01,fatigue,yes,1,2022-11-14,2 weeks,worse with poor sleep
+CG-0368,SYM-CG-0368-01,fatigue,yes,3,2022-11-13,2 weeks,intermittent
+CG-0368,SYM-CG-0368-02,rash,yes,4,2023-01-20,1 month,not linked to clear trigger
+CG-0369,SYM-CG-0369-01,fever history,yes,3,2022-09-08,2 months,worse with poor sleep
+CG-0369,SYM-CG-0369-02,joint pain,yes,5,2022-12-23,3 months,intermittent
+CG-0370,SYM-CG-0370-01,fever history,yes,2,,unknown,intermittent
+CG-0370,SYM-CG-0370-02,joint pain,yes,2,2022-12-06,1 month,intermittent
+CG-0370,SYM-CG-0370-03,rash,yes,5,2022-09-01,1 month,not linked to clear trigger
+CG-0371,SYM-CG-0371-01,joint pain,yes,3,2023-01-16,several weeks,intermittent
+CG-0371,SYM-CG-0371-02,fatigue,yes,3,2022-12-05,3 months,intermittent
+CG-0372,SYM-CG-0372-01,rash,yes,6,2023-01-06,,nonspecific
+CG-0372,SYM-CG-0372-02,joint pain,yes,5,2023-02-03,2 months,intermittent
+CG-0373,SYM-CG-0373-01,rash,yes,6,2023-02-03,1 month,nonspecific
+CG-0373,SYM-CG-0373-02,joint pain,yes,4,2022-11-23,intermittent,intermittent
+CG-0374,SYM-CG-0374-01,joint pain,yes,1,2022-10-28,unknown,
+CG-0374,SYM-CG-0374-02,fatigue,yes,3,2022-12-11,intermittent,not linked to clear trigger
+CG-0375,SYM-CG-0375-01,fever history,yes,3,2022-10-14,missing,intermittent
+CG-0375,SYM-CG-0375-02,rash,yes,1,2022-12-06,2 months,
+CG-0376,SYM-CG-0376-01,joint pain,yes,7,2022-11-10,2 weeks,nonspecific
+CG-0376,SYM-CG-0376-02,rash,yes,7,2023-01-22,several weeks,not linked to clear trigger
+CG-0377,SYM-CG-0377-01,fever history,yes,6,2022-11-15,missing,intermittent
+CG-0377,SYM-CG-0377-02,joint pain,yes,6,2022-10-22,several weeks,intermittent
+CG-0378,SYM-CG-0378-01,rash,yes,2,2022-07-28,2 months,nonspecific
+CG-0378,SYM-CG-0378-02,fatigue,yes,6,2022-11-14,unknown,not linked to clear trigger
+CG-0379,SYM-CG-0379-01,rash,yes,6,2022-11-29,,
+CG-0380,SYM-CG-0380-01,joint pain,yes,4,2022-12-27,None,
+CG-0380,SYM-CG-0380-02,rash,yes,7,2022-12-27,2 weeks,worse with poor sleep
+CG-0380,SYM-CG-0380-03,fatigue,yes,1,,several weeks,intermittent
+CG-0381,SYM-CG-0381-01,fatigue,yes,7,2022-10-25,1 month,intermittent
+CG-0381,SYM-CG-0381-02,fever history,yes,2,2022-11-27,1 month,not linked to clear trigger
+CG-0382,SYM-CG-0382-01,fatigue,yes,5,2023-02-27,unknown,intermittent
+CG-0383,SYM-CG-0383-01,joint pain,yes,7,2022-10-20,,nonspecific
+CG-0383,SYM-CG-0383-02,rash,yes,7,2022-11-20,several weeks,nonspecific
+CG-0384,SYM-CG-0384-01,fever history,yes,4,2023-01-07,None,intermittent
+CG-0384,SYM-CG-0384-02,rash,yes,4,2022-08-09,3 months,nonspecific
+CG-0384,SYM-CG-0384-03,fatigue,yes,3,2022-08-10,2 months,nonspecific
+CG-0385,SYM-CG-0385-01,fever history,yes,7,2023-02-02,,intermittent
+CG-0385,SYM-CG-0385-02,rash,yes,3,2022-12-29,2 weeks,intermittent
+CG-0386,SYM-CG-0386-01,fever history,yes,1,2023-01-09,1 month,worse with poor sleep
+CG-0386,SYM-CG-0386-02,rash,yes,4,unknown,intermittent,nonspecific
+CG-0387,SYM-CG-0387-01,joint pain,yes,6,2022-09-26,2 months,intermittent
+CG-0387,SYM-CG-0387-02,fever history,yes,2,2022-10-25,several weeks,worse with poor sleep
+CG-0388,SYM-CG-0388-01,fever history,yes,5,2023-01-11,missing,not linked to clear trigger
+CG-0388,SYM-CG-0388-02,joint pain,yes,5,2022-11-12,1 month,intermittent
+CG-0388,SYM-CG-0388-03,fatigue,yes,5,2023-03-08,3 months,intermittent
+CG-0389,SYM-CG-0389-01,joint pain,yes,6,2022-09-15,unknown,
+CG-0389,SYM-CG-0389-02,fatigue,yes,2,2023-02-09,unknown,intermittent
+CG-0390,SYM-CG-0390-01,fever history,yes,1,2022-11-14,unknown,not linked to clear trigger
+CG-0390,SYM-CG-0390-02,joint pain,yes,1,2022-11-05,unknown,not linked to clear trigger
+CG-0391,SYM-CG-0391-01,joint pain,yes,3,2023-01-09,missing,worse with poor sleep
+CG-0391,SYM-CG-0391-02,fever history,yes,4,2022-12-14,2 weeks,nonspecific
+CG-0392,SYM-CG-0392-01,joint pain,yes,4,2023-01-31,,
+CG-0393,SYM-CG-0393-01,fatigue,yes,2,2023-02-14,1 month,
+CG-0394,SYM-CG-0394-01,joint pain,yes,2,2022-10-25,2 weeks,intermittent
+CG-0394,SYM-CG-0394-02,fever history,yes,2,2023-01-19,2 weeks,
+CG-0395,SYM-CG-0395-01,fever history,yes,5,2022-12-22,,not linked to clear trigger
+CG-0396,SYM-CG-0396-01,rash,yes,4,2023-02-02,2 months,nonspecific
+CG-0396,SYM-CG-0396-02,fatigue,yes,7,2023-01-04,1 month,nonspecific
+CG-0397,SYM-CG-0397-01,rash,yes,1,2022-12-24,None,not linked to clear trigger
+CG-0397,SYM-CG-0397-02,fatigue,yes,3,2022-08-09,2 months,nonspecific
+CG-0398,SYM-CG-0398-01,fatigue,yes,5,2022-11-22,3 months,not linked to clear trigger
+CG-0398,SYM-CG-0398-02,joint pain,yes,6,2022-11-02,2 months,worse with poor sleep
+CG-0398,SYM-CG-0398-03,rash,yes,3,2022-11-27,several weeks,nonspecific
+CG-0399,SYM-CG-0399-01,joint pain,yes,4,2022-12-20,intermittent,not linked to clear trigger
+CG-0399,SYM-CG-0399-02,fatigue,yes,5,2022-10-09,3 months,not linked to clear trigger
+CG-0400,SYM-CG-0400-01,rash,yes,6,2022-11-23,3 months,nonspecific
+CG-0400,SYM-CG-0400-02,fatigue,yes,7,None,2 weeks,intermittent

@@ -1,0 +1,515 @@
+{
+  "patient_id": "CG-0348",
+  "scenario_type": "medication_safety",
+  "profile": {
+    "patient_id": "CG-0348",
+    "scenario_type": "medication_safety",
+    "age": 29,
+    "sex": "female",
+    "race_ethnicity_synthetic": "not collected",
+    "height_cm": 170.2,
+    "synthetic_context_summary": "29-year-old female in medication safety / side-effect context scenario with decreasing Creatinine over three synthetic years, missing or unknown allergies, medication_start_date. reports muscle aches for 1 month.",
+    "data_generation_note": "Completely synthetic record for CareGraph testing; not clinical advice."
+  },
+  "encounters": [
+    {
+      "encounter_id": "ENC-CG-0348-1",
+      "patient_id": "CG-0348",
+      "encounter_year": "Year 1",
+      "encounter_date": "2023-01-25 00:00:00",
+      "encounter_type": "lab review",
+      "notes": "synthetic encounter"
+    },
+    {
+      "encounter_id": "ENC-CG-0348-2",
+      "patient_id": "CG-0348",
+      "encounter_year": "Year 2",
+      "encounter_date": "2024-03-23 00:00:00",
+      "encounter_type": "follow-up",
+      "notes": "synthetic encounter"
+    },
+    {
+      "encounter_id": "ENC-CG-0348-3",
+      "patient_id": "CG-0348",
+      "encounter_year": "Year 3",
+      "encounter_date": "2025-01-03 00:00:00",
+      "encounter_type": "lab review",
+      "notes": "synthetic encounter"
+    }
+  ],
+  "labs": [
+    {
+      "lab_id": "LAB-CG-0348-1-ALT",
+      "patient_id": "CG-0348",
+      "encounter_id": "ENC-CG-0348-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-01-19 00:00:00",
+      "lab_name": "SGPT",
+      "canonical_lab_name": "ALT",
+      "lab_value": "31.0",
+      "unit": "U/L",
+      "reference_range_low": 7.0,
+      "reference_range_high": 56.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0348-2-ALT",
+      "patient_id": "CG-0348",
+      "encounter_id": "ENC-CG-0348-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-03-30 00:00:00",
+      "lab_name": "ALT",
+      "canonical_lab_name": "ALT",
+      "lab_value": "31.0",
+      "unit": "U/L",
+      "reference_range_low": 7.0,
+      "reference_range_high": 56.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0348-3-ALT",
+      "patient_id": "CG-0348",
+      "encounter_id": "ENC-CG-0348-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2024-12-24 00:00:00",
+      "lab_name": "SGPT",
+      "canonical_lab_name": "ALT",
+      "lab_value": "35.0",
+      "unit": "U/L",
+      "reference_range_low": 7.0,
+      "reference_range_high": 56.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0348-1-AST",
+      "patient_id": "CG-0348",
+      "encounter_id": "ENC-CG-0348-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-01-19 00:00:00",
+      "lab_name": "AST",
+      "canonical_lab_name": "AST",
+      "lab_value": "40.0",
+      "unit": "U/L",
+      "reference_range_low": 10.0,
+      "reference_range_high": 40.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0348-2-AST",
+      "patient_id": "CG-0348",
+      "encounter_id": "ENC-CG-0348-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-03-30 00:00:00",
+      "lab_name": "AST",
+      "canonical_lab_name": "AST",
+      "lab_value": "40.0",
+      "unit": "U/L",
+      "reference_range_low": 10.0,
+      "reference_range_high": 40.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0348-3-AST",
+      "patient_id": "CG-0348",
+      "encounter_id": "ENC-CG-0348-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-01-04 00:00:00",
+      "lab_name": "Aspartate aminotransferase",
+      "canonical_lab_name": "AST",
+      "lab_value": "40.0",
+      "unit": "U/L",
+      "reference_range_low": 10.0,
+      "reference_range_high": 40.0,
+      "source": "manual entry"
+    },
+    {
+      "lab_id": "LAB-CG-0348-1-Creatinine",
+      "patient_id": "CG-0348",
+      "encounter_id": "ENC-CG-0348-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-02-03 00:00:00",
+      "lab_name": "Creatinine",
+      "canonical_lab_name": "Creatinine",
+      "lab_value": "0.68",
+      "unit": "mg/dL",
+      "reference_range_low": 0.6,
+      "reference_range_high": 1.3,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0348-2-Creatinine",
+      "patient_id": "CG-0348",
+      "encounter_id": "ENC-CG-0348-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-03-20 00:00:00",
+      "lab_name": "Creatinine",
+      "canonical_lab_name": "Creatinine",
+      "lab_value": "0.61",
+      "unit": "mg/dL",
+      "reference_range_low": 0.6,
+      "reference_range_high": 1.3,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0348-3-Creatinine",
+      "patient_id": "CG-0348",
+      "encounter_id": "ENC-CG-0348-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-01-10 00:00:00",
+      "lab_name": "Creatinine",
+      "canonical_lab_name": "Creatinine",
+      "lab_value": "0.45",
+      "unit": "mg/dL",
+      "reference_range_low": 0.6,
+      "reference_range_high": 1.3,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0348-1-eGFR",
+      "patient_id": "CG-0348",
+      "encounter_id": "ENC-CG-0348-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-02-04 00:00:00",
+      "lab_name": "estimated glomerular filtration rate",
+      "canonical_lab_name": "eGFR",
+      "lab_value": "96.0",
+      "unit": "mL/min/1.73m2",
+      "reference_range_low": 60.0,
+      "reference_range_high": NaN,
+      "source": "manual entry"
+    },
+    {
+      "lab_id": "LAB-CG-0348-2-eGFR",
+      "patient_id": "CG-0348",
+      "encounter_id": "ENC-CG-0348-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-03-21 00:00:00",
+      "lab_name": "estimated glomerular filtration rate",
+      "canonical_lab_name": "eGFR",
+      "lab_value": "unknown",
+      "unit": "mL/min/1.73m2",
+      "reference_range_low": 60.0,
+      "reference_range_high": NaN,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0348-3-eGFR",
+      "patient_id": "CG-0348",
+      "encounter_id": "ENC-CG-0348-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2024-12-27 00:00:00",
+      "lab_name": "eGFR",
+      "canonical_lab_name": "eGFR",
+      "lab_value": "92.0",
+      "unit": "mL/min/1.73m2",
+      "reference_range_low": 60.0,
+      "reference_range_high": NaN,
+      "source": "synthetic lab interface"
+    }
+  ],
+  "trends": [
+    {
+      "patient_id": "CG-0348",
+      "lab_name": "ALT",
+      "predicted_trend": "increasing"
+    },
+    {
+      "patient_id": "CG-0348",
+      "lab_name": "AST",
+      "predicted_trend": "stable"
+    },
+    {
+      "patient_id": "CG-0348",
+      "lab_name": "Creatinine",
+      "predicted_trend": "decreasing"
+    },
+    {
+      "patient_id": "CG-0348",
+      "lab_name": "eGFR",
+      "predicted_trend": "stable"
+    }
+  ],
+  "missing_context": [
+    {
+      "patient_id": "CG-0348",
+      "scenario_type": "medication_safety",
+      "missing_field": "medication_dose",
+      "reason": "Dose is required for safe medication context review.",
+      "priority": "high"
+    },
+    {
+      "patient_id": "CG-0348",
+      "scenario_type": "medication_safety",
+      "missing_field": "medication_start_date",
+      "reason": "Start date helps connect medications with symptoms or lab changes.",
+      "priority": "medium"
+    },
+    {
+      "patient_id": "CG-0348",
+      "scenario_type": "medication_safety",
+      "missing_field": "allergy_history",
+      "reason": "Allergy history is important for medication safety review.",
+      "priority": "high"
+    }
+  ],
+  "symptoms": [
+    {
+      "patient_id": "CG-0348",
+      "symptom_id": "SYM-CG-0348-01",
+      "symptom_name": "muscle aches",
+      "present": "yes",
+      "severity_0_to_10": 1,
+      "onset_date": "2022-10-17 00:00:00",
+      "duration_text": "1 month",
+      "notes": "nonspecific"
+    }
+  ],
+  "medications": [
+    {
+      "patient_id": "CG-0348",
+      "medication_id": "MED-CG-0348-02",
+      "medication_name": "ibuprofen",
+      "dose": "missing",
+      "frequency": "once daily",
+      "start_date": "2023-06-10 00:00:00",
+      "stop_date": null,
+      "source": "synthetic med list",
+      "temporal_relationship_to_symptom": "started_before_or_near_symptom_onset"
+    },
+    {
+      "patient_id": "CG-0348",
+      "medication_id": "MED-CG-0348-03",
+      "medication_name": "metformin",
+      "dose": "500 mg",
+      "frequency": "once daily",
+      "start_date": "2023-08-14 00:00:00",
+      "stop_date": "2024-04-05",
+      "source": "patient-reported",
+      "temporal_relationship_to_symptom": "started_before_or_near_symptom_onset"
+    },
+    {
+      "patient_id": "CG-0348",
+      "medication_id": "MED-CG-0348-01",
+      "medication_name": "atorvastatin",
+      "dose": "20 mg",
+      "frequency": "qday",
+      "start_date": "NaT",
+      "stop_date": null,
+      "source": "patient-reported",
+      "temporal_relationship_to_symptom": "started_before_or_near_symptom_onset"
+    }
+  ],
+  "vitals": [
+    {
+      "patient_id": "CG-0348",
+      "encounter_id": "ENC-CG-0348-1",
+      "encounter_year": "Year 1",
+      "systolic_bp": "133",
+      "diastolic_bp": "78",
+      "blood_pressure": "133/78",
+      "weight_kg": "97.5",
+      "bmi": "33.7",
+      "height_cm": 170.2,
+      "resting_heart_rate": "missing",
+      "vital_data_quality_note": "manual entry"
+    },
+    {
+      "patient_id": "CG-0348",
+      "encounter_id": "ENC-CG-0348-2",
+      "encounter_year": "Year 2",
+      "systolic_bp": "123",
+      "diastolic_bp": "74",
+      "blood_pressure": "123/74",
+      "weight_kg": null,
+      "bmi": "34.1",
+      "height_cm": 170.2,
+      "resting_heart_rate": "61",
+      "vital_data_quality_note": "complete"
+    },
+    {
+      "patient_id": "CG-0348",
+      "encounter_id": "ENC-CG-0348-3",
+      "encounter_year": "Year 3",
+      "systolic_bp": "unknown",
+      "diastolic_bp": "75",
+      "blood_pressure": "unknown",
+      "weight_kg": "95.4",
+      "bmi": "32.9",
+      "height_cm": 170.2,
+      "resting_heart_rate": "65",
+      "vital_data_quality_note": "self-reported weight"
+    }
+  ],
+  "lifestyle": [
+    {
+      "patient_id": "CG-0348",
+      "encounter_year": "Year 1",
+      "activity_level": "low",
+      "smoking_status": "former",
+      "alcohol_use": null,
+      "supplement_history": "none",
+      "sleep_hours_reported": "8.1",
+      "stress_level": "low",
+      "recent_illness_or_infection_history": "none reported",
+      "diet_context": "balanced"
+    },
+    {
+      "patient_id": "CG-0348",
+      "encounter_year": "Year 2",
+      "activity_level": "high",
+      "smoking_status": "former",
+      "alcohol_use": "light",
+      "supplement_history": "none",
+      "sleep_hours_reported": "7.5",
+      "stress_level": "high",
+      "recent_illness_or_infection_history": "unknown",
+      "diet_context": "balanced"
+    },
+    {
+      "patient_id": "CG-0348",
+      "encounter_year": "Year 3",
+      "activity_level": "moderate",
+      "smoking_status": "former",
+      "alcohol_use": "heavy",
+      "supplement_history": "none",
+      "sleep_hours_reported": "5.8",
+      "stress_level": "moderate",
+      "recent_illness_or_infection_history": "none reported",
+      "diet_context": "high refined carbs"
+    }
+  ],
+  "family_history": [
+    {
+      "patient_id": "CG-0348",
+      "family_history_id": "FH-CG-0348-01",
+      "relative": "father",
+      "condition": "diabetes",
+      "status": "present",
+      "notes": "self-reported"
+    },
+    {
+      "patient_id": "CG-0348",
+      "family_history_id": "FH-CG-0348-02",
+      "relative": "mother",
+      "condition": "heart disease",
+      "status": "absent",
+      "notes": "self-reported"
+    },
+    {
+      "patient_id": "CG-0348",
+      "family_history_id": "FH-CG-0348-03",
+      "relative": "grandparent",
+      "condition": "kidney disease",
+      "status": "unknown",
+      "notes": "not asked this visit"
+    },
+    {
+      "patient_id": "CG-0348",
+      "family_history_id": "FH-CG-0348-04",
+      "relative": "father",
+      "condition": "autoimmune disease",
+      "status": "absent",
+      "notes": "self-reported"
+    }
+  ],
+  "medical_history": [
+    {
+      "patient_id": "CG-0348",
+      "condition_name": "diabetes history",
+      "status": "unknown",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0348",
+      "condition_name": "hypertension history",
+      "status": "not_reported",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0348",
+      "condition_name": "kidney condition history",
+      "status": "not_reported",
+      "source": "unknown",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0348",
+      "condition_name": "liver condition history",
+      "status": "not_reported",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0348",
+      "condition_name": "thyroid condition history",
+      "status": "not_reported",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0348",
+      "condition_name": "anemia history",
+      "status": "not_reported",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0348",
+      "condition_name": "autoimmune condition history",
+      "status": "reported",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0348",
+      "condition_name": "allergies",
+      "status": null,
+      "source": "intake form",
+      "notes": null
+    }
+  ],
+  "wearables": [
+    {
+      "patient_id": "CG-0348",
+      "encounter_year": "Year 1",
+      "resting_heart_rate": "68",
+      "hrv_ms": "missing",
+      "sleep_hours": "7.8",
+      "steps": "6713",
+      "activity_minutes": "55",
+      "wearable_data_quality": "complete"
+    },
+    {
+      "patient_id": "CG-0348",
+      "encounter_year": "Year 2",
+      "resting_heart_rate": "75",
+      "hrv_ms": "57",
+      "sleep_hours": "unknown",
+      "steps": "5014",
+      "activity_minutes": "40",
+      "wearable_data_quality": "complete"
+    },
+    {
+      "patient_id": "CG-0348",
+      "encounter_year": "Year 3",
+      "resting_heart_rate": "74",
+      "hrv_ms": "36",
+      "sleep_hours": "7.8",
+      "steps": "7223",
+      "activity_minutes": "39",
+      "wearable_data_quality": "complete"
+    }
+  ],
+  "record_summary": {
+    "num_encounters": 3,
+    "num_labs": 12,
+    "num_trends": 4,
+    "num_missing_context_flags": 3,
+    "num_symptoms": 1,
+    "num_medications": 3,
+    "num_vitals": 3,
+    "num_wearable_rows": 3
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "patient_id": "CG-0014",
+  "scenario_type": "metabolic_risk",
+  "profile": {
+    "patient_id": "CG-0014",
+    "scenario_type": "metabolic_risk",
+    "age": 34,
+    "sex": "male",
+    "race_ethnicity_synthetic": "unknown",
+    "height_cm": 176.2,
+    "synthetic_context_summary": "34-year-old male in metabolic risk scenario with stable A1c over three synthetic years, missing or unknown family_history_diabetes. reports increased thirst for intermittent.",
+    "data_generation_note": "Completely synthetic record for CareGraph testing; not clinical advice."
+  },
+  "encounters": [
+    {
+      "encounter_id": "ENC-CG-0014-1",
+      "patient_id": "CG-0014",
+      "encounter_year": "Year 1",
+      "encounter_date": "2023-03-01 00:00:00",
+      "encounter_type": "annual visit",
+      "notes": "labs reviewed"
+    },
+    {
+      "encounter_id": "ENC-CG-0014-2",
+      "patient_id": "CG-0014",
+      "encounter_year": "Year 2",
+      "encounter_date": "2024-04-03 00:00:00",
+      "encounter_type": "lab review",
+      "notes": "synthetic encounter"
+    },
+    {
+      "encounter_id": "ENC-CG-0014-3",
+      "patient_id": "CG-0014",
+      "encounter_year": "Year 3",
+      "encounter_date": "2025-04-23 00:00:00",
+      "encounter_type": "follow-up",
+      "notes": "synthetic encounter"
+    }
+  ],
+  "labs": [
+    {
+      "lab_id": "LAB-CG-0014-1-A1c",
+      "patient_id": "CG-0014",
+      "encounter_id": "ENC-CG-0014-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-02-28 00:00:00",
+      "lab_name": "A1c",
+      "canonical_lab_name": "A1c",
+      "lab_value": "5.6",
+      "unit": "%",
+      "reference_range_low": 4.0,
+      "reference_range_high": 5.6,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0014-2-A1c",
+      "patient_id": "CG-0014",
+      "encounter_id": "ENC-CG-0014-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-04-03 00:00:00",
+      "lab_name": "HbA1c",
+      "canonical_lab_name": "A1c",
+      "lab_value": "5.7",
+      "unit": "%",
+      "reference_range_low": 4.0,
+      "reference_range_high": 5.6,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0014-3-A1c",
+      "patient_id": "CG-0014",
+      "encounter_id": "ENC-CG-0014-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-05-02 00:00:00",
+      "lab_name": "HbA1c",
+      "canonical_lab_name": "A1c",
+      "lab_value": "5.6",
+      "unit": "%",
+      "reference_range_low": 4.0,
+      "reference_range_high": 5.6,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0014-1-Fasting_glucose",
+      "patient_id": "CG-0014",
+      "encounter_id": "ENC-CG-0014-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-02-28 00:00:00",
+      "lab_name": "Fasting glucose",
+      "canonical_lab_name": "Fasting glucose",
+      "lab_value": "98.0",
+      "unit": "mg/dL",
+      "reference_range_low": 70.0,
+      "reference_range_high": 99.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0014-2-Fasting_glucose",
+      "patient_id": "CG-0014",
+      "encounter_id": "ENC-CG-0014-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-03-29 00:00:00",
+      "lab_name": "Fasting glucose",
+      "canonical_lab_name": "Fasting glucose",
+      "lab_value": "95.0",
+      "unit": "mg/dL",
+      "reference_range_low": 70.0,
+      "reference_range_high": 99.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0014-3-Fasting_glucose",
+      "patient_id": "CG-0014",
+      "encounter_id": "ENC-CG-0014-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-04-23 00:00:00",
+      "lab_name": "Glucose fasting",
+      "canonical_lab_name": "Fasting glucose",
+      "lab_value": "101.0",
+      "unit": "mg/dL",
+      "reference_range_low": 70.0,
+      "reference_range_high": 99.0,
+      "source": "synthetic lab interface"
+    }
+  ],
+  "trends": [
+    {
+      "patient_id": "CG-0014",
+      "lab_name": "A1c",
+      "predicted_trend": "stable"
+    },
+    {
+      "patient_id": "CG-0014",
+      "lab_name": "Fasting glucose",
+      "predicted_trend": "stable"
+    }
+  ],
+  "missing_context": [
+    {
+      "patient_id": "CG-0014",
+      "scenario_type": "metabolic_risk",
+      "missing_field": "family_history_diabetes",
+      "reason": "Family history helps interpret inherited metabolic risk.",
+      "priority": "high"
+    }
+  ],
+  "symptoms": [
+    {
+      "patient_id": "CG-0014",
+      "symptom_id": "SYM-CG-0014-02",
+      "symptom_name": "increased thirst",
+      "present": "yes",
+      "severity_0_to_10": 5,
+      "onset_date": "2022-09-19 00:00:00",
+      "duration_text": "intermittent",
+      "notes": "nonspecific"
+    },
+    {
+      "patient_id": "CG-0014",
+      "symptom_id": "SYM-CG-0014-01",
+      "symptom_name": "none reported",
+      "present": "no",
+      "severity_0_to_10": 0,
+      "onset_date": "2022-12-06 00:00:00",
+      "duration_text": "2 months",
+      "notes": "intermittent"
+    },
+    {
+      "patient_id": "CG-0014",
+      "symptom_id": "SYM-CG-0014-03",
+      "symptom_name": "fatigue",
+      "present": "yes",
+      "severity_0_to_10": 3,
+      "onset_date": "2023-01-14 00:00:00",
+      "duration_text": "1 month",
+      "notes": null
+    }
+  ],
+  "medications": [],
+  "vitals": [
+    {
+      "patient_id": "CG-0014",
+      "encounter_id": "ENC-CG-0014-1",
+      "encounter_year": "Year 1",
+      "systolic_bp": null,
+      "diastolic_bp": "70",
+      "blood_pressure": "unknown",
+      "weight_kg": "109.4",
+      "bmi": "35.2",
+      "height_cm": 176.2,
+      "resting_heart_rate": "69",
+      "vital_data_quality_note": "complete"
+    },
+    {
+      "patient_id": "CG-0014",
+      "encounter_id": "ENC-CG-0014-2",
+      "encounter_year": "Year 2",
+      "systolic_bp": "139",
+      "diastolic_bp": "65",
+      "blood_pressure": "139 / 65",
+      "weight_kg": "110.3",
+      "bmi": "35.5",
+      "height_cm": 176.2,
+      "resting_heart_rate": "79",
+      "vital_data_quality_note": "missing BP"
+    },
+    {
+      "patient_id": "CG-0014",
+      "encounter_id": "ENC-CG-0014-3",
+      "encounter_year": "Year 3",
+      "systolic_bp": "135",
+      "diastolic_bp": "61",
+      "blood_pressure": "135/61",
+      "weight_kg": "108.3",
+      "bmi": "34.9",
+      "height_cm": 176.2,
+      "resting_heart_rate": "64",
+      "vital_data_quality_note": "missing BP"
+    }
+  ],
+  "lifestyle": [
+    {
+      "patient_id": "CG-0014",
+      "encounter_year": "Year 1",
+      "activity_level": "moderate",
+      "smoking_status": "current",
+      "alcohol_use": "unknown",
+      "supplement_history": "none",
+      "sleep_hours_reported": "5.6",
+      "stress_level": "moderate",
+      "recent_illness_or_infection_history": "none reported",
+      "diet_context": "low iron intake"
+    },
+    {
+      "patient_id": "CG-0014",
+      "encounter_year": "Year 2",
+      "activity_level": "low",
+      "smoking_status": "unknown",
+      "alcohol_use": "moderate",
+      "supplement_history": "multivitamin",
+      "sleep_hours_reported": "6.4",
+      "stress_level": "moderate",
+      "recent_illness_or_infection_history": "none reported",
+      "diet_context": "high refined carbs"
+    },
+    {
+      "patient_id": "CG-0014",
+      "encounter_year": "Year 3",
+      "activity_level": "low",
+      "smoking_status": "never",
+      "alcohol_use": "light",
+      "supplement_history": "unknown",
+      "sleep_hours_reported": "7.4",
+      "stress_level": "low",
+      "recent_illness_or_infection_history": "none reported",
+      "diet_context": "variable"
+    }
+  ],
+  "family_history": [
+    {
+      "patient_id": "CG-0014",
+      "family_history_id": "FH-CG-0014-01",
+      "relative": "sibling",
+      "condition": "diabetes",
+      "status": null,
+      "notes": null
+    },
+    {
+      "patient_id": "CG-0014",
+      "family_history_id": "FH-CG-0014-02",
+      "relative": "unknown relative",
+      "condition": "heart disease",
+      "status": "absent",
+      "notes": "not asked this visit"
+    },
+    {
+      "patient_id": "CG-0014",
+      "family_history_id": "FH-CG-0014-03",
+      "relative": "mother",
+      "condition": "kidney disease",
+      "status": "absent",
+      "notes": "self-reported"
+    },
+    {
+      "patient_id": "CG-0014",
+      "family_history_id": "FH-CG-0014-04",
+      "relative": "father",
+      "condition": "autoimmune disease",
+      "status": "unknown",
+      "notes": "not asked this visit"
+    }
+  ],
+  "medical_history": [
+    {
+      "patient_id": "CG-0014",
+      "condition_name": "diabetes history",
+      "status": "reported",
+      "source": "patient-reported",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0014",
+      "condition_name": "hypertension history",
+      "status": "unknown",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0014",
+      "condition_name": "kidney condition history",
+      "status": "reported",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0014",
+      "condition_name": "liver condition history",
+      "status": "not_reported",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0014",
+      "condition_name": "thyroid condition history",
+      "status": "missing",
+      "source": "patient-reported",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0014",
+      "condition_name": "anemia history",
+      "status": "not_reported",
+      "source": "unknown",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0014",
+      "condition_name": "autoimmune condition history",
+      "status": "unknown",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0014",
+      "condition_name": "allergies",
+      "status": "reported",
+      "source": "intake form",
+      "notes": null
+    }
+  ],
+  "wearables": [
+    {
+      "patient_id": "CG-0014",
+      "encounter_year": "Year 1",
+      "resting_heart_rate": "58",
+      "hrv_ms": "56",
+      "sleep_hours": "8.5",
+      "steps": "8627",
+      "activity_minutes": "79",
+      "wearable_data_quality": "complete"
+    },
+    {
+      "patient_id": "CG-0014",
+      "encounter_year": "Year 2",
+      "resting_heart_rate": "66",
+      "hrv_ms": "47",
+      "sleep_hours": "8.1",
+      "steps": "7392",
+      "activity_minutes": "38",
+      "wearable_data_quality": "complete"
+    },
+    {
+      "patient_id": "CG-0014",
+      "encounter_year": "Year 3",
+      "resting_heart_rate": "62",
+      "hrv_ms": "64",
+      "sleep_hours": "missing",
+      "steps": "5949",
+      "activity_minutes": "missing",
+      "wearable_data_quality": "complete"
+    }
+  ],
+  "record_summary": {
+    "num_encounters": 3,
+    "num_labs": 6,
+    "num_trends": 2,
+    "num_missing_context_flags": 1,
+    "num_symptoms": 3,
+    "num_medications": 0,
+    "num_vitals": 3,
+    "num_wearable_rows": 3
+  }
+}

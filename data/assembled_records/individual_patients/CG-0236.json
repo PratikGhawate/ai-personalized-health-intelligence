@@ -1,0 +1,651 @@
+{
+  "patient_id": "CG-0236",
+  "scenario_type": "anemia_fatigue",
+  "profile": {
+    "patient_id": "CG-0236",
+    "scenario_type": "anemia_fatigue",
+    "age": 65,
+    "sex": "male",
+    "race_ethnicity_synthetic": "Asian",
+    "height_cm": 171.6,
+    "synthetic_context_summary": "65-year-old male in anemia / fatigue scenario with insufficient data Hemoglobin over three synthetic years, missing or unknown symptom_duration. reports fatigue with missing duration.",
+    "data_generation_note": "Completely synthetic record for CareGraph testing; not clinical advice."
+  },
+  "encounters": [
+    {
+      "encounter_id": "ENC-CG-0236-1",
+      "patient_id": "CG-0236",
+      "encounter_year": "Year 1",
+      "encounter_date": "2023-04-02 00:00:00",
+      "encounter_type": "annual visit",
+      "notes": "context incomplete"
+    },
+    {
+      "encounter_id": "ENC-CG-0236-2",
+      "patient_id": "CG-0236",
+      "encounter_year": "Year 2",
+      "encounter_date": "2024-01-05 00:00:00",
+      "encounter_type": "telehealth",
+      "notes": "partial intake"
+    },
+    {
+      "encounter_id": "ENC-CG-0236-3",
+      "patient_id": "CG-0236",
+      "encounter_year": "Year 3",
+      "encounter_date": "2025-02-13 00:00:00",
+      "encounter_type": "lab review",
+      "notes": "synthetic encounter"
+    }
+  ],
+  "labs": [
+    {
+      "lab_id": "LAB-CG-0236-1-B12",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-04-10 00:00:00",
+      "lab_name": "Cobalamin",
+      "canonical_lab_name": "B12",
+      "lab_value": "346.0",
+      "unit": "pg/mL",
+      "reference_range_low": 200.0,
+      "reference_range_high": 900.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0236-2-B12",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-01-03 00:00:00",
+      "lab_name": "Cobalamin",
+      "canonical_lab_name": "B12",
+      "lab_value": "371.0",
+      "unit": "pg/mL",
+      "reference_range_low": 200.0,
+      "reference_range_high": 900.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0236-3-B12",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-02-15 00:00:00",
+      "lab_name": "Vitamin B12",
+      "canonical_lab_name": "B12",
+      "lab_value": "366.0",
+      "unit": "pg/mL",
+      "reference_range_low": 200.0,
+      "reference_range_high": 900.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0236-1-Ferritin",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-04-07 00:00:00",
+      "lab_name": "Serum ferritin",
+      "canonical_lab_name": "Ferritin",
+      "lab_value": "70.0",
+      "unit": "ng/mL",
+      "reference_range_low": 15.0,
+      "reference_range_high": 150.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0236-2-Ferritin",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-01-06 00:00:00",
+      "lab_name": "Ferritin serum",
+      "canonical_lab_name": "Ferritin",
+      "lab_value": null,
+      "unit": "ng/mL",
+      "reference_range_low": 15.0,
+      "reference_range_high": 150.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0236-3-Ferritin",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-02-06 00:00:00",
+      "lab_name": "Serum ferritin",
+      "canonical_lab_name": "Ferritin",
+      "lab_value": "63.0",
+      "unit": "ng/mL",
+      "reference_range_low": 15.0,
+      "reference_range_high": 150.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0236-1-Folate",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-04-12 00:00:00",
+      "lab_name": "Serum folate",
+      "canonical_lab_name": "Folate",
+      "lab_value": "13.7",
+      "unit": "ng/mL",
+      "reference_range_low": 4.0,
+      "reference_range_high": NaN,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0236-2-Folate",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-01-13 00:00:00",
+      "lab_name": "Folate",
+      "canonical_lab_name": "Folate",
+      "lab_value": "12.4",
+      "unit": "ng/mL",
+      "reference_range_low": 4.0,
+      "reference_range_high": NaN,
+      "source": "manual entry"
+    },
+    {
+      "lab_id": "LAB-CG-0236-3-Folate",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-02-04 00:00:00",
+      "lab_name": "Serum folate",
+      "canonical_lab_name": "Folate",
+      "lab_value": "9.5",
+      "unit": "ng/mL",
+      "reference_range_low": 4.0,
+      "reference_range_high": NaN,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0236-1-Hematocrit",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-03-24 00:00:00",
+      "lab_name": "Hct",
+      "canonical_lab_name": "Hematocrit",
+      "lab_value": null,
+      "unit": "%",
+      "reference_range_low": 36.0,
+      "reference_range_high": 48.0,
+      "source": "scanned report"
+    },
+    {
+      "lab_id": "LAB-CG-0236-2-Hematocrit",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-01-04 00:00:00",
+      "lab_name": "Hematocrit",
+      "canonical_lab_name": "Hematocrit",
+      "lab_value": "unknown",
+      "unit": "%",
+      "reference_range_low": 36.0,
+      "reference_range_high": 48.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0236-3-Hematocrit",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-02-08 00:00:00",
+      "lab_name": "Hct",
+      "canonical_lab_name": "Hematocrit",
+      "lab_value": "44.2",
+      "unit": "%",
+      "reference_range_low": 36.0,
+      "reference_range_high": 48.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0236-1-Hemoglobin",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-04-01 00:00:00",
+      "lab_name": "Hgb",
+      "canonical_lab_name": "Hemoglobin",
+      "lab_value": "13.1",
+      "unit": "g/dL",
+      "reference_range_low": 12.0,
+      "reference_range_high": 16.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0236-2-Hemoglobin",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-01-15 00:00:00",
+      "lab_name": "Hemoglobin",
+      "canonical_lab_name": "Hemoglobin",
+      "lab_value": null,
+      "unit": "g/dL",
+      "reference_range_low": 12.0,
+      "reference_range_high": 16.0,
+      "source": "scanned report"
+    },
+    {
+      "lab_id": "LAB-CG-0236-3-Hemoglobin",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-02-17 00:00:00",
+      "lab_name": "Hb",
+      "canonical_lab_name": "Hemoglobin",
+      "lab_value": "12.9",
+      "unit": "g/dL",
+      "reference_range_low": 12.0,
+      "reference_range_high": 16.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0236-1-Iron",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-04-02 00:00:00",
+      "lab_name": "Iron",
+      "canonical_lab_name": "Iron",
+      "lab_value": "55.0",
+      "unit": "ug/dL",
+      "reference_range_low": 60.0,
+      "reference_range_high": 170.0,
+      "source": "scanned report"
+    },
+    {
+      "lab_id": "LAB-CG-0236-2-Iron",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2023-12-26 00:00:00",
+      "lab_name": "Iron",
+      "canonical_lab_name": "Iron",
+      "lab_value": "55.0",
+      "unit": "ug/dL",
+      "reference_range_low": 60.0,
+      "reference_range_high": 170.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0236-3-Iron",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-02-08 00:00:00",
+      "lab_name": "Iron",
+      "canonical_lab_name": "Iron",
+      "lab_value": "43.0",
+      "unit": "ug/dL",
+      "reference_range_low": 60.0,
+      "reference_range_high": 170.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0236-1-MCV",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-04-05 00:00:00",
+      "lab_name": "Mean cell volume",
+      "canonical_lab_name": "MCV",
+      "lab_value": "88.0",
+      "unit": "fL",
+      "reference_range_low": 80.0,
+      "reference_range_high": 100.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0236-2-MCV",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-01-10 00:00:00",
+      "lab_name": "Mean cell volume",
+      "canonical_lab_name": "MCV",
+      "lab_value": "90.0",
+      "unit": "fL",
+      "reference_range_low": 80.0,
+      "reference_range_high": 100.0,
+      "source": "manual entry"
+    },
+    {
+      "lab_id": "LAB-CG-0236-3-MCV",
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-02-04 00:00:00",
+      "lab_name": "Mean corpuscular volume",
+      "canonical_lab_name": "MCV",
+      "lab_value": "94.0",
+      "unit": "fL",
+      "reference_range_low": 80.0,
+      "reference_range_high": 100.0,
+      "source": "synthetic lab interface"
+    }
+  ],
+  "trends": [
+    {
+      "patient_id": "CG-0236",
+      "lab_name": "B12",
+      "predicted_trend": "stable"
+    },
+    {
+      "patient_id": "CG-0236",
+      "lab_name": "Ferritin",
+      "predicted_trend": "decreasing"
+    },
+    {
+      "patient_id": "CG-0236",
+      "lab_name": "Folate",
+      "predicted_trend": "decreasing"
+    },
+    {
+      "patient_id": "CG-0236",
+      "lab_name": "Hematocrit",
+      "predicted_trend": "insufficient_data"
+    },
+    {
+      "patient_id": "CG-0236",
+      "lab_name": "Hemoglobin",
+      "predicted_trend": "stable"
+    },
+    {
+      "patient_id": "CG-0236",
+      "lab_name": "Iron",
+      "predicted_trend": "decreasing"
+    },
+    {
+      "patient_id": "CG-0236",
+      "lab_name": "MCV",
+      "predicted_trend": "stable"
+    }
+  ],
+  "missing_context": [
+    {
+      "patient_id": "CG-0236",
+      "scenario_type": "anemia_fatigue",
+      "missing_field": "symptom_duration",
+      "reason": "Symptom duration helps determine whether fatigue is persistent or recent.",
+      "priority": "medium"
+    }
+  ],
+  "symptoms": [
+    {
+      "patient_id": "CG-0236",
+      "symptom_id": "SYM-CG-0236-03",
+      "symptom_name": "shortness of breath on exertion",
+      "present": "yes",
+      "severity_0_to_10": 1,
+      "onset_date": "2022-11-19 00:00:00",
+      "duration_text": "several weeks",
+      "notes": "nonspecific"
+    },
+    {
+      "patient_id": "CG-0236",
+      "symptom_id": "SYM-CG-0236-01",
+      "symptom_name": "fatigue",
+      "present": "yes",
+      "severity_0_to_10": 5,
+      "onset_date": "2023-02-01 00:00:00",
+      "duration_text": "unknown",
+      "notes": "not linked to clear trigger"
+    },
+    {
+      "patient_id": "CG-0236",
+      "symptom_id": "SYM-CG-0236-02",
+      "symptom_name": "dizziness",
+      "present": "yes",
+      "severity_0_to_10": 7,
+      "onset_date": "NaT",
+      "duration_text": "2 months",
+      "notes": "nonspecific"
+    }
+  ],
+  "medications": [
+    {
+      "patient_id": "CG-0236",
+      "medication_id": "MED-CG-0236-01",
+      "medication_name": "metformin",
+      "dose": "500mg",
+      "frequency": "daily",
+      "start_date": "2023-05-03 00:00:00",
+      "stop_date": null,
+      "source": "patient-reported",
+      "temporal_relationship_to_symptom": "started_before_or_near_symptom_onset"
+    },
+    {
+      "patient_id": "CG-0236",
+      "medication_id": "MED-CG-0236-02",
+      "medication_name": "ferrous sulfate",
+      "dose": "325 MG",
+      "frequency": "once daily",
+      "start_date": "2023-09-22 00:00:00",
+      "stop_date": null,
+      "source": "patient-reported",
+      "temporal_relationship_to_symptom": "started_before_or_near_symptom_onset"
+    }
+  ],
+  "vitals": [
+    {
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-1",
+      "encounter_year": "Year 1",
+      "systolic_bp": "128",
+      "diastolic_bp": "77",
+      "blood_pressure": "128 / 77",
+      "weight_kg": "90.6",
+      "bmi": "30.8",
+      "height_cm": 171.6,
+      "resting_heart_rate": "80",
+      "vital_data_quality_note": "complete"
+    },
+    {
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-2",
+      "encounter_year": "Year 2",
+      "systolic_bp": "123",
+      "diastolic_bp": "73",
+      "blood_pressure": "BP 123 over 73",
+      "weight_kg": "89.1",
+      "bmi": "30.3",
+      "height_cm": 171.6,
+      "resting_heart_rate": "84",
+      "vital_data_quality_note": "complete"
+    },
+    {
+      "patient_id": "CG-0236",
+      "encounter_id": "ENC-CG-0236-3",
+      "encounter_year": "Year 3",
+      "systolic_bp": "123",
+      "diastolic_bp": "79",
+      "blood_pressure": "123/79",
+      "weight_kg": "91.1",
+      "bmi": "30.9",
+      "height_cm": 171.6,
+      "resting_heart_rate": "77",
+      "vital_data_quality_note": "complete"
+    }
+  ],
+  "lifestyle": [
+    {
+      "patient_id": "CG-0236",
+      "encounter_year": "Year 1",
+      "activity_level": "low",
+      "smoking_status": "never",
+      "alcohol_use": "light",
+      "supplement_history": "herbal supplement",
+      "sleep_hours_reported": "5.9",
+      "stress_level": "moderate",
+      "recent_illness_or_infection_history": "unknown",
+      "diet_context": "variable"
+    },
+    {
+      "patient_id": "CG-0236",
+      "encounter_year": "Year 2",
+      "activity_level": "low",
+      "smoking_status": "never",
+      "alcohol_use": "light",
+      "supplement_history": null,
+      "sleep_hours_reported": "7.5",
+      "stress_level": "low",
+      "recent_illness_or_infection_history": "none reported",
+      "diet_context": "variable"
+    },
+    {
+      "patient_id": "CG-0236",
+      "encounter_year": "Year 3",
+      "activity_level": "unknown",
+      "smoking_status": "never",
+      "alcohol_use": "light",
+      "supplement_history": "none",
+      "sleep_hours_reported": "6.3",
+      "stress_level": "low",
+      "recent_illness_or_infection_history": "recent cold",
+      "diet_context": "balanced"
+    }
+  ],
+  "family_history": [
+    {
+      "patient_id": "CG-0236",
+      "family_history_id": "FH-CG-0236-01",
+      "relative": "mother",
+      "condition": "diabetes",
+      "status": "present",
+      "notes": "not asked this visit"
+    },
+    {
+      "patient_id": "CG-0236",
+      "family_history_id": "FH-CG-0236-02",
+      "relative": "grandparent",
+      "condition": "heart disease",
+      "status": "present",
+      "notes": "not asked this visit"
+    },
+    {
+      "patient_id": "CG-0236",
+      "family_history_id": "FH-CG-0236-03",
+      "relative": "mother",
+      "condition": "kidney disease",
+      "status": "absent",
+      "notes": "unknown in intake"
+    },
+    {
+      "patient_id": "CG-0236",
+      "family_history_id": "FH-CG-0236-04",
+      "relative": "grandparent",
+      "condition": "autoimmune disease",
+      "status": "absent",
+      "notes": "self-reported"
+    }
+  ],
+  "medical_history": [
+    {
+      "patient_id": "CG-0236",
+      "condition_name": "diabetes history",
+      "status": "not_reported",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0236",
+      "condition_name": "hypertension history",
+      "status": "unknown",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0236",
+      "condition_name": "kidney condition history",
+      "status": "not_reported",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0236",
+      "condition_name": "liver condition history",
+      "status": "not_reported",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0236",
+      "condition_name": "thyroid condition history",
+      "status": "unknown",
+      "source": "patient-reported",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0236",
+      "condition_name": "anemia history",
+      "status": "not_reported",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0236",
+      "condition_name": "autoimmune condition history",
+      "status": "unknown",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0236",
+      "condition_name": "allergies",
+      "status": "reported",
+      "source": "patient-reported",
+      "notes": "sulfa"
+    }
+  ],
+  "wearables": [
+    {
+      "patient_id": "CG-0236",
+      "encounter_year": "Year 1",
+      "resting_heart_rate": "78",
+      "hrv_ms": "83",
+      "sleep_hours": "6.9",
+      "steps": "8371",
+      "activity_minutes": "54",
+      "wearable_data_quality": "partial sync"
+    },
+    {
+      "patient_id": "CG-0236",
+      "encounter_year": "Year 2",
+      "resting_heart_rate": "80",
+      "hrv_ms": "78",
+      "sleep_hours": "7.8",
+      "steps": "7003",
+      "activity_minutes": "17",
+      "wearable_data_quality": "complete"
+    },
+    {
+      "patient_id": "CG-0236",
+      "encounter_year": "Year 3",
+      "resting_heart_rate": "80",
+      "hrv_ms": "76",
+      "sleep_hours": "7.1",
+      "steps": "4483",
+      "activity_minutes": "51",
+      "wearable_data_quality": "manual import"
+    }
+  ],
+  "record_summary": {
+    "num_encounters": 3,
+    "num_labs": 21,
+    "num_trends": 7,
+    "num_missing_context_flags": 1,
+    "num_symptoms": 3,
+    "num_medications": 2,
+    "num_vitals": 3,
+    "num_wearable_rows": 3
+  }
+}

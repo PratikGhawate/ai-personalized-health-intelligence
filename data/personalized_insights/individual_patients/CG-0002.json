@@ -1,0 +1,236 @@
+{
+  "patient_id": "CG-0002",
+  "scenario_type": "metabolic_risk",
+  "health_summary": "The available record contains 6 laboratory measurements across 2 laboratory types. The record also includes vital signs, medication information, reported symptoms, lifestyle context, wearable information. 2 longitudinal trend results are available. 1 missing-context items were identified.",
+  "key_insights": [
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "A1c trend",
+      "summary": "A1c appears relatively stable across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 4.9 % on 2025-03-16 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": false
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "Fasting glucose trend",
+      "summary": "Fasting glucose appears to decrease across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 90.0 mg/dL on 2025-03-17 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "important_missing_context",
+      "title": "Missing Family History Diabetes",
+      "summary": "Relevant family history may help a clinician understand inherited or shared risk context.",
+      "evidence": "Family history helps interpret inherited metabolic risk.",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "symptom_context",
+      "title": "Reported symptoms",
+      "summary": "The available record includes: none reported, increased thirst. These should be interpreted with timing, severity, medications, and other clinical information.",
+      "evidence": "2 unique symptom(s) recorded",
+      "confidence": "medium",
+      "requires_clinician_review": true
+    }
+  ],
+  "trend_explanations": [
+    {
+      "lab_name": "A1c",
+      "normalized_lab_name": "a1c",
+      "trend": "stable",
+      "summary": "A1c appears relatively stable across the available measurements.",
+      "what_it_means": "A1c summarizes average blood-glucose exposure over the preceding few months.",
+      "evidence": "3 available measurement(s); latest available value: 4.9 % on 2025-03-16 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "4.9 %",
+      "latest_date": "2025-03-16 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": false,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "Fasting glucose",
+      "normalized_lab_name": "fasting_glucose",
+      "trend": "decreasing",
+      "summary": "Fasting glucose appears to decrease across the available measurements.",
+      "what_it_means": "Fasting glucose measures blood glucose after a period without food.",
+      "evidence": "3 available measurement(s); latest available value: 90.0 mg/dL on 2025-03-17 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "90.0 mg/dL",
+      "latest_date": "2025-03-17 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    }
+  ],
+  "missing_context": [
+    {
+      "field": "family_history_diabetes",
+      "display_name": "Family History Diabetes",
+      "priority": "high",
+      "reason": "Family history helps interpret inherited metabolic risk.",
+      "why_it_matters": "Relevant family history may help a clinician understand inherited or shared risk context.",
+      "suggested_action": "Add or confirm family history diabetes if it is available. A healthcare professional can help determine whether it is relevant."
+    }
+  ],
+  "personalized_recommendations": [
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm family history diabetes if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Relevant family history may help a clinician understand inherited or shared risk context.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:family_history_diabetes"
+    },
+    {
+      "category": "care_navigation",
+      "recommendation": "Consider reviewing the observed changes in Fasting glucose with a qualified healthcare professional, particularly if the pattern continues or is accompanied by symptoms.",
+      "rationale": "Changing laboratory patterns may require medical history, physical findings, medications, and other clinical context.",
+      "priority": "medium",
+      "risk_level": "moderate",
+      "requires_clinician_review": true,
+      "source": "changing_longitudinal_trends"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Fasting glucose results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:fasting_glucose"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated A1c results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:a1c"
+    }
+  ],
+  "monitoring_suggestions": [
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Fasting glucose results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:fasting_glucose"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated A1c results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:a1c"
+    }
+  ],
+  "information_gathering": [
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm family history diabetes if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Relevant family history may help a clinician understand inherited or shared risk context.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:family_history_diabetes"
+    }
+  ],
+  "care_navigation": [
+    {
+      "category": "care_navigation",
+      "recommendation": "Consider reviewing the observed changes in Fasting glucose with a qualified healthcare professional, particularly if the pattern continues or is accompanied by symptoms.",
+      "rationale": "Changing laboratory patterns may require medical history, physical findings, medications, and other clinical context.",
+      "priority": "medium",
+      "risk_level": "moderate",
+      "requires_clinician_review": true,
+      "source": "changing_longitudinal_trends"
+    }
+  ],
+  "record_quality_recommendations": [],
+  "clinician_review_items": [
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review Fasting glucose trend",
+      "detail": "Fasting glucose appears to decrease across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 90.0 mg/dL on 2025-03-17 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "missing_context",
+      "title": "Clarify Family History Diabetes",
+      "detail": "Relevant family history may help a clinician understand inherited or shared risk context.",
+      "evidence": "Family history helps interpret inherited metabolic risk.",
+      "priority": "high"
+    }
+  ],
+  "doctor_questions": [
+    "Can we review the change in my Fasting glucose across the available measurements?",
+    "Would adding family history diabetes help interpret the available information?",
+    "Could medication timing, dosage, or recent medication changes provide context for these laboratory patterns?",
+    "Could the timing of my reported symptoms be related to any laboratory, medication, lifestyle, or medical-history changes?",
+    "What additional information would be most useful before drawing conclusions from these records?"
+  ],
+  "confidence": {
+    "overall": "high",
+    "category_coverage": 1.0,
+    "available_data_categories": [
+      "labs",
+      "vitals",
+      "symptoms",
+      "medications",
+      "lifestyle",
+      "family_history",
+      "medical_history",
+      "wearables"
+    ],
+    "missing_data_categories": [],
+    "high_confidence_trends": 2,
+    "medium_confidence_trends": 0
+  },
+  "graph_evidence": {
+    "available": true,
+    "edge_count": 42,
+    "relationship_counts": {
+      "has_lifestyle_context": 10,
+      "has_wearable_signal": 10,
+      "has_medical_history": 8,
+      "has_lab": 2,
+      "has_trend": 2,
+      "has_detected_trend": 2,
+      "has_symptom": 2,
+      "has_vital": 2,
+      "has_scenario": 1,
+      "missing_context": 1,
+      "informs_question": 1,
+      "has_medication": 1
+    },
+    "evidence_examples": [
+      "A1c: 5.0 %",
+      "Fasting glucose: 104.0 mg/dL",
+      "A1c trend detected as stable",
+      "Fasting glucose trend detected as decreasing",
+      "Family history helps interpret inherited metabolic risk.",
+      "Missing context may require clinician discussion: family_history_diabetes",
+      "Symptom reported: none reported",
+      "Symptom reported: increased thirst",
+      "Medication listed: lisinopril",
+      "Blood pressure: 144/81"
+    ]
+  },
+  "safety_notice": "This output organizes and explains the available records. It does not provide a diagnosis, prescribe treatment, or replace review by a qualified healthcare professional.",
+  "safety_review": {
+    "status": "ready_for_safety_review",
+    "violations": [],
+    "review_note": "A separate recommendation safety agent should review all user-facing output before release."
+  }
+}

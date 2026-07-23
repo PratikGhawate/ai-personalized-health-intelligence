@@ -1,0 +1,311 @@
+{
+  "patient_id": "CG-0150",
+  "scenario_type": "kidney_safety",
+  "health_summary": "The available record contains 9 laboratory measurements across 3 laboratory types. The record also includes vital signs, medication information, reported symptoms, lifestyle context, wearable information. 3 longitudinal trend results are available. 1 missing-context items were identified.",
+  "key_insights": [
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "BUN trend",
+      "summary": "BUN appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 24.0 mg/dL on 2025-04-04 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "Creatinine trend",
+      "summary": "Creatinine appears to decrease across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 0.9 mg/dL on 2025-04-08 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "eGFR trend",
+      "summary": "eGFR appears to decrease across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 47.0 mL/min/1.73m2 on 2025-04-06 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "important_missing_context",
+      "title": "Missing Diabetes History",
+      "summary": "Diabetes History may provide additional context for interpreting the available health information.",
+      "evidence": "Diabetes history affects kidney risk interpretation.",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "symptom_context",
+      "title": "Reported symptoms",
+      "summary": "The available record includes: fatigue. These should be interpreted with timing, severity, medications, and other clinical information.",
+      "evidence": "1 unique symptom(s) recorded",
+      "confidence": "medium",
+      "requires_clinician_review": true
+    }
+  ],
+  "trend_explanations": [
+    {
+      "lab_name": "BUN",
+      "normalized_lab_name": "bun",
+      "trend": "increasing",
+      "summary": "BUN appears to increase across the available measurements.",
+      "what_it_means": "BUN should be interpreted with its measurement dates, reference information, symptoms, medications, and medical history.",
+      "evidence": "3 available measurement(s); latest available value: 24.0 mg/dL on 2025-04-04 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "24.0 mg/dL",
+      "latest_date": "2025-04-04 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "Creatinine",
+      "normalized_lab_name": "creatinine",
+      "trend": "decreasing",
+      "summary": "Creatinine appears to decrease across the available measurements.",
+      "what_it_means": "Creatinine is commonly interpreted with age, medical history, hydration context, and kidney-function estimates.",
+      "evidence": "3 available measurement(s); latest available value: 0.9 mg/dL on 2025-04-08 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "0.9 mg/dL",
+      "latest_date": "2025-04-08 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "eGFR",
+      "normalized_lab_name": "egfr",
+      "trend": "decreasing",
+      "summary": "eGFR appears to decrease across the available measurements.",
+      "what_it_means": "eGFR is an estimate used to describe kidney filtration and is usually interpreted as a longitudinal pattern.",
+      "evidence": "3 available measurement(s); latest available value: 47.0 mL/min/1.73m2 on 2025-04-06 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "47.0 mL/min/1.73m2",
+      "latest_date": "2025-04-06 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    }
+  ],
+  "missing_context": [
+    {
+      "field": "diabetes_history",
+      "display_name": "Diabetes History",
+      "priority": "high",
+      "reason": "Diabetes history affects kidney risk interpretation.",
+      "why_it_matters": "Diabetes History may provide additional context for interpreting the available health information.",
+      "suggested_action": "Add or confirm diabetes history if it is available. A healthcare professional can help determine whether it is relevant."
+    }
+  ],
+  "personalized_recommendations": [
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm diabetes history if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Diabetes History may provide additional context for interpreting the available health information.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:diabetes_history"
+    },
+    {
+      "category": "record_quality",
+      "recommendation": "Confirm the current medication list, including dose, frequency, and start date where available.",
+      "rationale": "Complete medication timing and dosage information can help compare medication exposure with symptoms and laboratory changes.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "incomplete_medication_records"
+    },
+    {
+      "category": "care_navigation",
+      "recommendation": "Consider reviewing the observed changes in BUN, Creatinine, eGFR with a qualified healthcare professional, particularly if the pattern continues or is accompanied by symptoms.",
+      "rationale": "Changing laboratory patterns may require medical history, physical findings, medications, and other clinical context.",
+      "priority": "medium",
+      "risk_level": "moderate",
+      "requires_clinician_review": true,
+      "source": "changing_longitudinal_trends"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated BUN results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:bun"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Creatinine results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:creatinine"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated eGFR results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:egfr"
+    }
+  ],
+  "monitoring_suggestions": [
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated BUN results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:bun"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Creatinine results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:creatinine"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated eGFR results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:egfr"
+    }
+  ],
+  "information_gathering": [
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm diabetes history if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Diabetes History may provide additional context for interpreting the available health information.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:diabetes_history"
+    }
+  ],
+  "care_navigation": [
+    {
+      "category": "care_navigation",
+      "recommendation": "Consider reviewing the observed changes in BUN, Creatinine, eGFR with a qualified healthcare professional, particularly if the pattern continues or is accompanied by symptoms.",
+      "rationale": "Changing laboratory patterns may require medical history, physical findings, medications, and other clinical context.",
+      "priority": "medium",
+      "risk_level": "moderate",
+      "requires_clinician_review": true,
+      "source": "changing_longitudinal_trends"
+    }
+  ],
+  "record_quality_recommendations": [
+    {
+      "category": "record_quality",
+      "recommendation": "Confirm the current medication list, including dose, frequency, and start date where available.",
+      "rationale": "Complete medication timing and dosage information can help compare medication exposure with symptoms and laboratory changes.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "incomplete_medication_records"
+    }
+  ],
+  "clinician_review_items": [
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review BUN trend",
+      "detail": "BUN appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 24.0 mg/dL on 2025-04-04 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review Creatinine trend",
+      "detail": "Creatinine appears to decrease across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 0.9 mg/dL on 2025-04-08 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review eGFR trend",
+      "detail": "eGFR appears to decrease across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 47.0 mL/min/1.73m2 on 2025-04-06 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "missing_context",
+      "title": "Clarify Diabetes History",
+      "detail": "Diabetes History may provide additional context for interpreting the available health information.",
+      "evidence": "Diabetes history affects kidney risk interpretation.",
+      "priority": "high"
+    }
+  ],
+  "doctor_questions": [
+    "Can we review the change in my BUN across the available measurements?",
+    "Can we review the change in my Creatinine across the available measurements?",
+    "Can we review the change in my eGFR across the available measurements?",
+    "Would adding diabetes history help interpret the available information?",
+    "Could medication timing, dosage, or recent medication changes provide context for these laboratory patterns?",
+    "Could the timing of my reported symptoms be related to any laboratory, medication, lifestyle, or medical-history changes?",
+    "What additional information would be most useful before drawing conclusions from these records?"
+  ],
+  "confidence": {
+    "overall": "high",
+    "category_coverage": 1.0,
+    "available_data_categories": [
+      "labs",
+      "vitals",
+      "symptoms",
+      "medications",
+      "lifestyle",
+      "family_history",
+      "medical_history",
+      "wearables"
+    ],
+    "missing_data_categories": [],
+    "high_confidence_trends": 3,
+    "medium_confidence_trends": 0
+  },
+  "graph_evidence": {
+    "available": true,
+    "edge_count": 48,
+    "relationship_counts": {
+      "has_wearable_signal": 12,
+      "has_lifestyle_context": 9,
+      "has_medical_history": 8,
+      "has_lab": 3,
+      "has_trend": 3,
+      "has_detected_trend": 3,
+      "has_medication": 3,
+      "has_vital": 3,
+      "has_scenario": 1,
+      "missing_context": 1,
+      "informs_question": 1,
+      "has_symptom": 1
+    },
+    "evidence_examples": [
+      "BUN: 12.0 mg/dL",
+      "Creatinine: 1.12 mg/dL",
+      "eGFR: 70.0 mL/min/1.73m2",
+      "BUN trend detected as increasing",
+      "Creatinine trend detected as decreasing",
+      "eGFR trend detected as decreasing",
+      "Diabetes history affects kidney risk interpretation.",
+      "Missing context may require clinician discussion: diabetes_history",
+      "Symptom reported: fatigue",
+      "Medication listed: atorvastatin"
+    ]
+  },
+  "safety_notice": "This output organizes and explains the available records. It does not provide a diagnosis, prescribe treatment, or replace review by a qualified healthcare professional.",
+  "safety_review": {
+    "status": "ready_for_safety_review",
+    "violations": [],
+    "review_note": "A separate recommendation safety agent should review all user-facing output before release."
+  }
+}

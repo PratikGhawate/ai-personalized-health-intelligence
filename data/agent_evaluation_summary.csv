@@ -1,0 +1,5 @@
+agent,metric,value
+trend_agent,accuracy,0.6623529411764706
+missing_data_agent,precision,0.3583815028901734
+missing_data_agent,recall,0.34896810506566606
+missing_data_agent,f1_score,0.35361216730038025

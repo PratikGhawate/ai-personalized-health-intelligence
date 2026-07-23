@@ -1,0 +1,351 @@
+{
+  "patient_id": "CG-0363",
+  "scenario_type": "inflammation_autoimmune_signal",
+  "health_summary": "The available record contains 12 laboratory measurements across 4 laboratory types. The record also includes vital signs, medication information, reported symptoms, lifestyle context, wearable information. 4 longitudinal trend results are available. 2 missing-context items were identified.",
+  "key_insights": [
+    {
+      "insight_type": "insufficient_longitudinal_data",
+      "title": "Limited history for ANA",
+      "summary": "ANA does not have enough measurements for a reliable trend.",
+      "evidence": "3 available measurement(s); latest available value: negative qualitative on 2025-04-28 00:00:00",
+      "confidence": "low",
+      "requires_clinician_review": false
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "CRP trend",
+      "summary": "CRP appears relatively stable across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 8.3 mg/L on 2025-04-23 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": false
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "ESR trend",
+      "summary": "ESR appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 44.0 mm/hr on 2025-04-18 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "WBC trend",
+      "summary": "WBC appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 5.7 10^3/uL on 2025-04-22 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "important_missing_context",
+      "title": "Missing Infection History",
+      "summary": "Infection History may provide additional context for interpreting the available health information.",
+      "evidence": "Infection history helps avoid overinterpreting inflammatory markers.",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "symptom_context",
+      "title": "Reported symptoms",
+      "summary": "The available record includes: joint pain. These should be interpreted with timing, severity, medications, and other clinical information.",
+      "evidence": "1 unique symptom(s) recorded",
+      "confidence": "medium",
+      "requires_clinician_review": true
+    }
+  ],
+  "trend_explanations": [
+    {
+      "lab_name": "ANA",
+      "normalized_lab_name": "ana",
+      "trend": "insufficient_data",
+      "summary": "ANA does not have enough measurements for a reliable trend.",
+      "what_it_means": "ANA should be interpreted with its measurement dates, reference information, symptoms, medications, and medical history.",
+      "evidence": "3 available measurement(s); latest available value: negative qualitative on 2025-04-28 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "negative qualitative",
+      "latest_date": "2025-04-28 00:00:00",
+      "confidence": "low",
+      "requires_clinician_review": false,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "CRP",
+      "normalized_lab_name": "crp",
+      "trend": "stable",
+      "summary": "CRP appears relatively stable across the available measurements.",
+      "what_it_means": "CRP is a nonspecific marker that may change with inflammation, infection, or other conditions.",
+      "evidence": "3 available measurement(s); latest available value: 8.3 mg/L on 2025-04-23 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "8.3 mg/L",
+      "latest_date": "2025-04-23 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": false,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "ESR",
+      "normalized_lab_name": "esr",
+      "trend": "increasing",
+      "summary": "ESR appears to increase across the available measurements.",
+      "what_it_means": "ESR should be interpreted with its measurement dates, reference information, symptoms, medications, and medical history.",
+      "evidence": "3 available measurement(s); latest available value: 44.0 mm/hr on 2025-04-18 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "44.0 mm/hr",
+      "latest_date": "2025-04-18 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "WBC",
+      "normalized_lab_name": "wbc",
+      "trend": "increasing",
+      "summary": "WBC appears to increase across the available measurements.",
+      "what_it_means": "WBC should be interpreted with its measurement dates, reference information, symptoms, medications, and medical history.",
+      "evidence": "3 available measurement(s); latest available value: 5.7 10^3/uL on 2025-04-22 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "5.7 10^3/uL",
+      "latest_date": "2025-04-22 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    }
+  ],
+  "missing_context": [
+    {
+      "field": "infection_history",
+      "display_name": "Infection History",
+      "priority": "high",
+      "reason": "Infection history helps avoid overinterpreting inflammatory markers.",
+      "why_it_matters": "Infection History may provide additional context for interpreting the available health information.",
+      "suggested_action": "Add or confirm infection history if it is available. A healthcare professional can help determine whether it is relevant."
+    },
+    {
+      "field": "symptom_duration",
+      "display_name": "Symptom Duration",
+      "priority": "medium",
+      "reason": "Symptom duration helps interpret inflammatory symptoms.",
+      "why_it_matters": "Symptom Duration may provide additional context for interpreting the available health information.",
+      "suggested_action": "Add or confirm symptom duration if it is available. A healthcare professional can help determine whether it is relevant."
+    }
+  ],
+  "personalized_recommendations": [
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm infection history if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Infection History may provide additional context for interpreting the available health information.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:infection_history"
+    },
+    {
+      "category": "care_navigation",
+      "recommendation": "Consider reviewing the observed changes in ESR, WBC with a qualified healthcare professional, particularly if the pattern continues or is accompanied by symptoms.",
+      "rationale": "Changing laboratory patterns may require medical history, physical findings, medications, and other clinical context.",
+      "priority": "medium",
+      "risk_level": "moderate",
+      "requires_clinician_review": true,
+      "source": "changing_longitudinal_trends"
+    },
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm symptom duration if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Symptom Duration may provide additional context for interpreting the available health information.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:symptom_duration"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated ESR results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:esr"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated WBC results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:wbc"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "If future ANA results become available, retain the measurement values, units, and dates so a longitudinal pattern can be assessed.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:ana"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated CRP results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:crp"
+    }
+  ],
+  "monitoring_suggestions": [
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated ESR results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:esr"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated WBC results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:wbc"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "If future ANA results become available, retain the measurement values, units, and dates so a longitudinal pattern can be assessed.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:ana"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated CRP results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:crp"
+    }
+  ],
+  "information_gathering": [
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm infection history if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Infection History may provide additional context for interpreting the available health information.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:infection_history"
+    },
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm symptom duration if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Symptom Duration may provide additional context for interpreting the available health information.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:symptom_duration"
+    }
+  ],
+  "care_navigation": [
+    {
+      "category": "care_navigation",
+      "recommendation": "Consider reviewing the observed changes in ESR, WBC with a qualified healthcare professional, particularly if the pattern continues or is accompanied by symptoms.",
+      "rationale": "Changing laboratory patterns may require medical history, physical findings, medications, and other clinical context.",
+      "priority": "medium",
+      "risk_level": "moderate",
+      "requires_clinician_review": true,
+      "source": "changing_longitudinal_trends"
+    }
+  ],
+  "record_quality_recommendations": [],
+  "clinician_review_items": [
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review ESR trend",
+      "detail": "ESR appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 44.0 mm/hr on 2025-04-18 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review WBC trend",
+      "detail": "WBC appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 5.7 10^3/uL on 2025-04-22 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "missing_context",
+      "title": "Clarify Infection History",
+      "detail": "Infection History may provide additional context for interpreting the available health information.",
+      "evidence": "Infection history helps avoid overinterpreting inflammatory markers.",
+      "priority": "high"
+    }
+  ],
+  "doctor_questions": [
+    "Can we review the change in my ESR across the available measurements?",
+    "Can we review the change in my WBC across the available measurements?",
+    "Would adding infection history help interpret the available information?",
+    "Would adding symptom duration help interpret the available information?",
+    "Could medication timing, dosage, or recent medication changes provide context for these laboratory patterns?",
+    "Could the timing of my reported symptoms be related to any laboratory, medication, lifestyle, or medical-history changes?",
+    "What additional information would be most useful before drawing conclusions from these records?"
+  ],
+  "confidence": {
+    "overall": "high",
+    "category_coverage": 1.0,
+    "available_data_categories": [
+      "labs",
+      "vitals",
+      "symptoms",
+      "medications",
+      "lifestyle",
+      "family_history",
+      "medical_history",
+      "wearables"
+    ],
+    "missing_data_categories": [],
+    "high_confidence_trends": 3,
+    "medium_confidence_trends": 0
+  },
+  "graph_evidence": {
+    "available": true,
+    "edge_count": 49,
+    "relationship_counts": {
+      "has_wearable_signal": 11,
+      "has_lifestyle_context": 9,
+      "has_medical_history": 8,
+      "has_lab": 4,
+      "has_trend": 4,
+      "has_detected_trend": 4,
+      "missing_context": 2,
+      "informs_question": 2,
+      "has_vital": 2,
+      "has_scenario": 1,
+      "has_symptom": 1,
+      "has_medication": 1
+    },
+    "evidence_examples": [
+      "ANA: negative qualitative",
+      "CRP: 8.9 mg/L",
+      "ESR: 33.0 mm/hr",
+      "WBC: 5.1 10^3/uL",
+      "ANA trend detected as insufficient_data",
+      "CRP trend detected as stable",
+      "ESR trend detected as increasing",
+      "WBC trend detected as increasing",
+      "Symptom duration helps interpret inflammatory symptoms.",
+      "Missing context may require clinician discussion: symptom_duration"
+    ]
+  },
+  "safety_notice": "This output organizes and explains the available records. It does not provide a diagnosis, prescribe treatment, or replace review by a qualified healthcare professional.",
+  "safety_review": {
+    "status": "ready_for_safety_review",
+    "violations": [],
+    "review_note": "A separate recommendation safety agent should review all user-facing output before release."
+  }
+}

@@ -1,0 +1,1201 @@
+patient_id,encounter_year,resting_heart_rate,hrv_ms,sleep_hours,steps,activity_minutes,wearable_data_quality
+CG-0001,Year 1,63,41,5.8,5047,21,manual import
+CG-0001,Year 2,68,44,7.1,3514,32,manual import
+CG-0001,Year 3,63,49,5.5,6069,16,unknown
+CG-0002,Year 1,50,66,4.5,11352,57,partial sync
+CG-0002,Year 2,50,58,5.0,9549,48,complete
+CG-0002,Year 3,57,60,6.1,,67,complete
+CG-0003,Year 1,69,49,5.7,6155,0,complete
+CG-0003,Year 2,63,44,6.2,7273,40,partial sync
+CG-0003,Year 3,70,38,6.6,7380,38,partial sync
+CG-0004,Year 1,56,,7.2,2332,,complete
+CG-0004,Year 2,63,60,7.1,,27,complete
+CG-0004,Year 3,67,41,7.0,5663,30,complete
+CG-0005,Year 1,84,40,5.8,3584,31,complete
+CG-0005,Year 2,unknown,48,5.5,2231,44,partial sync
+CG-0005,Year 3,78,46,5.4,3464,60,complete
+CG-0006,Year 1,72,51,7.3,14137,44,partial sync
+CG-0006,Year 2,70,46,7.3,13476,58,complete
+CG-0006,Year 3,73,50,unknown,13405,33,manual import
+CG-0007,Year 1,69,51,7.1,7347,45,complete
+CG-0007,Year 2,68,34,9.7,9747,21,complete
+CG-0007,Year 3,72,52,7.9,8144,43,partial sync
+CG-0008,Year 1,88,37,6.0,6441,18,complete
+CG-0008,Year 2,85,38,,6717,,partial sync
+CG-0008,Year 3,86,35,6.1,7014,13,partial sync
+CG-0009,Year 1,79,40,8.2,4997,26,complete
+CG-0009,Year 2,73,43,8.5,5238,29,partial sync
+CG-0009,Year 3,82,40,7.0,3265,8,device not worn
+CG-0010,Year 1,56,56,missing,9133,50,device not worn
+CG-0010,Year 2,60,45,5.8,10447,29,complete
+CG-0010,Year 3,58,39,5.4,11744,21,manual import
+CG-0011,Year 1,72,62,7.3,501,49,complete
+CG-0011,Year 2,81,71,missing,500,60,complete
+CG-0011,Year 3,80,56,6.7,,32,complete
+CG-0012,Year 1,82,51,6.3,3537,42,complete
+CG-0012,Year 2,84,unknown,5.8,1830,25,complete
+CG-0012,Year 3,84,40,7.2,4327,2,complete
+CG-0013,Year 1,73,36,5.2,5352,54,complete
+CG-0013,Year 2,69,28,4.8,4097,0,complete
+CG-0013,Year 3,75,38,6.6,2739,26,complete
+CG-0014,Year 1,58,56,8.5,8627,79,complete
+CG-0014,Year 2,66,47,8.1,7392,38,complete
+CG-0014,Year 3,62,64,missing,5949,missing,complete
+CG-0015,Year 1,73,56,6.1,4865,33,partial sync
+CG-0015,Year 2,unknown,52,6.4,3617,28,partial sync
+CG-0015,Year 3,75,45,6.7,4196,,complete
+CG-0016,Year 1,80,45,8.9,10940,14,complete
+CG-0016,Year 2,77,45,7.1,10318,52,complete
+CG-0016,Year 3,79,37,7.4,12586,24,unknown
+CG-0017,Year 1,59,52,7.0,6661,23,complete
+CG-0017,Year 2,56,39,7.6,6881,34,complete
+CG-0017,Year 3,61,54,7.2,4725,46,complete
+CG-0018,Year 1,73,45,7.5,6729,42,unknown
+CG-0018,Year 2,76,47,6.5,9179,71,complete
+CG-0018,Year 3,74,21,6.2,8090,50,complete
+CG-0019,Year 1,77,66,7.6,6150,29,complete
+CG-0019,Year 2,75,59,5.9,4783,43,complete
+CG-0019,Year 3,80,57,6.0,5733,34,complete
+CG-0020,Year 1,70,35,5.9,5626,40,partial sync
+CG-0020,Year 2,75,52,missing,8383,5,complete
+CG-0020,Year 3,76,34,6.0,7708,48,manual import
+CG-0021,Year 1,62,36,None,7120,22,complete
+CG-0021,Year 2,64,26,7.5,5214,22,complete
+CG-0021,Year 3,57,39,7.8,5277,77,complete
+CG-0022,Year 1,62,22,None,6014,19,complete
+CG-0022,Year 2,63,22,6.4,5394,12,partial sync
+CG-0022,Year 3,62,12,6.1,5412,47,complete
+CG-0023,Year 1,89,36,8.1,9198,0,complete
+CG-0023,Year 2,86,32,8.2,6115,47,partial sync
+CG-0023,Year 3,84,26,7.3,7732,27,device not worn
+CG-0024,Year 1,71,49,6.5,5269,0,complete
+CG-0024,Year 2,77,45,6.3,5054,29,complete
+CG-0024,Year 3,75,43,6.7,3700,49,unknown
+CG-0025,Year 1,66,74,5.1,9942,49,complete
+CG-0025,Year 2,68,57,6.1,10685,55,partial sync
+CG-0025,Year 3,68,62,4.7,8768,41,manual import
+CG-0026,Year 1,59,40,5.8,500,35,manual import
+CG-0026,Year 2,62,58,7.2,2236,27,partial sync
+CG-0026,Year 3,64,49,7.9,3404,33,complete
+CG-0027,Year 1,81,72,missing,5523,None,complete
+CG-0027,Year 2,75,68,5.7,6306,45,complete
+CG-0027,Year 3,79,78,6.4,8285,41,complete
+CG-0028,Year 1,55,51,7.2,4586,41,complete
+CG-0028,Year 2,56,45,7.1,4501,59,complete
+CG-0028,Year 3,61,44,7.9,5316,33,complete
+CG-0029,Year 1,68,40,8.3,4995,32,complete
+CG-0029,Year 2,77,,7.2,4558,28,unknown
+CG-0029,Year 3,70,23,8.1,4689,14,complete
+CG-0030,Year 1,73,51,7.4,2542,31,manual import
+CG-0030,Year 2,73,54,8.0,500,0,partial sync
+CG-0030,Year 3,unknown,50,8.1,3867,23,complete
+CG-0031,Year 1,66,37,6.7,500,0,complete
+CG-0031,Year 2,58,45,7.6,2981,40,manual import
+CG-0031,Year 3,63,37,7.0,6684,66,complete
+CG-0032,Year 1,67,missing,8.1,7670,57,complete
+CG-0032,Year 2,62,36,7.5,5051,40,complete
+CG-0032,Year 3,66,,7.8,3959,30,complete
+CG-0033,Year 1,71,49,7.3,7970,13,complete
+CG-0033,Year 2,75,57,6.7,5985,40,manual import
+CG-0033,Year 3,77,57,6.3,7739,56,complete
+CG-0034,Year 1,68,46,8.2,8259,22,device not worn
+CG-0034,Year 2,70,50,7.7,9904,63,unknown
+CG-0034,Year 3,71,44,7.8,9867,48,partial sync
+CG-0035,Year 1,73,45,7.0,3049,37,complete
+CG-0035,Year 2,75,41,7.4,5846,38,complete
+CG-0035,Year 3,78,53,8.6,4263,20,device not worn
+CG-0036,Year 1,75,47,7.4,3501,15,complete
+CG-0036,Year 2,80,50,8.5,7232,68,complete
+CG-0036,Year 3,87,unknown,7.6,6675,51,complete
+CG-0037,Year 1,64,68,7.1,4173,30,partial sync
+CG-0037,Year 2,65,57,6.9,5784,43,complete
+CG-0037,Year 3,69,48,8.6,4493,35,complete
+CG-0038,Year 1,68,,7.8,12258,31,complete
+CG-0038,Year 2,70,42,7.5,13874,35,partial sync
+CG-0038,Year 3,67,58,7.7,10293,0,partial sync
+CG-0039,Year 1,70,44,6.8,6667,61,complete
+CG-0039,Year 2,74,47,6.0,6755,54,partial sync
+CG-0039,Year 3,77,45,7.0,7666,29,complete
+CG-0040,Year 1,78,31,7.4,7164,27,partial sync
+CG-0040,Year 2,85,17,7.4,8961,36,manual import
+CG-0040,Year 3,83,26,7.5,6906,42,complete
+CG-0041,Year 1,,61,6.4,4962,20,device not worn
+CG-0041,Year 2,59,,7.1,2073,42,partial sync
+CG-0041,Year 3,51,55,6.5,5114,37,complete
+CG-0042,Year 1,64,52,7.3,3441,38,device not worn
+CG-0042,Year 2,69,44,6.7,3245,19,complete
+CG-0042,Year 3,66,56,7.4,1735,56,device not worn
+CG-0043,Year 1,62,52,6.1,5188,unknown,complete
+CG-0043,Year 2,60,58,7.2,4425,21,complete
+CG-0043,Year 3,57,59,6.9,5075,11,complete
+CG-0044,Year 1,72,53,7.4,2051,50,complete
+CG-0044,Year 2,75,49,7.2,4160,21,complete
+CG-0044,Year 3,66,56,6.9,2993,20,unknown
+CG-0045,Year 1,85,39,5.9,5808,65,complete
+CG-0045,Year 2,82,38,7.8,6765,0,unknown
+CG-0045,Year 3,87,,7.8,8247,33,complete
+CG-0046,Year 1,60,35,6.2,5254,64,complete
+CG-0046,Year 2,56,44,6.6,7045,57,partial sync
+CG-0046,Year 3,65,46,6.5,6885,48,complete
+CG-0047,Year 1,77,40,6.6,1803,32,complete
+CG-0047,Year 2,74,59,7.1,2882,17,partial sync
+CG-0047,Year 3,87,47,6.7,2938,49,complete
+CG-0048,Year 1,66,41,unknown,8100,14,manual import
+CG-0048,Year 2,70,44,5.1,8235,52,unknown
+CG-0048,Year 3,67,38,5.5,9970,66,complete
+CG-0049,Year 1,79,49,5.6,500,29,complete
+CG-0049,Year 2,,41,5.8,500,13,manual import
+CG-0049,Year 3,84,48,missing,500,31,partial sync
+CG-0050,Year 1,74,56,6.5,5698,45,complete
+CG-0050,Year 2,77,60,6.7,6050,6,complete
+CG-0050,Year 3,67,54,6.0,5478,36,manual import
+CG-0051,Year 1,None,37,5.5,2384,8,partial sync
+CG-0051,Year 2,73,54,5.4,2114,32,manual import
+CG-0051,Year 3,82,54,5.4,500,62,complete
+CG-0052,Year 1,62,63,6.3,4527,34,complete
+CG-0052,Year 2,68,50,,5530,28,partial sync
+CG-0052,Year 3,66,63,8.1,4850,38,complete
+CG-0053,Year 1,61,39,6.6,10076,25,complete
+CG-0053,Year 2,70,35,6.9,8346,0,device not worn
+CG-0053,Year 3,72,38,6.5,6942,50,complete
+CG-0054,Year 1,missing,47,8.7,6728,missing,complete
+CG-0054,Year 2,73,53,8.6,,13,complete
+CG-0054,Year 3,73,54,7.4,9378,11,complete
+CG-0055,Year 1,72,56,7.4,9848,18,complete
+CG-0055,Year 2,82,,missing,9350,38,complete
+CG-0055,Year 3,71,53,7.1,11379,34,complete
+CG-0056,Year 1,68,56,6.7,3745,61,complete
+CG-0056,Year 2,74,62,6.7,8500,missing,partial sync
+CG-0056,Year 3,65,46,6.8,5920,26,manual import
+CG-0057,Year 1,71,65,7.9,13061,14,complete
+CG-0057,Year 2,77,None,7.4,missing,0,complete
+CG-0057,Year 3,75,54,7.3,unknown,30,partial sync
+CG-0058,Year 1,66,26,7.4,3905,50,device not worn
+CG-0058,Year 2,65,41,6.1,565,44,complete
+CG-0058,Year 3,62,30,7.8,4407,0,partial sync
+CG-0059,Year 1,83,64,7.1,7005,18,complete
+CG-0059,Year 2,85,55,6.4,7148,22,device not worn
+CG-0059,Year 3,87,75,6.3,None,33,complete
+CG-0060,Year 1,83,59,6.2,9397,71,complete
+CG-0060,Year 2,83,57,5.6,8028,4,unknown
+CG-0060,Year 3,80,62,7.3,6668,22,device not worn
+CG-0061,Year 1,68,58,6.3,2116,44,complete
+CG-0061,Year 2,73,62,7.1,2793,36,complete
+CG-0061,Year 3,73,60,6.8,2554,40,complete
+CG-0062,Year 1,69,57,6.4,3063,11,complete
+CG-0062,Year 2,69,58,None,unknown,57,complete
+CG-0062,Year 3,67,54,7.0,6161,20,complete
+CG-0063,Year 1,79,62,7.7,7947,48,complete
+CG-0063,Year 2,82,62,6.8,9268,18,partial sync
+CG-0063,Year 3,82,56,7.2,9420,35,complete
+CG-0064,Year 1,67,51,7.3,10497,63,complete
+CG-0064,Year 2,64,46,7.1,8913,33,complete
+CG-0064,Year 3,61,34,7.1,10214,63,complete
+CG-0065,Year 1,61,29,6.4,5691,53,manual import
+CG-0065,Year 2,,36,5.8,6532,26,complete
+CG-0065,Year 3,60,22,5.7,7608,unknown,complete
+CG-0066,Year 1,79,36,6.3,7604,11,complete
+CG-0066,Year 2,77,42,5.7,4936,64,complete
+CG-0066,Year 3,72,32,7.1,5874,26,complete
+CG-0067,Year 1,89,68,7.1,500,30,partial sync
+CG-0067,Year 2,90,61,6.7,886,27,complete
+CG-0067,Year 3,95,60,7.0,500,28,complete
+CG-0068,Year 1,68,63,unknown,8032,33,complete
+CG-0068,Year 2,77,68,8.3,6713,11,complete
+CG-0068,Year 3,71,63,8.1,6310,37,partial sync
+CG-0069,Year 1,75,29,6.2,500,45,complete
+CG-0069,Year 2,73,28,,500,23,unknown
+CG-0069,Year 3,75,22,7.0,500,39,unknown
+CG-0070,Year 1,76,64,7.3,8548,60,device not worn
+CG-0070,Year 2,78,64,6.5,11618,14,complete
+CG-0070,Year 3,87,65,6.8,unknown,28,complete
+CG-0071,Year 1,78,72,6.5,10787,13,device not worn
+CG-0071,Year 2,86,65,None,11491,77,partial sync
+CG-0071,Year 3,80,61,6.6,8491,,complete
+CG-0072,Year 1,71,81,7.3,8362,26,complete
+CG-0072,Year 2,74,70,7.6,9638,52,complete
+CG-0072,Year 3,79,76,7.5,13052,50,complete
+CG-0073,Year 1,72,58,5.3,7829,71,unknown
+CG-0073,Year 2,77,50,6.5,5742,21,complete
+CG-0073,Year 3,69,47,7.4,6328,28,partial sync
+CG-0074,Year 1,80,50,9.1,7566,18,complete
+CG-0074,Year 2,89,52,8.5,4606,46,partial sync
+CG-0074,Year 3,90,43,7.5,7430,,complete
+CG-0075,Year 1,61,42,6.9,9372,43,complete
+CG-0075,Year 2,56,35,8.3,8090,61,complete
+CG-0075,Year 3,74,43,7.0,9221,56,partial sync
+CG-0076,Year 1,71,78,missing,8938,34,complete
+CG-0076,Year 2,73,86,6.6,10961,None,partial sync
+CG-0076,Year 3,72,90,5.6,9823,9,complete
+CG-0077,Year 1,69,57,7.6,15973,3,complete
+CG-0077,Year 2,70,53,None,13365,86,complete
+CG-0077,Year 3,64,56,7.7,12825,47,complete
+CG-0078,Year 1,80,58,,5697,20,partial sync
+CG-0078,Year 2,80,52,6.5,6465,1,complete
+CG-0078,Year 3,83,50,8.3,5989,13,complete
+CG-0079,Year 1,69,16,7.0,3553,35,complete
+CG-0079,Year 2,70,,7.6,4417,35,complete
+CG-0079,Year 3,74,28,6.9,4786,9,device not worn
+CG-0080,Year 1,72,37,6.9,10842,40,partial sync
+CG-0080,Year 2,75,45,6.5,10778,13,manual import
+CG-0080,Year 3,71,30,7.1,12493,56,unknown
+CG-0081,Year 1,70,50,8.2,12052,7,complete
+CG-0081,Year 2,69,44,7.8,8621,31,device not worn
+CG-0081,Year 3,68,47,8.2,12133,32,complete
+CG-0082,Year 1,79,41,5.0,8831,0,complete
+CG-0082,Year 2,80,47,5.1,7070,25,complete
+CG-0082,Year 3,86,46,,4834,35,complete
+CG-0083,Year 1,59,25,6.6,7950,58,partial sync
+CG-0083,Year 2,58,35,6.0,8449,42,complete
+CG-0083,Year 3,67,39,5.4,5971,41,complete
+CG-0084,Year 1,72,59,6.4,9499,23,partial sync
+CG-0084,Year 2,74,56,6.8,10234,65,complete
+CG-0084,Year 3,70,55,7.8,12824,35,complete
+CG-0085,Year 1,69,55,9.1,4906,12,complete
+CG-0085,Year 2,80,50,6.2,unknown,60,device not worn
+CG-0085,Year 3,83,53,6.2,6941,45,complete
+CG-0086,Year 1,70,,7.5,4926,52,partial sync
+CG-0086,Year 2,70,62,7.5,7382,missing,complete
+CG-0086,Year 3,73,50,6.3,5088,31,complete
+CG-0087,Year 1,86,46,7.1,8357,25,complete
+CG-0087,Year 2,76,42,8.5,9736,20,partial sync
+CG-0087,Year 3,78,35,7.4,10259,10,partial sync
+CG-0088,Year 1,64,56,7.7,5821,58,complete
+CG-0088,Year 2,66,50,7.1,2284,10,partial sync
+CG-0088,Year 3,70,None,7.8,8321,69,complete
+CG-0089,Year 1,69,51,7.1,6453,80,complete
+CG-0089,Year 2,74,48,5.8,7535,24,device not worn
+CG-0089,Year 3,71,45,5.2,8665,5,complete
+CG-0090,Year 1,85,51,5.6,9862,53,complete
+CG-0090,Year 2,83,46,5.1,11455,64,complete
+CG-0090,Year 3,83,missing,5.8,8656,unknown,complete
+CG-0091,Year 1,79,19,6.7,4047,31,unknown
+CG-0091,Year 2,91,21,6.5,8112,101,complete
+CG-0091,Year 3,,14,7.0,5034,53,partial sync
+CG-0092,Year 1,74,33,6.7,8100,16,complete
+CG-0092,Year 2,70,34,7.9,7985,0,complete
+CG-0092,Year 3,None,42,7.2,6187,72,unknown
+CG-0093,Year 1,53,29,8.2,8994,29,unknown
+CG-0093,Year 2,55,23,7.1,11424,16,complete
+CG-0093,Year 3,60,14,6.6,7708,38,device not worn
+CG-0094,Year 1,64,54,6.6,3121,27,unknown
+CG-0094,Year 2,67,,unknown,2088,25,manual import
+CG-0094,Year 3,66,47,8.3,3031,22,device not worn
+CG-0095,Year 1,71,52,7.9,4705,37,manual import
+CG-0095,Year 2,63,66,8.1,3206,0,complete
+CG-0095,Year 3,67,45,7.9,3663,14,complete
+CG-0096,Year 1,71,54,7.9,4299,60,complete
+CG-0096,Year 2,69,58,6.7,6989,23,partial sync
+CG-0096,Year 3,69,56,7.3,2766,33,complete
+CG-0097,Year 1,73,41,8.9,7586,42,complete
+CG-0097,Year 2,75,38,6.3,11167,35,unknown
+CG-0097,Year 3,67,43,7.1,8181,48,device not worn
+CG-0098,Year 1,missing,43,6.1,5054,46,complete
+CG-0098,Year 2,,unknown,8.2,5433,49,complete
+CG-0098,Year 3,75,49,7.9,5518,20,complete
+CG-0099,Year 1,90,missing,5.9,10453,50,manual import
+CG-0099,Year 2,87,46,4.7,10617,19,complete
+CG-0099,Year 3,82,45,5.5,9916,34,complete
+CG-0100,Year 1,77,42,4.6,5855,40,complete
+CG-0100,Year 2,75,42,5.5,3330,26,partial sync
+CG-0100,Year 3,,38,5.4,5874,52,complete
+CG-0101,Year 1,77,80,7.0,8583,53,partial sync
+CG-0101,Year 2,75,,6.3,6616,47,complete
+CG-0101,Year 3,79,57,6.7,8316,None,complete
+CG-0102,Year 1,73,62,5.1,7375,33,complete
+CG-0102,Year 2,78,71,5.3,9865,40,manual import
+CG-0102,Year 3,72,68,6.3,7865,48,partial sync
+CG-0103,Year 1,64,47,6.9,6186,20,partial sync
+CG-0103,Year 2,65,46,6.4,8950,23,partial sync
+CG-0103,Year 3,62,37,5.9,6828,51,partial sync
+CG-0104,Year 1,83,27,6.4,5700,73,complete
+CG-0104,Year 2,81,46,5.8,7376,37,partial sync
+CG-0104,Year 3,89,37,7.6,6544,14,partial sync
+CG-0105,Year 1,76,44,5.4,12790,0,complete
+CG-0105,Year 2,85,39,5.2,10105,2,complete
+CG-0105,Year 3,77,54,,10617,15,complete
+CG-0106,Year 1,78,43,7.2,12081,52,unknown
+CG-0106,Year 2,77,41,5.8,10816,3,complete
+CG-0106,Year 3,70,41,7.4,10533,40,complete
+CG-0107,Year 1,80,53,7.5,11585,unknown,complete
+CG-0107,Year 2,77,53,7.8,8071,,complete
+CG-0107,Year 3,73,43,7.7,8058,33,complete
+CG-0108,Year 1,65,57,7.2,4788,0,complete
+CG-0108,Year 2,71,53,6.9,4497,49,partial sync
+CG-0108,Year 3,71,63,missing,6281,21,complete
+CG-0109,Year 1,80,53,6.5,8424,35,complete
+CG-0109,Year 2,77,51,5.6,7817,52,complete
+CG-0109,Year 3,74,,missing,12077,43,unknown
+CG-0110,Year 1,64,50,6.0,8362,24,complete
+CG-0110,Year 2,64,57,6.4,,65,device not worn
+CG-0110,Year 3,63,55,7.1,6393,67,complete
+CG-0111,Year 1,55,58,6.4,8687,0,complete
+CG-0111,Year 2,53,49,8.2,7963,missing,complete
+CG-0111,Year 3,56,60,7.0,9271,51,device not worn
+CG-0112,Year 1,73,38,8.0,7233,47,complete
+CG-0112,Year 2,78,34,6.3,6579,25,complete
+CG-0112,Year 3,76,54,8.4,7834,45,complete
+CG-0113,Year 1,83,47,7.9,7406,41,complete
+CG-0113,Year 2,84,52,9.2,6544,32,unknown
+CG-0113,Year 3,87,49,6.9,6989,38,complete
+CG-0114,Year 1,55,34,7.8,9948,30,device not worn
+CG-0114,Year 2,57,22,7.8,8834,59,device not worn
+CG-0114,Year 3,68,32,7.5,9987,21,unknown
+CG-0115,Year 1,60,61,5.7,8124,41,partial sync
+CG-0115,Year 2,65,60,4.7,5175,29,partial sync
+CG-0115,Year 3,60,53,4.6,9212,50,complete
+CG-0116,Year 1,80,49,7.7,6405,46,partial sync
+CG-0116,Year 2,75,54,8.9,4656,19,partial sync
+CG-0116,Year 3,84,37,7.1,8390,53,complete
+CG-0117,Year 1,73,72,6.1,11647,44,complete
+CG-0117,Year 2,64,,7.1,11448,28,complete
+CG-0117,Year 3,72,49,6.8,11370,30,partial sync
+CG-0118,Year 1,75,46,7.0,12992,12,partial sync
+CG-0118,Year 2,74,42,7.0,10808,45,complete
+CG-0118,Year 3,80,unknown,6.3,12828,43,complete
+CG-0119,Year 1,68,51,missing,8539,56,partial sync
+CG-0119,Year 2,70,48,6.3,12966,31,complete
+CG-0119,Year 3,70,62,6.2,9846,49,complete
+CG-0120,Year 1,74,49,6.9,11715,20,unknown
+CG-0120,Year 2,76,44,7.3,9736,41,complete
+CG-0120,Year 3,73,38,7.5,8436,52,complete
+CG-0121,Year 1,71,52,7.4,3899,58,unknown
+CG-0121,Year 2,77,44,6.9,1394,25,complete
+CG-0121,Year 3,71,30,5.7,3089,29,device not worn
+CG-0122,Year 1,64,49,7.0,2375,,complete
+CG-0122,Year 2,59,42,6.2,1368,0,complete
+CG-0122,Year 3,68,51,4.9,2068,33,partial sync
+CG-0123,Year 1,82,71,6.1,5763,29,complete
+CG-0123,Year 2,83,61,7.0,6718,49,partial sync
+CG-0123,Year 3,77,44,6.8,4997,51,device not worn
+CG-0124,Year 1,61,45,8.2,4394,33,partial sync
+CG-0124,Year 2,70,40,7.4,3154,41,complete
+CG-0124,Year 3,73,31,7.7,2046,76,complete
+CG-0125,Year 1,68,34,8.3,8153,47,complete
+CG-0125,Year 2,None,36,8.4,8896,49,device not worn
+CG-0125,Year 3,70,18,7.5,6326,17,device not worn
+CG-0126,Year 1,75,23,7.1,6438,24,complete
+CG-0126,Year 2,65,30,7.3,6134,40,manual import
+CG-0126,Year 3,69,16,7.5,3956,17,partial sync
+CG-0127,Year 1,90,37,,12564,14,complete
+CG-0127,Year 2,94,39,4.9,10889,65,complete
+CG-0127,Year 3,88,36,5.1,12067,0,complete
+CG-0128,Year 1,90,54,8.8,9877,20,partial sync
+CG-0128,Year 2,93,50,7.6,8698,47,complete
+CG-0128,Year 3,99,39,7.5,8088,36,complete
+CG-0129,Year 1,62,57,7.1,6693,29,device not worn
+CG-0129,Year 2,70,55,7.9,5615,59,complete
+CG-0129,Year 3,73,43,7.2,4896,22,complete
+CG-0130,Year 1,55,39,6.7,9016,29,manual import
+CG-0130,Year 2,56,39,6.1,7980,42,device not worn
+CG-0130,Year 3,59,27,5.9,10591,24,complete
+CG-0131,Year 1,66,,7.0,7537,25,complete
+CG-0131,Year 2,68,None,6.5,9467,48,complete
+CG-0131,Year 3,67,37,6.5,8620,50,complete
+CG-0132,Year 1,59,50,6.7,672,33,complete
+CG-0132,Year 2,60,50,4.8,500,29,complete
+CG-0132,Year 3,64,47,6.1,500,50,complete
+CG-0133,Year 1,71,57,6.4,6395,24,partial sync
+CG-0133,Year 2,73,68,7.3,8489,27,manual import
+CG-0133,Year 3,70,55,8.6,8027,25,partial sync
+CG-0134,Year 1,75,35,5.9,8778,38,complete
+CG-0134,Year 2,69,33,6.4,8873,46,unknown
+CG-0134,Year 3,71,38,,9683,62,complete
+CG-0135,Year 1,90,45,7.1,4730,41,complete
+CG-0135,Year 2,85,30,5.9,4298,50,device not worn
+CG-0135,Year 3,86,42,5.1,5646,62,manual import
+CG-0136,Year 1,62,66,6.8,7427,54,manual import
+CG-0136,Year 2,64,54,6.1,8173,23,complete
+CG-0136,Year 3,68,63,5.4,7520,52,unknown
+CG-0137,Year 1,78,53,5.9,unknown,37,device not worn
+CG-0137,Year 2,71,37,5.7,5460,27,complete
+CG-0137,Year 3,73,42,5.9,8957,35,complete
+CG-0138,Year 1,76,61,5.4,3688,32,partial sync
+CG-0138,Year 2,75,55,7.3,2182,9,complete
+CG-0138,Year 3,68,63,6.0,2749,48,manual import
+CG-0139,Year 1,72,36,4.8,8503,25,complete
+CG-0139,Year 2,77,40,6.0,9323,4,complete
+CG-0139,Year 3,75,31,5.7,5774,missing,partial sync
+CG-0140,Year 1,63,56,7.0,6534,44,partial sync
+CG-0140,Year 2,63,59,6.3,6713,17,unknown
+CG-0140,Year 3,70,63,6.8,8782,42,partial sync
+CG-0141,Year 1,68,53,4.9,500,48,complete
+CG-0141,Year 2,68,43,missing,500,17,complete
+CG-0141,Year 3,62,67,4.2,unknown,4,complete
+CG-0142,Year 1,73,58,6.5,6308,60,complete
+CG-0142,Year 2,65,53,6.5,6392,24,complete
+CG-0142,Year 3,72,53,6.5,10182,37,partial sync
+CG-0143,Year 1,74,55,4.3,7140,9,partial sync
+CG-0143,Year 2,69,49,5.9,,52,complete
+CG-0143,Year 3,74,55,4.4,,40,complete
+CG-0144,Year 1,61,51,7.4,11963,22,complete
+CG-0144,Year 2,56,43,8.4,8932,0,complete
+CG-0144,Year 3,56,48,7.7,12959,6,partial sync
+CG-0145,Year 1,None,67,4.4,8447,9,partial sync
+CG-0145,Year 2,76,71,missing,11284,3,complete
+CG-0145,Year 3,78,62,5.7,8819,32,complete
+CG-0146,Year 1,66,51,7.5,7860,29,complete
+CG-0146,Year 2,64,47,8.0,8714,32,complete
+CG-0146,Year 3,61,67,8.5,9274,45,partial sync
+CG-0147,Year 1,56,58,5.5,4754,17,device not worn
+CG-0147,Year 2,60,50,5.5,2571,39,partial sync
+CG-0147,Year 3,62,50,6.4,2551,45,complete
+CG-0148,Year 1,65,46,7.6,4256,missing,complete
+CG-0148,Year 2,65,unknown,7.2,3215,18,complete
+CG-0148,Year 3,64,30,7.5,4451,9,complete
+CG-0149,Year 1,62,66,6.8,7967,10,device not worn
+CG-0149,Year 2,72,67,6.6,8413,24,complete
+CG-0149,Year 3,72,60,7.6,7646,20,complete
+CG-0150,Year 1,64,32,6.6,8661,0,device not worn
+CG-0150,Year 2,59,25,8.3,6351,48,unknown
+CG-0150,Year 3,65,36,7.2,7776,14,unknown
+CG-0151,Year 1,70,55,5.4,missing,63,device not worn
+CG-0151,Year 2,78,52,5.3,4887,53,complete
+CG-0151,Year 3,78,60,5.9,4619,0,complete
+CG-0152,Year 1,89,53,5.9,1411,31,complete
+CG-0152,Year 2,84,49,5.6,4204,25,unknown
+CG-0152,Year 3,89,46,5.6,2986,21,device not worn
+CG-0153,Year 1,82,40,6.6,11779,29,partial sync
+CG-0153,Year 2,80,52,7.2,6471,26,complete
+CG-0153,Year 3,83,38,7.8,6997,,partial sync
+CG-0154,Year 1,66,66,7.8,11722,7,complete
+CG-0154,Year 2,75,59,None,11855,11,complete
+CG-0154,Year 3,75,62,6.8,10881,56,complete
+CG-0155,Year 1,68,45,5.2,10467,24,complete
+CG-0155,Year 2,,40,6.2,8253,39,complete
+CG-0155,Year 3,73,48,6.3,9641,35,complete
+CG-0156,Year 1,69,63,6.5,9078,41,device not worn
+CG-0156,Year 2,75,,9.1,10164,35,complete
+CG-0156,Year 3,77,52,7.4,10680,None,complete
+CG-0157,Year 1,73,47,7.3,unknown,11,complete
+CG-0157,Year 2,70,52,6.5,6348,25,complete
+CG-0157,Year 3,67,54,6.8,7306,35,complete
+CG-0158,Year 1,69,63,7.8,9448,21,manual import
+CG-0158,Year 2,66,78,6.6,5415,33,complete
+CG-0158,Year 3,64,88,6.9,7071,6,manual import
+CG-0159,Year 1,72,22,8.5,unknown,38,device not worn
+CG-0159,Year 2,73,19,7.3,8554,46,complete
+CG-0159,Year 3,74,25,7.4,10695,None,complete
+CG-0160,Year 1,84,22,unknown,5053,22,complete
+CG-0160,Year 2,82,26,5.6,6284,38,complete
+CG-0160,Year 3,94,,5.9,7780,78,device not worn
+CG-0161,Year 1,73,34,5.7,7571,32,complete
+CG-0161,Year 2,75,31,7.3,8406,22,complete
+CG-0161,Year 3,84,,7.0,,25,device not worn
+CG-0162,Year 1,76,55,7.0,6975,23,unknown
+CG-0162,Year 2,83,,5.7,5195,5,complete
+CG-0162,Year 3,74,,5.7,6091,38,complete
+CG-0163,Year 1,61,57,8.5,4431,53,complete
+CG-0163,Year 2,61,50,7.6,unknown,8,complete
+CG-0163,Year 3,62,50,8.4,5719,30,complete
+CG-0164,Year 1,75,42,7.2,3835,63,complete
+CG-0164,Year 2,72,38,6.2,,51,complete
+CG-0164,Year 3,75,41,7.2,3848,20,complete
+CG-0165,Year 1,unknown,39,5.1,3181,26,complete
+CG-0165,Year 2,67,43,,3173,67,complete
+CG-0165,Year 3,71,34,7.2,4586,42,complete
+CG-0166,Year 1,72,55,6.3,5156,21,partial sync
+CG-0166,Year 2,78,54,6.7,1866,36,unknown
+CG-0166,Year 3,76,61,6.6,6775,23,complete
+CG-0167,Year 1,72,36,4.8,None,51,partial sync
+CG-0167,Year 2,63,40,5.8,3396,57,complete
+CG-0167,Year 3,72,44,5.5,5548,40,complete
+CG-0168,Year 1,83,46,5.6,6510,54,partial sync
+CG-0168,Year 2,84,47,6.5,8166,16,partial sync
+CG-0168,Year 3,78,45,6.1,7319,9,partial sync
+CG-0169,Year 1,65,37,7.5,9614,29,partial sync
+CG-0169,Year 2,60,53,6.2,8968,19,complete
+CG-0169,Year 3,66,40,7.7,7896,23,complete
+CG-0170,Year 1,66,34,5.2,5748,69,complete
+CG-0170,Year 2,59,31,5.6,6663,67,complete
+CG-0170,Year 3,63,23,6.6,4227,14,complete
+CG-0171,Year 1,63,59,7.9,10371,55,complete
+CG-0171,Year 2,65,50,6.9,8885,0,partial sync
+CG-0171,Year 3,57,45,7.7,9901,25,complete
+CG-0172,Year 1,69,49,6.5,9688,29,complete
+CG-0172,Year 2,65,42,6.3,8793,66,complete
+CG-0172,Year 3,74,42,7.0,9225,missing,partial sync
+CG-0173,Year 1,56,53,5.1,7947,47,unknown
+CG-0173,Year 2,59,48,6.1,8892,46,complete
+CG-0173,Year 3,unknown,53,5.6,9772,46,manual import
+CG-0174,Year 1,54,38,7.7,4938,39,partial sync
+CG-0174,Year 2,58,46,6.6,5355,39,complete
+CG-0174,Year 3,51,43,,5348,24,complete
+CG-0175,Year 1,74,None,3.9,5336,42,partial sync
+CG-0175,Year 2,76,58,4.5,4285,58,complete
+CG-0175,Year 3,80,63,5.8,5487,9,complete
+CG-0176,Year 1,60,70,7.4,5481,40,complete
+CG-0176,Year 2,66,69,7.5,4933,41,complete
+CG-0176,Year 3,69,72,7.9,6376,49,device not worn
+CG-0177,Year 1,76,56,6.0,4854,48,complete
+CG-0177,Year 2,73,43,6.5,4828,40,complete
+CG-0177,Year 3,79,53,7.2,3617,,complete
+CG-0178,Year 1,74,68,7.2,8155,15,complete
+CG-0178,Year 2,78,65,7.4,5784,51,complete
+CG-0178,Year 3,73,63,5.6,6800,62,complete
+CG-0179,Year 1,69,32,4.9,,27,complete
+CG-0179,Year 2,69,39,4.8,7492,22,device not worn
+CG-0179,Year 3,63,14,4.6,8175,10,complete
+CG-0180,Year 1,74,24,7.3,5486,60,complete
+CG-0180,Year 2,78,20,7.3,5395,46,complete
+CG-0180,Year 3,78,32,6.8,7232,74,complete
+CG-0181,Year 1,57,31,8.7,5636,25,partial sync
+CG-0181,Year 2,missing,39,8.5,6745,37,complete
+CG-0181,Year 3,62,44,7.8,3057,56,complete
+CG-0182,Year 1,68,missing,8.9,7149,37,unknown
+CG-0182,Year 2,69,63,7.0,5718,None,complete
+CG-0182,Year 3,73,56,7.7,5619,26,complete
+CG-0183,Year 1,60,67,4.7,10023,37,complete
+CG-0183,Year 2,68,64,5.4,missing,50,device not worn
+CG-0183,Year 3,65,59,4.9,10031,51,unknown
+CG-0184,Year 1,66,34,9.2,4700,12,partial sync
+CG-0184,Year 2,63,28,7.5,7604,27,complete
+CG-0184,Year 3,72,44,7.6,6353,58,complete
+CG-0185,Year 1,64,68,8.1,7684,49,complete
+CG-0185,Year 2,72,60,7.4,4773,37,partial sync
+CG-0185,Year 3,69,54,missing,8046,35,complete
+CG-0186,Year 1,71,34,7.0,8302,17,unknown
+CG-0186,Year 2,71,34,None,6130,38,complete
+CG-0186,Year 3,72,39,7.5,7257,59,manual import
+CG-0187,Year 1,58,46,7.6,3507,28,complete
+CG-0187,Year 2,63,missing,7.4,4582,29,complete
+CG-0187,Year 3,66,unknown,7.7,2072,39,device not worn
+CG-0188,Year 1,70,42,5.1,8041,16,complete
+CG-0188,Year 2,70,33,5.4,5657,None,complete
+CG-0188,Year 3,71,33,5.7,5785,22,complete
+CG-0189,Year 1,77,65,8.6,7086,31,complete
+CG-0189,Year 2,71,62,8.8,8002,16,complete
+CG-0189,Year 3,73,48,7.4,7898,35,complete
+CG-0190,Year 1,67,41,6.5,5516,53,complete
+CG-0190,Year 2,64,29,6.2,4716,70,complete
+CG-0190,Year 3,76,,6.6,2435,0,complete
+CG-0191,Year 1,63,78,6.1,1319,56,complete
+CG-0191,Year 2,60,78,6.2,3823,5,device not worn
+CG-0191,Year 3,61,75,5.7,500,27,complete
+CG-0192,Year 1,72,28,9.0,7067,51,device not worn
+CG-0192,Year 2,79,30,7.3,6627,18,device not worn
+CG-0192,Year 3,86,19,6.8,6288,18,complete
+CG-0193,Year 1,77,45,6.6,10558,30,complete
+CG-0193,Year 2,80,48,7.2,11654,12,partial sync
+CG-0193,Year 3,75,49,6.5,11617,52,complete
+CG-0194,Year 1,67,46,7.5,6306,29,partial sync
+CG-0194,Year 2,71,47,7.3,7248,38,device not worn
+CG-0194,Year 3,69,None,6.1,6367,30,partial sync
+CG-0195,Year 1,55,29,5.2,3842,,complete
+CG-0195,Year 2,61,,missing,2639,30,complete
+CG-0195,Year 3,66,26,5.2,3030,19,partial sync
+CG-0196,Year 1,70,46,9.0,5984,36,complete
+CG-0196,Year 2,70,61,8.3,4623,42,complete
+CG-0196,Year 3,74,missing,8.3,6148,12,unknown
+CG-0197,Year 1,74,54,9.9,6796,35,complete
+CG-0197,Year 2,77,50,7.0,12800,77,complete
+CG-0197,Year 3,79,45,7.7,10658,45,device not worn
+CG-0198,Year 1,76,60,7.5,10700,33,complete
+CG-0198,Year 2,88,60,7.6,9054,46,complete
+CG-0198,Year 3,84,58,8.7,10408,37,complete
+CG-0199,Year 1,80,79,8.2,7061,32,complete
+CG-0199,Year 2,82,88,8.5,5445,20,complete
+CG-0199,Year 3,79,87,7.4,5571,37,complete
+CG-0200,Year 1,56,26,7.2,7238,24,complete
+CG-0200,Year 2,59,30,6.8,unknown,67,complete
+CG-0200,Year 3,58,unknown,7.2,6857,23,partial sync
+CG-0201,Year 1,75,63,6.7,5543,40,unknown
+CG-0201,Year 2,82,53,7.2,6648,17,complete
+CG-0201,Year 3,82,53,7.3,7422,28,complete
+CG-0202,Year 1,72,42,6.4,7174,17,device not worn
+CG-0202,Year 2,77,38,6.2,7646,22,complete
+CG-0202,Year 3,73,34,6.2,4433,20,complete
+CG-0203,Year 1,76,unknown,6.7,878,32,complete
+CG-0203,Year 2,76,34,8.1,3755,37,complete
+CG-0203,Year 3,77,22,6.2,2219,20,complete
+CG-0204,Year 1,80,57,6.8,8977,missing,complete
+CG-0204,Year 2,79,52,8.1,11047,14,complete
+CG-0204,Year 3,83,51,6.2,9335,21,complete
+CG-0205,Year 1,78,57,6.9,3457,18,complete
+CG-0205,Year 2,82,61,6.4,4339,missing,complete
+CG-0205,Year 3,73,48,5.7,4178,32,device not worn
+CG-0206,Year 1,81,61,7.0,3881,21,complete
+CG-0206,Year 2,76,50,7.4,5869,45,partial sync
+CG-0206,Year 3,83,48,6.5,5671,36,complete
+CG-0207,Year 1,76,72,5.9,10379,42,complete
+CG-0207,Year 2,76,72,5.1,7054,18,device not worn
+CG-0207,Year 3,76,69,6.2,8677,29,complete
+CG-0208,Year 1,65,22,6.0,7553,20,manual import
+CG-0208,Year 2,71,32,6.0,7166,15,complete
+CG-0208,Year 3,75,13,5.4,10348,27,complete
+CG-0209,Year 1,58,43,8.5,10677,32,complete
+CG-0209,Year 2,64,31,8.4,12953,33,manual import
+CG-0209,Year 3,71,36,9.5,10495,41,complete
+CG-0210,Year 1,69,32,7.1,7792,30,partial sync
+CG-0210,Year 2,63,22,8.5,7924,18,complete
+CG-0210,Year 3,72,34,,7341,54,partial sync
+CG-0211,Year 1,63,41,7.6,8523,54,partial sync
+CG-0211,Year 2,65,44,7.3,9855,48,complete
+CG-0211,Year 3,68,32,6.8,9028,49,device not worn
+CG-0212,Year 1,77,57,9.2,4469,0,complete
+CG-0212,Year 2,80,58,8.8,4109,25,partial sync
+CG-0212,Year 3,83,49,8.1,5265,27,complete
+CG-0213,Year 1,66,59,7.0,8821,8,partial sync
+CG-0213,Year 2,64,56,6.9,9540,9,partial sync
+CG-0213,Year 3,64,69,6.3,11156,52,complete
+CG-0214,Year 1,81,31,6.9,9582,21,partial sync
+CG-0214,Year 2,78,30,8.0,10399,,complete
+CG-0214,Year 3,82,35,7.5,7489,28,manual import
+CG-0215,Year 1,72,56,6.3,8639,46,complete
+CG-0215,Year 2,70,52,6.8,5906,24,complete
+CG-0215,Year 3,73,47,6.6,7911,11,unknown
+CG-0216,Year 1,75,42,8.1,2707,49,complete
+CG-0216,Year 2,77,50,8.0,5014,49,complete
+CG-0216,Year 3,79,27,8.5,4183,38,complete
+CG-0217,Year 1,78,,6.7,12220,31,complete
+CG-0217,Year 2,76,47,7.3,10453,26,complete
+CG-0217,Year 3,89,40,6.8,9000,47,complete
+CG-0218,Year 1,65,31,5.9,4435,37,partial sync
+CG-0218,Year 2,62,35,5.6,716,39,complete
+CG-0218,Year 3,66,41,5.5,4742,18,complete
+CG-0219,Year 1,79,,6.0,6785,31,complete
+CG-0219,Year 2,79,58,5.7,9194,43,complete
+CG-0219,Year 3,75,70,5.5,7283,14,complete
+CG-0220,Year 1,62,24,7.3,7505,38,complete
+CG-0220,Year 2,69,38,6.8,6343,31,complete
+CG-0220,Year 3,60,17,6.4,4327,81,complete
+CG-0221,Year 1,90,71,7.8,7169,38,unknown
+CG-0221,Year 2,85,65,6.8,7169,23,unknown
+CG-0221,Year 3,95,66,7.1,8871,67,complete
+CG-0222,Year 1,80,37,8.0,11332,41,complete
+CG-0222,Year 2,80,38,6.5,12152,25,complete
+CG-0222,Year 3,74,29,6.6,10810,17,partial sync
+CG-0223,Year 1,69,38,5.1,6820,,partial sync
+CG-0223,Year 2,75,47,4.8,None,19,manual import
+CG-0223,Year 3,71,46,5.3,7312,37,unknown
+CG-0224,Year 1,67,14,7.1,6587,24,unknown
+CG-0224,Year 2,66,18,9.3,5260,26,complete
+CG-0224,Year 3,80,13,9.0,4368,23,device not worn
+CG-0225,Year 1,54,38,6.2,8883,37,complete
+CG-0225,Year 2,60,37,6.8,9610,45,partial sync
+CG-0225,Year 3,63,25,6.4,9633,unknown,complete
+CG-0226,Year 1,65,69,6.9,5162,8,complete
+CG-0226,Year 2,63,72,5.9,6412,8,complete
+CG-0226,Year 3,60,74,5.2,6745,55,partial sync
+CG-0227,Year 1,45,59,6.6,9193,16,device not worn
+CG-0227,Year 2,52,54,6.3,11348,0,complete
+CG-0227,Year 3,45,51,5.3,10154,49,complete
+CG-0228,Year 1,64,55,6.7,3341,49,unknown
+CG-0228,Year 2,76,52,7.7,5924,34,complete
+CG-0228,Year 3,73,51,6.9,3543,31,partial sync
+CG-0229,Year 1,76,12,6.7,5836,29,partial sync
+CG-0229,Year 2,78,12,5.1,6454,34,manual import
+CG-0229,Year 3,86,12,6.4,5019,28,complete
+CG-0230,Year 1,77,77,7.4,703,unknown,unknown
+CG-0230,Year 2,71,,6.9,unknown,35,complete
+CG-0230,Year 3,,67,6.4,500,41,complete
+CG-0231,Year 1,86,unknown,7.9,9624,30,complete
+CG-0231,Year 2,missing,42,8.2,8767,56,partial sync
+CG-0231,Year 3,91,44,8.8,8394,0,partial sync
+CG-0232,Year 1,61,71,7.1,10461,27,device not worn
+CG-0232,Year 2,63,67,8.5,,20,complete
+CG-0232,Year 3,63,76,6.8,9211,0,partial sync
+CG-0233,Year 1,67,59,7.0,4203,55,device not worn
+CG-0233,Year 2,74,67,7.8,2637,28,complete
+CG-0233,Year 3,70,48,7.5,4310,20,device not worn
+CG-0234,Year 1,69,55,6.2,7814,77,manual import
+CG-0234,Year 2,68,44,6.0,8877,0,device not worn
+CG-0234,Year 3,73,41,6.1,9591,70,complete
+CG-0235,Year 1,60,29,6.7,3711,34,complete
+CG-0235,Year 2,58,23,6.7,8485,16,complete
+CG-0235,Year 3,61,,7.6,6745,20,complete
+CG-0236,Year 1,78,83,6.9,8371,54,partial sync
+CG-0236,Year 2,80,78,7.8,7003,17,complete
+CG-0236,Year 3,80,76,7.1,4483,51,manual import
+CG-0237,Year 1,76,56,6.0,4729,47,complete
+CG-0237,Year 2,71,51,6.1,5949,77,complete
+CG-0237,Year 3,70,57,6.4,4796,37,complete
+CG-0238,Year 1,73,53,7.7,10622,40,device not worn
+CG-0238,Year 2,75,48,8.5,10340,11,complete
+CG-0238,Year 3,75,51,8.0,11405,48,complete
+CG-0239,Year 1,None,32,6.8,10909,22,device not worn
+CG-0239,Year 2,89,36,6.6,12459,31,complete
+CG-0239,Year 3,93,31,7.1,11216,,unknown
+CG-0240,Year 1,70,51,7.0,4021,35,complete
+CG-0240,Year 2,77,39,unknown,4608,35,manual import
+CG-0240,Year 3,72,50,7.2,9998,45,complete
+CG-0241,Year 1,92,37,6.5,13567,23,partial sync
+CG-0241,Year 2,93,25,5.9,13344,57,partial sync
+CG-0241,Year 3,93,22,5.9,16359,52,device not worn
+CG-0242,Year 1,67,21,7.1,8112,60,complete
+CG-0242,Year 2,73,21,6.0,unknown,29,complete
+CG-0242,Year 3,70,12,7.1,10653,35,unknown
+CG-0243,Year 1,65,79,7.2,11895,37,partial sync
+CG-0243,Year 2,65,69,7.8,12489,None,complete
+CG-0243,Year 3,68,67,7.9,9425,41,complete
+CG-0244,Year 1,64,46,6.3,3524,21,complete
+CG-0244,Year 2,77,31,7.4,1967,45,complete
+CG-0244,Year 3,68,33,,2751,17,complete
+CG-0245,Year 1,71,56,4.6,9401,37,complete
+CG-0245,Year 2,68,65,5.3,7792,40,complete
+CG-0245,Year 3,82,54,4.4,6241,63,partial sync
+CG-0246,Year 1,missing,60,6.7,9817,43,complete
+CG-0246,Year 2,60,,7.7,8634,65,complete
+CG-0246,Year 3,56,54,7.9,6633,73,unknown
+CG-0247,Year 1,74,44,6.1,8252,0,complete
+CG-0247,Year 2,69,,7.3,7656,0,manual import
+CG-0247,Year 3,70,44,7.4,5884,missing,complete
+CG-0248,Year 1,80,39,5.9,4238,34,partial sync
+CG-0248,Year 2,90,34,4.8,4533,42,complete
+CG-0248,Year 3,86,unknown,5.7,4223,34,manual import
+CG-0249,Year 1,73,95,None,7922,40,complete
+CG-0249,Year 2,75,76,6.2,9796,53,device not worn
+CG-0249,Year 3,72,83,6.5,7410,53,complete
+CG-0250,Year 1,69,52,7.6,7948,50,complete
+CG-0250,Year 2,64,52,8.1,10813,33,complete
+CG-0250,Year 3,67,40,8.7,None,60,complete
+CG-0251,Year 1,75,25,7.6,2600,17,complete
+CG-0251,Year 2,81,28,7.3,1660,27,device not worn
+CG-0251,Year 3,78,25,7.6,807,23,complete
+CG-0252,Year 1,71,47,6.2,9124,24,complete
+CG-0252,Year 2,76,48,5.2,9122,26,device not worn
+CG-0252,Year 3,75,50,6.1,8228,45,complete
+CG-0253,Year 1,78,24,6.3,,unknown,complete
+CG-0253,Year 2,81,27,6.7,6983,15,partial sync
+CG-0253,Year 3,77,28,7.8,5741,42,complete
+CG-0254,Year 1,68,36,6.5,7292,44,complete
+CG-0254,Year 2,,46,6.7,7519,37,complete
+CG-0254,Year 3,66,unknown,,6279,59,complete
+CG-0255,Year 1,87,32,5.9,3620,38,partial sync
+CG-0255,Year 2,87,30,6.3,7063,46,manual import
+CG-0255,Year 3,88,22,6.1,5250,49,complete
+CG-0256,Year 1,80,35,7.9,9303,0,complete
+CG-0256,Year 2,74,34,7.3,11517,27,complete
+CG-0256,Year 3,84,19,7.6,9979,28,partial sync
+CG-0257,Year 1,79,19,7.6,9418,8,complete
+CG-0257,Year 2,88,22,7.5,10247,18,partial sync
+CG-0257,Year 3,82,24,8.2,11660,27,device not worn
+CG-0258,Year 1,81,51,6.9,8505,14,complete
+CG-0258,Year 2,86,40,6.7,9078,47,complete
+CG-0258,Year 3,91,51,7.9,11143,19,complete
+CG-0259,Year 1,71,64,6.6,,66,complete
+CG-0259,Year 2,70,47,5.0,9951,42,complete
+CG-0259,Year 3,67,57,5.8,7138,28,partial sync
+CG-0260,Year 1,82,45,8.7,11772,39,complete
+CG-0260,Year 2,82,53,7.8,11003,,complete
+CG-0260,Year 3,80,34,6.3,9680,22,complete
+CG-0261,Year 1,72,65,6.6,6927,49,unknown
+CG-0261,Year 2,74,66,5.4,6355,3,complete
+CG-0261,Year 3,72,,8.2,6638,55,complete
+CG-0262,Year 1,79,55,6.2,missing,49,partial sync
+CG-0262,Year 2,81,50,5.7,6961,41,complete
+CG-0262,Year 3,82,49,6.2,7403,51,manual import
+CG-0263,Year 1,61,,unknown,10129,0,complete
+CG-0263,Year 2,58,53,7.5,9178,43,complete
+CG-0263,Year 3,67,57,6.4,9857,47,partial sync
+CG-0264,Year 1,77,None,7.1,5557,58,complete
+CG-0264,Year 2,85,48,6.9,2864,49,complete
+CG-0264,Year 3,81,57,6.2,6889,,partial sync
+CG-0265,Year 1,93,58,5.6,5720,6,complete
+CG-0265,Year 2,95,60,5.7,6541,17,complete
+CG-0265,Year 3,88,68,4.1,9922,31,complete
+CG-0266,Year 1,81,62,7.5,10432,49,complete
+CG-0266,Year 2,78,66,7.9,10075,37,complete
+CG-0266,Year 3,78,66,7.1,12884,23,complete
+CG-0267,Year 1,76,56,8.9,6784,51,complete
+CG-0267,Year 2,74,57,10.0,5397,37,unknown
+CG-0267,Year 3,74,56,8.9,7022,25,unknown
+CG-0268,Year 1,64,28,6.2,8660,28,complete
+CG-0268,Year 2,63,37,5.7,11796,36,complete
+CG-0268,Year 3,66,23,6.7,12015,34,complete
+CG-0269,Year 1,76,38,6.9,4004,52,complete
+CG-0269,Year 2,76,unknown,6.2,5623,41,complete
+CG-0269,Year 3,77,41,6.1,3393,30,complete
+CG-0270,Year 1,61,55,7.0,3574,26,complete
+CG-0270,Year 2,76,58,6.2,5407,26,unknown
+CG-0270,Year 3,70,72,6.9,6260,33,manual import
+CG-0271,Year 1,81,30,5.5,9999,3,complete
+CG-0271,Year 2,77,36,8.0,8966,28,complete
+CG-0271,Year 3,80,34,6.7,8733,45,complete
+CG-0272,Year 1,81,61,6.3,7642,38,complete
+CG-0272,Year 2,79,55,6.3,8186,21,complete
+CG-0272,Year 3,76,48,7.3,7900,56,complete
+CG-0273,Year 1,91,47,6.8,6516,22,complete
+CG-0273,Year 2,95,41,6.4,10664,52,complete
+CG-0273,Year 3,91,,4.8,8649,40,complete
+CG-0274,Year 1,76,30,6.1,10351,,partial sync
+CG-0274,Year 2,80,38,6.4,9129,21,device not worn
+CG-0274,Year 3,76,39,6.5,None,5,partial sync
+CG-0275,Year 1,74,37,6.0,8141,63,complete
+CG-0275,Year 2,70,46,5.2,5622,33,manual import
+CG-0275,Year 3,68,49,,7920,24,complete
+CG-0276,Year 1,76,16,7.6,9643,22,complete
+CG-0276,Year 2,77,13,8.3,11694,34,complete
+CG-0276,Year 3,78,21,8.4,9829,3,unknown
+CG-0277,Year 1,78,None,7.0,11708,23,complete
+CG-0277,Year 2,80,40,7.0,11163,4,partial sync
+CG-0277,Year 3,83,52,,11639,57,complete
+CG-0278,Year 1,69,45,6.5,7374,25,complete
+CG-0278,Year 2,70,45,6.4,9362,5,complete
+CG-0278,Year 3,72,39,6.5,6549,6,complete
+CG-0279,Year 1,70,,5.4,None,13,complete
+CG-0279,Year 2,74,41,5.1,6782,50,manual import
+CG-0279,Year 3,62,41,5.2,None,44,partial sync
+CG-0280,Year 1,88,64,6.4,7438,16,complete
+CG-0280,Year 2,85,73,6.8,8291,61,partial sync
+CG-0280,Year 3,89,76,7.0,8069,25,complete
+CG-0281,Year 1,60,60,7.3,6644,10,device not worn
+CG-0281,Year 2,63,56,6.6,5958,16,complete
+CG-0281,Year 3,72,44,8.0,5813,59,unknown
+CG-0282,Year 1,81,27,5.7,12392,13,device not worn
+CG-0282,Year 2,80,45,unknown,10313,31,complete
+CG-0282,Year 3,85,33,6.6,11519,0,complete
+CG-0283,Year 1,68,62,5.7,5490,24,complete
+CG-0283,Year 2,67,67,5.4,8963,19,partial sync
+CG-0283,Year 3,73,61,,4800,52,complete
+CG-0284,Year 1,74,41,5.2,7163,38,complete
+CG-0284,Year 2,81,51,5.2,6602,16,complete
+CG-0284,Year 3,79,46,5.7,7311,70,complete
+CG-0285,Year 1,73,38,6.3,7043,22,complete
+CG-0285,Year 2,79,49,5.7,8079,14,partial sync
+CG-0285,Year 3,78,38,5.9,9901,42,complete
+CG-0286,Year 1,80,50,7.9,5416,0,device not worn
+CG-0286,Year 2,86,missing,7.9,4889,10,complete
+CG-0286,Year 3,87,42,7.1,5761,42,complete
+CG-0287,Year 1,58,unknown,8.0,10629,75,complete
+CG-0287,Year 2,61,58,8.9,12055,0,complete
+CG-0287,Year 3,62,48,8.2,10009,33,complete
+CG-0288,Year 1,85,53,6.1,6142,66,complete
+CG-0288,Year 2,84,missing,5.5,7593,48,unknown
+CG-0288,Year 3,85,59,5.9,5487,8,partial sync
+CG-0289,Year 1,73,47,6.0,6505,unknown,manual import
+CG-0289,Year 2,77,48,5.6,9268,41,device not worn
+CG-0289,Year 3,67,44,5.8,10396,15,complete
+CG-0290,Year 1,87,45,7.4,5885,40,unknown
+CG-0290,Year 2,82,unknown,6.1,4893,35,partial sync
+CG-0290,Year 3,87,33,6.1,4872,7,partial sync
+CG-0291,Year 1,60,62,6.2,9759,,unknown
+CG-0291,Year 2,63,55,5.8,10371,5,complete
+CG-0291,Year 3,68,64,6.2,7229,0,complete
+CG-0292,Year 1,83,63,7.8,5046,40,complete
+CG-0292,Year 2,76,62,7.4,5410,37,complete
+CG-0292,Year 3,81,60,7.5,5037,55,complete
+CG-0293,Year 1,78,missing,5.2,6110,35,complete
+CG-0293,Year 2,75,37,6.5,8657,31,complete
+CG-0293,Year 3,None,46,4.6,6369,14,complete
+CG-0294,Year 1,84,69,6.5,12177,13,device not worn
+CG-0294,Year 2,85,66,5.4,10016,51,complete
+CG-0294,Year 3,85,64,6.6,14241,26,complete
+CG-0295,Year 1,69,70,6.8,2522,36,device not worn
+CG-0295,Year 2,71,60,8.1,4636,42,complete
+CG-0295,Year 3,,61,5.4,7292,34,complete
+CG-0296,Year 1,73,37,6.1,4680,41,complete
+CG-0296,Year 2,66,29,5.3,4206,38,partial sync
+CG-0296,Year 3,70,40,7.1,3870,59,unknown
+CG-0297,Year 1,74,42,7.0,3820,4,complete
+CG-0297,Year 2,72,53,7.0,3606,23,complete
+CG-0297,Year 3,71,48,7.3,,45,complete
+CG-0298,Year 1,82,70,7.3,13749,49,complete
+CG-0298,Year 2,79,67,6.7,9524,12,device not worn
+CG-0298,Year 3,80,78,6.5,11962,21,complete
+CG-0299,Year 1,85,51,7.7,2676,40,complete
+CG-0299,Year 2,None,50,,2192,32,complete
+CG-0299,Year 3,80,50,7.8,4497,31,device not worn
+CG-0300,Year 1,89,74,9.2,10548,36,partial sync
+CG-0300,Year 2,81,75,7.1,11706,30,complete
+CG-0300,Year 3,91,64,8.4,12758,30,complete
+CG-0301,Year 1,None,58,6.3,6115,65,complete
+CG-0301,Year 2,77,61,6.5,4986,55,complete
+CG-0301,Year 3,79,64,7.9,7342,36,complete
+CG-0302,Year 1,76,33,unknown,10202,unknown,device not worn
+CG-0302,Year 2,82,43,5.6,8177,40,unknown
+CG-0302,Year 3,83,41,6.0,8266,34,complete
+CG-0303,Year 1,,48,5.3,2430,15,complete
+CG-0303,Year 2,74,47,6.4,3257,34,complete
+CG-0303,Year 3,75,37,6.8,7397,19,device not worn
+CG-0304,Year 1,56,35,7.7,4091,42,complete
+CG-0304,Year 2,60,28,7.6,5861,missing,complete
+CG-0304,Year 3,60,32,7.5,1742,12,unknown
+CG-0305,Year 1,65,69,7.9,9332,44,complete
+CG-0305,Year 2,69,56,9.2,9023,46,partial sync
+CG-0305,Year 3,68,66,8.3,missing,56,complete
+CG-0306,Year 1,74,51,8.1,7275,49,unknown
+CG-0306,Year 2,70,45,8.2,9245,49,device not worn
+CG-0306,Year 3,65,44,unknown,6602,36,complete
+CG-0307,Year 1,82,67,7.0,5390,61,partial sync
+CG-0307,Year 2,78,56,7.5,3919,0,complete
+CG-0307,Year 3,84,68,6.5,2855,46,complete
+CG-0308,Year 1,65,36,8.4,6929,76,complete
+CG-0308,Year 2,71,40,8.5,10526,29,unknown
+CG-0308,Year 3,70,missing,8.3,5408,52,complete
+CG-0309,Year 1,69,54,7.0,6828,53,complete
+CG-0309,Year 2,65,54,6.7,6845,46,complete
+CG-0309,Year 3,72,59,7.5,4730,12,complete
+CG-0310,Year 1,55,44,6.5,8737,61,complete
+CG-0310,Year 2,58,46,7.1,8037,49,complete
+CG-0310,Year 3,60,49,5.3,7203,78,partial sync
+CG-0311,Year 1,80,56,6.9,5920,31,complete
+CG-0311,Year 2,75,49,7.2,7291,48,partial sync
+CG-0311,Year 3,84,41,5.9,6378,50,complete
+CG-0312,Year 1,64,71,8.0,5351,14,complete
+CG-0312,Year 2,68,81,6.5,4398,27,manual import
+CG-0312,Year 3,65,78,6.3,6063,43,complete
+CG-0313,Year 1,59,28,8.2,5725,39,complete
+CG-0313,Year 2,64,26,8.6,6803,53,complete
+CG-0313,Year 3,62,26,7.1,4183,,complete
+CG-0314,Year 1,73,41,8.2,8051,20,complete
+CG-0314,Year 2,62,36,6.4,10043,16,partial sync
+CG-0314,Year 3,missing,36,6.8,7169,33,unknown
+CG-0315,Year 1,,71,6.6,9381,37,partial sync
+CG-0315,Year 2,79,77,5.9,8519,79,complete
+CG-0315,Year 3,,63,6.5,8161,54,complete
+CG-0316,Year 1,56,50,5.5,7704,53,unknown
+CG-0316,Year 2,52,46,,9434,28,complete
+CG-0316,Year 3,51,50,5.5,8632,23,complete
+CG-0317,Year 1,61,34,6.9,9034,60,device not worn
+CG-0317,Year 2,66,unknown,7.3,8441,29,complete
+CG-0317,Year 3,58,40,6.5,10625,36,complete
+CG-0318,Year 1,63,37,9.0,6883,19,complete
+CG-0318,Year 2,64,37,7.8,7812,18,complete
+CG-0318,Year 3,74,31,6.7,7847,37,unknown
+CG-0319,Year 1,73,53,5.6,6744,7,complete
+CG-0319,Year 2,,42,6.6,10267,34,partial sync
+CG-0319,Year 3,71,38,5.4,8652,34,device not worn
+CG-0320,Year 1,83,42,6.5,4778,28,partial sync
+CG-0320,Year 2,80,31,6.0,1150,33,complete
+CG-0320,Year 3,84,37,6.0,2461,64,complete
+CG-0321,Year 1,82,59,5.5,8770,32,complete
+CG-0321,Year 2,73,50,5.1,8321,6,complete
+CG-0321,Year 3,84,58,5.4,7913,15,complete
+CG-0322,Year 1,67,49,4.7,11322,27,complete
+CG-0322,Year 2,66,45,5.1,10334,60,partial sync
+CG-0322,Year 3,67,48,5.7,11879,32,complete
+CG-0323,Year 1,63,37,8.9,6853,40,partial sync
+CG-0323,Year 2,69,29,8.8,9940,34,manual import
+CG-0323,Year 3,66,29,10.0,7684,10,partial sync
+CG-0324,Year 1,65,,7.8,7815,28,manual import
+CG-0324,Year 2,69,50,8.6,6215,36,complete
+CG-0324,Year 3,67,58,6.8,7722,75,complete
+CG-0325,Year 1,70,49,7.6,2043,32,partial sync
+CG-0325,Year 2,73,52,7.7,3059,37,complete
+CG-0325,Year 3,72,48,7.1,3472,32,complete
+CG-0326,Year 1,70,59,7.6,7874,28,partial sync
+CG-0326,Year 2,82,None,8.1,7880,11,unknown
+CG-0326,Year 3,82,60,7.5,9458,15,unknown
+CG-0327,Year 1,73,56,,2676,1,complete
+CG-0327,Year 2,75,56,6.0,4822,50,unknown
+CG-0327,Year 3,76,48,7.0,,35,partial sync
+CG-0328,Year 1,77,41,6.0,11273,37,complete
+CG-0328,Year 2,73,33,7.0,7672,49,complete
+CG-0328,Year 3,81,47,6.5,9735,22,complete
+CG-0329,Year 1,69,56,7.4,5406,36,manual import
+CG-0329,Year 2,75,51,7.9,unknown,24,complete
+CG-0329,Year 3,77,48,6.9,6403,26,complete
+CG-0330,Year 1,74,None,6.1,8577,29,complete
+CG-0330,Year 2,67,41,5.3,8677,18,complete
+CG-0330,Year 3,70,47,6.3,8845,32,device not worn
+CG-0331,Year 1,58,54,7.6,4929,64,complete
+CG-0331,Year 2,59,,7.3,4226,26,manual import
+CG-0331,Year 3,64,47,7.5,6285,60,manual import
+CG-0332,Year 1,58,12,10.0,8240,48,partial sync
+CG-0332,Year 2,51,12,9.5,8168,45,manual import
+CG-0332,Year 3,55,,missing,9281,45,complete
+CG-0333,Year 1,85,75,6.6,4421,21,complete
+CG-0333,Year 2,,66,,3045,26,unknown
+CG-0333,Year 3,None,80,5.9,5921,0,complete
+CG-0334,Year 1,69,46,5.9,8576,46,complete
+CG-0334,Year 2,68,32,5.8,9714,7,complete
+CG-0334,Year 3,76,39,None,8466,10,complete
+CG-0335,Year 1,64,54,5.8,None,62,complete
+CG-0335,Year 2,69,missing,5.9,5518,39,complete
+CG-0335,Year 3,63,55,5.9,4620,39,device not worn
+CG-0336,Year 1,67,69,8.1,15611,21,complete
+CG-0336,Year 2,76,61,6.9,16196,20,partial sync
+CG-0336,Year 3,73,62,7.6,12937,33,partial sync
+CG-0337,Year 1,79,50,6.6,11786,41,complete
+CG-0337,Year 2,78,,5.9,10937,55,complete
+CG-0337,Year 3,74,30,6.6,11546,36,unknown
+CG-0338,Year 1,69,70,7.9,unknown,39,partial sync
+CG-0338,Year 2,62,55,7.3,4405,40,partial sync
+CG-0338,Year 3,68,64,7.4,4519,0,partial sync
+CG-0339,Year 1,76,67,6.4,6085,26,complete
+CG-0339,Year 2,73,52,4.9,3121,20,complete
+CG-0339,Year 3,80,54,6.6,,30,complete
+CG-0340,Year 1,59,64,missing,2758,17,manual import
+CG-0340,Year 2,missing,64,6.5,4451,39,complete
+CG-0340,Year 3,68,62,None,3710,56,partial sync
+CG-0341,Year 1,72,35,7.6,8030,45,complete
+CG-0341,Year 2,72,27,6.2,7890,46,complete
+CG-0341,Year 3,70,33,7.6,10553,68,unknown
+CG-0342,Year 1,81,54,5.5,6736,29,partial sync
+CG-0342,Year 2,76,49,5.9,7045,,complete
+CG-0342,Year 3,81,46,6.5,6754,40,complete
+CG-0343,Year 1,62,42,7.3,8025,28,complete
+CG-0343,Year 2,61,36,6.1,9855,46,device not worn
+CG-0343,Year 3,66,35,7.0,7349,11,complete
+CG-0344,Year 1,74,58,6.4,10713,41,complete
+CG-0344,Year 2,77,None,6.3,7617,46,complete
+CG-0344,Year 3,79,54,unknown,11257,57,complete
+CG-0345,Year 1,65,unknown,9.2,6627,30,manual import
+CG-0345,Year 2,67,46,7.6,5809,49,partial sync
+CG-0345,Year 3,70,61,7.0,5850,37,unknown
+CG-0346,Year 1,66,44,missing,6807,50,complete
+CG-0346,Year 2,66,,8.2,7633,40,device not worn
+CG-0346,Year 3,70,52,8.5,6563,50,complete
+CG-0347,Year 1,62,57,7.2,4598,42,complete
+CG-0347,Year 2,63,58,7.3,3447,31,complete
+CG-0347,Year 3,64,51,9.0,5937,44,complete
+CG-0348,Year 1,68,missing,7.8,6713,55,complete
+CG-0348,Year 2,75,57,unknown,5014,40,complete
+CG-0348,Year 3,74,36,7.8,7223,39,complete
+CG-0349,Year 1,76,55,6.8,10126,83,complete
+CG-0349,Year 2,71,59,8.1,8992,15,device not worn
+CG-0349,Year 3,76,56,8.0,7882,55,complete
+CG-0350,Year 1,66,,7.3,7627,42,complete
+CG-0350,Year 2,73,51,7.0,5600,12,complete
+CG-0350,Year 3,76,61,8.0,5264,38,partial sync
+CG-0351,Year 1,71,18,6.8,8145,61,manual import
+CG-0351,Year 2,74,14,6.5,8194,33,device not worn
+CG-0351,Year 3,74,20,6.6,7627,7,complete
+CG-0352,Year 1,,45,6.6,7071,49,partial sync
+CG-0352,Year 2,84,53,8.8,5530,23,complete
+CG-0352,Year 3,84,49,7.9,8223,,complete
+CG-0353,Year 1,66,unknown,7.9,6238,34,partial sync
+CG-0353,Year 2,65,57,6.9,,20,complete
+CG-0353,Year 3,71,52,7.2,4994,11,partial sync
+CG-0354,Year 1,75,78,6.7,None,30,unknown
+CG-0354,Year 2,74,73,6.4,8237,34,complete
+CG-0354,Year 3,71,71,6.0,10969,24,complete
+CG-0355,Year 1,80,55,4.7,6507,36,partial sync
+CG-0355,Year 2,missing,54,6.1,4809,53,complete
+CG-0355,Year 3,85,44,5.9,7734,21,complete
+CG-0356,Year 1,89,23,4.8,7247,27,unknown
+CG-0356,Year 2,83,24,5.8,10393,30,complete
+CG-0356,Year 3,88,23,4.8,7217,34,partial sync
+CG-0357,Year 1,77,39,6.6,7849,26,unknown
+CG-0357,Year 2,76,35,7.7,4835,55,device not worn
+CG-0357,Year 3,missing,34,7.5,6487,34,complete
+CG-0358,Year 1,missing,80,6.4,5737,31,complete
+CG-0358,Year 2,67,71,7.9,6749,2,complete
+CG-0358,Year 3,83,73,7.2,6880,36,complete
+CG-0359,Year 1,71,43,6.9,,28,partial sync
+CG-0359,Year 2,69,,7.8,8473,3,device not worn
+CG-0359,Year 3,75,49,7.1,11384,43,complete
+CG-0360,Year 1,62,None,6.8,7882,44,complete
+CG-0360,Year 2,63,40,6.8,11752,46,complete
+CG-0360,Year 3,71,51,7.1,9362,27,complete
+CG-0361,Year 1,91,56,5.5,9088,56,complete
+CG-0361,Year 2,94,43,6.4,7920,24,complete
+CG-0361,Year 3,98,56,7.9,9871,36,complete
+CG-0362,Year 1,87,None,7.6,2635,,partial sync
+CG-0362,Year 2,85,35,6.5,4959,47,unknown
+CG-0362,Year 3,86,31,6.0,4082,41,unknown
+CG-0363,Year 1,None,,8.0,7955,34,partial sync
+CG-0363,Year 2,81,63,7.1,9262,54,unknown
+CG-0363,Year 3,77,57,6.9,7473,0,manual import
+CG-0364,Year 1,81,43,6.2,6579,55,partial sync
+CG-0364,Year 2,82,37,6.3,7453,30,unknown
+CG-0364,Year 3,81,25,6.1,8463,unknown,complete
+CG-0365,Year 1,75,63,6.6,4061,0,complete
+CG-0365,Year 2,72,59,,1500,42,complete
+CG-0365,Year 3,71,62,5.9,1613,49,complete
+CG-0366,Year 1,60,38,7.3,10133,20,complete
+CG-0366,Year 2,68,50,,7997,30,complete
+CG-0366,Year 3,59,42,7.6,8673,0,complete
+CG-0367,Year 1,83,58,5.1,8416,29,complete
+CG-0367,Year 2,84,47,5.5,9706,39,complete
+CG-0367,Year 3,77,40,7.1,8275,31,complete
+CG-0368,Year 1,77,37,7.2,7148,4,manual import
+CG-0368,Year 2,75,44,7.7,7828,47,complete
+CG-0368,Year 3,80,51,7.2,unknown,29,unknown
+CG-0369,Year 1,57,31,6.0,500,20,complete
+CG-0369,Year 2,56,30,5.9,667,66,complete
+CG-0369,Year 3,62,36,4.5,2531,44,unknown
+CG-0370,Year 1,75,67,6.3,None,10,partial sync
+CG-0370,Year 2,69,71,unknown,4968,22,complete
+CG-0370,Year 3,81,70,7.2,3544,45,complete
+CG-0371,Year 1,62,59,5.7,11639,22,manual import
+CG-0371,Year 2,65,64,6.3,,33,complete
+CG-0371,Year 3,67,62,6.2,10118,24,device not worn
+CG-0372,Year 1,90,51,8.4,11052,43,complete
+CG-0372,Year 2,None,54,8.2,11140,69,partial sync
+CG-0372,Year 3,86,47,6.7,8843,43,device not worn
+CG-0373,Year 1,76,65,6.6,6581,36,complete
+CG-0373,Year 2,78,56,7.7,6929,57,device not worn
+CG-0373,Year 3,76,55,7.2,6941,22,manual import
+CG-0374,Year 1,91,None,6.2,6425,31,complete
+CG-0374,Year 2,101,68,6.0,8536,3,complete
+CG-0374,Year 3,95,48,5.3,9109,56,complete
+CG-0375,Year 1,60,37,6.8,7728,53,partial sync
+CG-0375,Year 2,65,29,7.7,4958,17,complete
+CG-0375,Year 3,62,31,8.2,7053,35,complete
+CG-0376,Year 1,82,59,7.5,10096,28,device not worn
+CG-0376,Year 2,81,58,8.4,11396,34,manual import
+CG-0376,Year 3,77,None,7.9,10110,25,complete
+CG-0377,Year 1,59,31,5.7,9996,52,complete
+CG-0377,Year 2,67,29,6.0,8853,56,complete
+CG-0377,Year 3,71,32,6.5,7110,27,complete
+CG-0378,Year 1,83,36,6.3,5620,29,complete
+CG-0378,Year 2,84,36,7.2,3421,32,complete
+CG-0378,Year 3,86,36,5.9,3934,,complete
+CG-0379,Year 1,84,55,6.3,12864,40,complete
+CG-0379,Year 2,89,68,6.7,10895,40,complete
+CG-0379,Year 3,93,66,6.0,missing,36,manual import
+CG-0380,Year 1,76,27,5.4,6779,14,manual import
+CG-0380,Year 2,83,27,5.7,7107,51,complete
+CG-0380,Year 3,80,43,5.7,5714,42,complete
+CG-0381,Year 1,84,74,7.0,2760,38,complete
+CG-0381,Year 2,83,72,6.6,4338,40,complete
+CG-0381,Year 3,79,73,6.8,4911,2,complete
+CG-0382,Year 1,64,65,7.2,13489,51,device not worn
+CG-0382,Year 2,64,46,8.2,12817,77,complete
+CG-0382,Year 3,70,40,9.0,12068,22,partial sync
+CG-0383,Year 1,,61,7.8,8513,55,device not worn
+CG-0383,Year 2,78,,,8788,43,manual import
+CG-0383,Year 3,77,49,6.6,7715,17,complete
+CG-0384,Year 1,64,17,6.9,7689,,complete
+CG-0384,Year 2,68,25,8.0,7836,51,complete
+CG-0384,Year 3,71,None,6.9,10649,29,partial sync
+CG-0385,Year 1,71,None,8.6,500,,complete
+CG-0385,Year 2,74,51,8.3,3232,27,complete
+CG-0385,Year 3,,missing,8.2,5629,21,complete
+CG-0386,Year 1,83,31,6.7,8773,38,complete
+CG-0386,Year 2,90,45,6.8,6090,55,complete
+CG-0386,Year 3,85,45,6.6,6228,18,complete
+CG-0387,Year 1,70,32,5.0,9068,5,partial sync
+CG-0387,Year 2,63,23,6.9,10257,58,partial sync
+CG-0387,Year 3,75,30,6.4,9977,6,manual import
+CG-0388,Year 1,83,48,7.1,11450,14,complete
+CG-0388,Year 2,83,unknown,7.4,9630,20,manual import
+CG-0388,Year 3,87,41,7.4,9963,42,complete
+CG-0389,Year 1,81,45,5.9,8876,1,complete
+CG-0389,Year 2,78,40,7.2,8196,15,partial sync
+CG-0389,Year 3,78,40,6.1,6015,11,complete
+CG-0390,Year 1,75,52,5.7,9920,24,complete
+CG-0390,Year 2,75,50,4.5,11273,39,complete
+CG-0390,Year 3,72,54,6.4,9299,46,complete
+CG-0391,Year 1,83,57,8.3,10346,missing,complete
+CG-0391,Year 2,88,55,9.7,8972,38,partial sync
+CG-0391,Year 3,82,65,8.5,11164,8,complete
+CG-0392,Year 1,89,37,6.6,9139,25,complete
+CG-0392,Year 2,90,,6.2,7396,56,complete
+CG-0392,Year 3,87,26,5.8,8695,24,complete
+CG-0393,Year 1,65,28,7.0,4606,22,complete
+CG-0393,Year 2,69,37,6.6,4037,34,complete
+CG-0393,Year 3,69,28,7.1,5879,22,unknown
+CG-0394,Year 1,86,27,missing,9755,26,unknown
+CG-0394,Year 2,84,31,8.4,8551,26,complete
+CG-0394,Year 3,92,21,8.4,8119,40,complete
+CG-0395,Year 1,55,47,6.7,4968,28,complete
+CG-0395,Year 2,57,35,5.8,3881,8,device not worn
+CG-0395,Year 3,63,39,5.4,4464,54,complete
+CG-0396,Year 1,84,68,7.0,4252,37,partial sync
+CG-0396,Year 2,86,59,6.8,2755,0,complete
+CG-0396,Year 3,88,65,6.5,5629,7,unknown
+CG-0397,Year 1,,50,6.8,9774,48,complete
+CG-0397,Year 2,53,63,7.4,5497,36,unknown
+CG-0397,Year 3,65,50,7.7,8673,37,complete
+CG-0398,Year 1,82,44,5.8,12662,38,manual import
+CG-0398,Year 2,86,48,5.2,10745,4,complete
+CG-0398,Year 3,86,56,5.1,11337,4,partial sync
+CG-0399,Year 1,63,50,6.8,5171,44,device not worn
+CG-0399,Year 2,70,54,7.0,7423,14,complete
+CG-0399,Year 3,72,55,6.1,6584,37,partial sync
+CG-0400,Year 1,63,42,7.9,9557,44,partial sync
+CG-0400,Year 2,61,28,6.9,11421,24,complete
+CG-0400,Year 3,70,36,6.3,11619,31,unknown

@@ -1,0 +1,2 @@
+patient_id,scenario_type,safety_status,safe_for_presentation,total_findings,high_priority_findings,referenced_trends,missing_context_items,high_priority_missing_context,recommended_next_steps,questions_for_clinician
+CG-0001,metabolic_risk,approved,True,3,3,2,1,1,4,2

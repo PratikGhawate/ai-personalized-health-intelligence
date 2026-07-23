@@ -1,0 +1,605 @@
+patient_id,medication_id,medication_name,dose,frequency,start_date,stop_date,source,temporal_relationship_to_symptom
+CG-0001,MED-CG-0001-01,metformin,500mg,qday,2023-01-24,2023-03-05,synthetic med list,started_before_or_near_symptom_onset
+CG-0002,MED-CG-0002-01,lisinopril,10mg,twice daily,2023-07-16,,patient-reported,started_before_or_near_symptom_onset
+CG-0003,MED-CG-0003-01,metformin,500 mg,missing,2023-01-08,,synthetic med list,started_before_or_near_symptom_onset
+CG-0003,MED-CG-0003-02,lisinopril,10 mg,twice daily,2023-08-21,,patient-reported,started_before_or_near_symptom_onset
+CG-0004,MED-CG-0004-01,metformin,500 MG,unknown,2023-02-22,,patient-reported,started_before_or_near_symptom_onset
+CG-0006,MED-CG-0006-01,metformin,,once daily,2022-11-29,,patient-reported,started_after_symptom_onset
+CG-0007,MED-CG-0007-01,metformin,500 mg,once daily,2023-07-22,,synthetic med list,started_before_or_near_symptom_onset
+CG-0007,MED-CG-0007-02,levothyroxine,50mcg,QD,2023-07-15,2024-04-25,patient-reported,started_before_or_near_symptom_onset
+CG-0008,MED-CG-0008-01,metformin,500mg,daily,2023-01-11,,synthetic med list,started_after_symptom_onset
+CG-0008,MED-CG-0008-02,lisinopril,10 mg,1x/day,2023-03-19,2024-03-29,encounter note,started_before_or_near_symptom_onset
+CG-0009,MED-CG-0009-01,lisinopril,10 mg,qday,2023-01-15,2023-08-15,patient-reported,started_before_or_near_symptom_onset
+CG-0010,MED-CG-0010-01,lisinopril,10 mg,once daily,2023-08-16,,encounter note,started_before_or_near_symptom_onset
+CG-0010,MED-CG-0010-02,ibuprofen,400mg,qday,2023-01-31,,patient-reported,started_after_symptom_onset
+CG-0011,MED-CG-0011-01,metformin,unknown,1x/day,unknown,,synthetic med list,started_before_or_near_symptom_onset
+CG-0011,MED-CG-0011-02,levothyroxine,50 mcg,daily,2023-06-06,,patient-reported,started_before_or_near_symptom_onset
+CG-0012,MED-CG-0012-01,ferrous sulfate,325 mg,unknown,2023-04-03,,synthetic med list,started_before_or_near_symptom_onset
+CG-0013,MED-CG-0013-01,metformin,500mg,QD,2022-12-16,,patient-reported,started_after_symptom_onset
+CG-0015,MED-CG-0015-01,metformin,500mg,qday,2022-11-08,,patient-reported,started_after_symptom_onset
+CG-0015,MED-CG-0015-02,lisinopril,unknown,daily,2023-05-06,,patient-reported,started_before_or_near_symptom_onset
+CG-0016,MED-CG-0016-01,metformin,500mg,,2023-02-07,,encounter note,started_before_or_near_symptom_onset
+CG-0016,MED-CG-0016-02,lisinopril,None,daily,2023-05-15,,synthetic med list,started_before_or_near_symptom_onset
+CG-0017,MED-CG-0017-01,metformin,500 mg,,2023-08-19,,synthetic med list,started_before_or_near_symptom_onset
+CG-0018,MED-CG-0018-01,lisinopril,,once daily,2023-09-24,,patient-reported,started_before_or_near_symptom_onset
+CG-0018,MED-CG-0018-02,metformin,missing,once daily,2023-05-16,2024-09-27,encounter note,started_before_or_near_symptom_onset
+CG-0019,MED-CG-0019-01,metformin,,QD,2023-07-16,,patient-reported,started_before_or_near_symptom_onset
+CG-0019,MED-CG-0019-02,lisinopril,10 mg,daily,2023-06-20,,synthetic med list,started_before_or_near_symptom_onset
+CG-0020,MED-CG-0020-01,lisinopril,unknown,once daily,unknown,,patient-reported,started_before_or_near_symptom_onset
+CG-0021,MED-CG-0021-01,atorvastatin,20mg,daily,2023-05-14,,patient-reported,started_after_symptom_onset
+CG-0021,MED-CG-0021-02,ferrous sulfate,325-mg,1x/day,2023-03-18,,encounter note,started_before_or_near_symptom_onset
+CG-0022,MED-CG-0022-01,metformin,500 mg,qday,2022-12-19,,patient-reported,started_after_symptom_onset
+CG-0023,MED-CG-0023-01,metformin,500 MG,QD,2023-05-09,,patient-reported,started_before_or_near_symptom_onset
+CG-0024,MED-CG-0024-01,metformin,500 mg,unknown,2023-02-19,,synthetic med list,started_after_symptom_onset
+CG-0025,MED-CG-0025-01,metformin,500mg,,2023-04-04,,encounter note,started_before_or_near_symptom_onset
+CG-0025,MED-CG-0025-02,lisinopril,10 mg,twice daily,2023-02-09,2023-08-15,patient-reported,started_before_or_near_symptom_onset
+CG-0026,MED-CG-0026-01,metformin,500 mg,daily,2023-07-24,,patient-reported,started_before_or_near_symptom_onset
+CG-0026,MED-CG-0026-02,vitamin D,1000 IU,once daily,2022-10-28,,patient-reported,started_after_symptom_onset
+CG-0027,MED-CG-0027-01,metformin,500 mg,once daily,2023-09-04,,patient-reported,started_before_or_near_symptom_onset
+CG-0027,MED-CG-0027-02,lisinopril,10 mg,1x/day,2023-09-18,,patient-reported,started_before_or_near_symptom_onset
+CG-0028,MED-CG-0028-01,metformin,500 mg,daily,2023-01-10,,synthetic med list,started_before_or_near_symptom_onset
+CG-0028,MED-CG-0028-02,lisinopril,10 mg,once daily,2022-10-13,,patient-reported,started_after_symptom_onset
+CG-0028,MED-CG-0028-03,vitamin D,1000-IU,BID,2023-08-06,,patient-reported,started_before_or_near_symptom_onset
+CG-0029,MED-CG-0029-01,metformin,500 MG,QD,2022-11-27,,patient-reported,started_after_symptom_onset
+CG-0029,MED-CG-0029-02,lisinopril,10 mg,daily,2022-12-06,,encounter note,started_after_symptom_onset
+CG-0029,MED-CG-0029-03,omeprazole,unknown,qday,2022-12-15,,patient-reported,started_after_symptom_onset
+CG-0030,MED-CG-0030-01,lisinopril,10mg,unknown,2023-08-04,,patient-reported,started_before_or_near_symptom_onset
+CG-0030,MED-CG-0030-02,acetaminophen,500 MG,1x/day,2023-03-11,2023-08-09,encounter note,started_after_symptom_onset
+CG-0032,MED-CG-0032-01,metformin,unknown,once daily,2023-01-12,,patient-reported,started_before_or_near_symptom_onset
+CG-0034,MED-CG-0034-01,metformin,500 mg,daily,2023-02-20,,patient-reported,started_before_or_near_symptom_onset
+CG-0035,MED-CG-0035-01,metformin,,missing,2023-01-12,,patient-reported,started_before_or_near_symptom_onset
+CG-0035,MED-CG-0035-02,ferrous sulfate,,daily,2023-01-01,,encounter note,started_before_or_near_symptom_onset
+CG-0036,MED-CG-0036-01,metformin,500mg,1x/day,2023-04-20,,patient-reported,started_before_or_near_symptom_onset
+CG-0036,MED-CG-0036-02,lisinopril,10-mg,once daily,,,patient-reported,started_before_or_near_symptom_onset
+CG-0036,MED-CG-0036-03,ibuprofen,unknown,daily,2023-09-05,,patient-reported,started_before_or_near_symptom_onset
+CG-0041,MED-CG-0041-01,lisinopril,10-mg,unknown,2023-01-09,,patient-reported,started_before_or_near_symptom_onset
+CG-0041,MED-CG-0041-02,ibuprofen,unknown,daily,2023-02-19,2023-06-03,patient-reported,started_before_or_near_symptom_onset
+CG-0042,MED-CG-0042-01,metformin,500mg,once daily,2023-01-14,2023-09-30,patient-reported,started_before_or_near_symptom_onset
+CG-0045,MED-CG-0045-01,vitamin D,1000 IU,once daily,2023-02-08,,synthetic med list,started_before_or_near_symptom_onset
+CG-0045,MED-CG-0045-02,atorvastatin,20 mg,once daily,2023-05-16,2024-05-07,patient-reported,started_before_or_near_symptom_onset
+CG-0046,MED-CG-0046-01,metformin,500 mg,unknown,2023-03-20,,patient-reported,started_before_or_near_symptom_onset
+CG-0047,MED-CG-0047-01,metformin,500 mg,unknown,2022-09-11,,synthetic med list,started_after_symptom_onset
+CG-0047,MED-CG-0047-02,lisinopril,,unknown,2023-03-22,2024-05-08,patient-reported,started_before_or_near_symptom_onset
+CG-0049,MED-CG-0049-01,metformin,500 mg,None,2022-12-09,,patient-reported,started_after_symptom_onset
+CG-0050,MED-CG-0050-01,lisinopril,10 mg,once daily,2023-06-23,,patient-reported,started_before_or_near_symptom_onset
+CG-0050,MED-CG-0050-02,ferrous sulfate,325 mg,twice daily,2023-08-01,,synthetic med list,started_before_or_near_symptom_onset
+CG-0051,MED-CG-0051-01,lisinopril,10 MG,once daily,unknown,,synthetic med list,started_before_or_near_symptom_onset
+CG-0051,MED-CG-0051-02,atorvastatin,20mg,daily,2023-04-20,,patient-reported,started_after_symptom_onset
+CG-0051,MED-CG-0051-03,metformin,500-mg,,unknown,,patient-reported,started_before_or_near_symptom_onset
+CG-0052,MED-CG-0052-01,lisinopril,,daily,2023-02-19,,patient-reported,started_before_or_near_symptom_onset
+CG-0052,MED-CG-0052-02,ibuprofen,400mg,daily,2022-11-26,,patient-reported,started_after_symptom_onset
+CG-0053,MED-CG-0053-01,atorvastatin,,twice daily,2023-01-10,,synthetic med list,started_after_symptom_onset
+CG-0055,MED-CG-0055-01,lisinopril,10 mg,daily,2023-06-20,2024-07-28,encounter note,started_before_or_near_symptom_onset
+CG-0056,MED-CG-0056-01,lisinopril,,1x/day,2023-05-22,,patient-reported,started_before_or_near_symptom_onset
+CG-0057,MED-CG-0057-01,atorvastatin,,QD,2022-07-18,,patient-reported,started_after_symptom_onset
+CG-0057,MED-CG-0057-02,metformin,500-mg,once daily,2022-08-27,,synthetic med list,started_after_symptom_onset
+CG-0058,MED-CG-0058-01,lisinopril,10 mg,None,2023-06-03,,synthetic med list,started_before_or_near_symptom_onset
+CG-0058,MED-CG-0058-02,omeprazole,20 mg,once daily,2023-01-12,,patient-reported,started_before_or_near_symptom_onset
+CG-0058,MED-CG-0058-03,ferrous sulfate,unknown,,2023-02-15,,patient-reported,started_after_symptom_onset
+CG-0059,MED-CG-0059-01,atorvastatin,20 mg,twice daily,2023-05-18,,patient-reported,started_after_symptom_onset
+CG-0061,MED-CG-0061-01,lisinopril,10-mg,qday,2023-05-07,,synthetic med list,started_before_or_near_symptom_onset
+CG-0063,MED-CG-0063-01,levothyroxine,50 MCG,,2023-02-05,2024-07-06,patient-reported,started_before_or_near_symptom_onset
+CG-0064,MED-CG-0064-01,lisinopril,10 mg,unknown,2023-01-18,,patient-reported,started_before_or_near_symptom_onset
+CG-0066,MED-CG-0066-01,atorvastatin,20mg,BID,2023-04-06,,encounter note,started_before_or_near_symptom_onset
+CG-0067,MED-CG-0067-01,lisinopril,10 mg,1x/day,None,,encounter note,started_before_or_near_symptom_onset
+CG-0067,MED-CG-0067-02,omeprazole,unknown,once daily,2023-04-24,,patient-reported,started_before_or_near_symptom_onset
+CG-0069,MED-CG-0069-01,lisinopril,10 mg,unknown,2023-08-14,2024-11-21,patient-reported,started_before_or_near_symptom_onset
+CG-0069,MED-CG-0069-02,ferrous sulfate,325mg,qday,2023-02-15,2024-06-03,synthetic med list,started_before_or_near_symptom_onset
+CG-0069,MED-CG-0069-03,acetaminophen,,unknown,2023-06-18,2024-03-26,synthetic med list,started_before_or_near_symptom_onset
+CG-0070,MED-CG-0070-01,lisinopril,10 mg,daily,2023-08-11,,synthetic med list,started_before_or_near_symptom_onset
+CG-0071,MED-CG-0071-01,atorvastatin,20mg,qday,2023-04-21,,encounter note,started_before_or_near_symptom_onset
+CG-0071,MED-CG-0071-02,lisinopril,10 MG,missing,2023-01-23,,synthetic med list,started_before_or_near_symptom_onset
+CG-0073,MED-CG-0073-01,lisinopril,10 mg,daily,2023-06-13,,patient-reported,started_before_or_near_symptom_onset
+CG-0074,MED-CG-0074-01,atorvastatin,unknown,,2023-06-13,,patient-reported,started_before_or_near_symptom_onset
+CG-0074,MED-CG-0074-02,metformin,,unknown,2023-01-12,,patient-reported,started_before_or_near_symptom_onset
+CG-0075,MED-CG-0075-01,lisinopril,unknown,once daily,2023-06-15,,patient-reported,started_before_or_near_symptom_onset
+CG-0075,MED-CG-0075-02,atorvastatin,,once daily,missing,,patient-reported,started_after_symptom_onset
+CG-0076,MED-CG-0076-01,lisinopril,10 mg,once daily,2023-08-22,,synthetic med list,started_before_or_near_symptom_onset
+CG-0077,MED-CG-0077-01,acetaminophen,500 mg,daily,2023-05-15,,patient-reported,started_before_or_near_symptom_onset
+CG-0077,MED-CG-0077-02,metformin,500 mg,QD,missing,,synthetic med list,started_before_or_near_symptom_onset
+CG-0078,MED-CG-0078-01,atorvastatin,20 mg,BID,2023-09-10,,synthetic med list,started_before_or_near_symptom_onset
+CG-0078,MED-CG-0078-02,acetaminophen,500 mg,1x/day,2023-07-15,,synthetic med list,started_before_or_near_symptom_onset
+CG-0079,MED-CG-0079-01,lisinopril,10-mg,daily,2023-08-08,2024-10-03,patient-reported,started_before_or_near_symptom_onset
+CG-0080,MED-CG-0080-01,lisinopril,10mg,daily,2023-02-21,,encounter note,started_before_or_near_symptom_onset
+CG-0081,MED-CG-0081-01,lisinopril,10 mg,QD,2023-02-01,2023-10-27,encounter note,started_after_symptom_onset
+CG-0081,MED-CG-0081-02,ibuprofen,400 mg,qday,2023-01-13,,patient-reported,started_after_symptom_onset
+CG-0082,MED-CG-0082-01,lisinopril,unknown,daily,2023-02-12,,synthetic med list,started_before_or_near_symptom_onset
+CG-0082,MED-CG-0082-02,metformin,500mg,missing,2023-03-08,2023-12-20,encounter note,started_before_or_near_symptom_onset
+CG-0083,MED-CG-0083-01,lisinopril,unknown,daily,2023-01-09,,encounter note,started_after_symptom_onset
+CG-0084,MED-CG-0084-01,atorvastatin,20 mg,once daily,2023-08-02,2023-10-11,patient-reported,started_before_or_near_symptom_onset
+CG-0084,MED-CG-0084-02,ibuprofen,400-mg,qday,2023-04-04,,encounter note,started_before_or_near_symptom_onset
+CG-0085,MED-CG-0085-01,lisinopril,10 mg,twice daily,2023-09-20,2024-03-08,encounter note,started_before_or_near_symptom_onset
+CG-0087,MED-CG-0087-01,lisinopril,missing,None,2023-05-23,,encounter note,started_before_or_near_symptom_onset
+CG-0088,MED-CG-0088-01,atorvastatin,20 mg,once daily,2023-06-06,,synthetic med list,started_before_or_near_symptom_onset
+CG-0088,MED-CG-0088-02,levothyroxine,50 mcg,QD,2023-02-16,,patient-reported,started_before_or_near_symptom_onset
+CG-0090,MED-CG-0090-01,lisinopril,10 MG,once daily,2023-03-15,2023-10-24,synthetic med list,started_before_or_near_symptom_onset
+CG-0090,MED-CG-0090-02,atorvastatin,20-mg,unknown,2023-01-19,2024-03-06,encounter note,started_after_symptom_onset
+CG-0090,MED-CG-0090-03,missing,500 mg,daily,2023-02-02,,synthetic med list,started_before_or_near_symptom_onset
+CG-0091,MED-CG-0091-01,lisinopril,10 MG,QD,None,,patient-reported,started_before_or_near_symptom_onset
+CG-0091,MED-CG-0091-02,metformin,,unknown,2023-06-02,,patient-reported,started_after_symptom_onset
+CG-0091,MED-CG-0091-03,atorvastatin,20mg,1x/day,2023-05-04,,patient-reported,started_before_or_near_symptom_onset
+CG-0092,MED-CG-0092-01,lisinopril,10 mg,qday,2023-02-06,,patient-reported,started_after_symptom_onset
+CG-0093,MED-CG-0093-01,atorvastatin,None,once daily,2022-11-28,,encounter note,started_after_symptom_onset
+CG-0093,MED-CG-0093-02,lisinopril,10 mg,once daily,2023-09-11,,patient-reported,started_before_or_near_symptom_onset
+CG-0094,MED-CG-0094-01,lisinopril,unknown,once daily,2023-01-23,,encounter note,started_before_or_near_symptom_onset
+CG-0095,MED-CG-0095-01,atorvastatin,unknown,1x/day,2023-03-22,,synthetic med list,started_before_or_near_symptom_onset
+CG-0097,MED-CG-0097-01,atorvastatin,20 mg,daily,2023-09-12,,patient-reported,started_before_or_near_symptom_onset
+CG-0097,MED-CG-0097-02,levothyroxine,50 mcg,once daily,2023-07-12,,encounter note,started_before_or_near_symptom_onset
+CG-0097,MED-CG-0097-03,omeprazole,20 mg,BID,2022-12-08,,patient-reported,started_after_symptom_onset
+CG-0098,MED-CG-0098-01,lisinopril,10 MG,1x/day,2022-11-26,,patient-reported,started_after_symptom_onset
+CG-0098,MED-CG-0098-02,atorvastatin,20 mg,qday,2023-01-18,,synthetic med list,started_before_or_near_symptom_onset
+CG-0098,MED-CG-0098-03,omeprazole,None,1x/day,2022-11-28,,synthetic med list,started_after_symptom_onset
+CG-0099,MED-CG-0099-01,atorvastatin,unknown,,2023-03-22,,synthetic med list,started_before_or_near_symptom_onset
+CG-0103,MED-CG-0103-01,lisinopril,10mg,twice daily,2023-02-13,,synthetic med list,started_before_or_near_symptom_onset
+CG-0104,MED-CG-0104-01,lisinopril,10mg,daily,2023-07-11,,encounter note,started_before_or_near_symptom_onset
+CG-0106,MED-CG-0106-01,ibuprofen,unknown,1x/day,2023-02-28,,patient-reported,started_after_symptom_onset
+CG-0106,MED-CG-0106-02,ferrous sulfate,325mg,daily,2023-08-03,,encounter note,started_before_or_near_symptom_onset
+CG-0106,MED-CG-0106-03,levothyroxine,,,2023-04-11,,patient-reported,started_after_symptom_onset
+CG-0109,MED-CG-0109-01,lisinopril,10mg,twice daily,2023-03-24,2023-07-23,encounter note,started_before_or_near_symptom_onset
+CG-0110,MED-CG-0110-01,lisinopril,10 mg,daily,2023-04-05,,patient-reported,started_before_or_near_symptom_onset
+CG-0111,MED-CG-0111-01,lisinopril,unknown,None,2022-12-19,,synthetic med list,started_after_symptom_onset
+CG-0112,MED-CG-0112-01,unknown,400 mg,qday,2023-02-24,,encounter note,started_after_symptom_onset
+CG-0113,MED-CG-0113-01,lisinopril,10mg,unknown,2023-02-13,,patient-reported,started_before_or_near_symptom_onset
+CG-0113,MED-CG-0113-02,ibuprofen,400mg,,2023-04-23,2023-07-26,patient-reported,started_after_symptom_onset
+CG-0114,MED-CG-0114-01,lisinopril,10 MG,,2023-03-06,,patient-reported,started_after_symptom_onset
+CG-0114,MED-CG-0114-02,ibuprofen,unknown,1x/day,2023-09-12,,patient-reported,started_before_or_near_symptom_onset
+CG-0115,MED-CG-0115-01,lisinopril,10 mg,daily,,,synthetic med list,started_before_or_near_symptom_onset
+CG-0116,MED-CG-0116-01,lisinopril,10mg,twice daily,2023-03-01,,patient-reported,started_before_or_near_symptom_onset
+CG-0118,MED-CG-0118-01,lisinopril,,twice daily,2023-04-19,,patient-reported,started_before_or_near_symptom_onset
+CG-0119,MED-CG-0119-01,lisinopril,unknown,daily,2023-07-23,,patient-reported,started_before_or_near_symptom_onset
+CG-0120,MED-CG-0120-01,lisinopril,unknown,qday,2023-09-19,2024-02-16,patient-reported,started_before_or_near_symptom_onset
+CG-0121,MED-CG-0121-01,,20-mg,daily,2023-04-04,,patient-reported,started_before_or_near_symptom_onset
+CG-0123,MED-CG-0123-01,lisinopril,10 mg,daily,2023-08-09,,patient-reported,started_before_or_near_symptom_onset
+CG-0124,MED-CG-0124-01,lisinopril,10 mg,1x/day,2022-12-01,,encounter note,started_after_symptom_onset
+CG-0124,MED-CG-0124-02,ibuprofen,None,daily,2023-01-05,,patient-reported,started_after_symptom_onset
+CG-0126,MED-CG-0126-01,lisinopril,10 mg,daily,2023-05-14,,encounter note,started_before_or_near_symptom_onset
+CG-0126,MED-CG-0126-02,metformin,500 MG,unknown,2023-05-24,,patient-reported,started_before_or_near_symptom_onset
+CG-0127,MED-CG-0127-01,lisinopril,,qday,2023-01-05,,patient-reported,started_before_or_near_symptom_onset
+CG-0127,MED-CG-0127-02,ibuprofen,400mg,twice daily,2023-05-10,,patient-reported,started_before_or_near_symptom_onset
+CG-0130,MED-CG-0130-01,lisinopril,missing,once daily,2023-01-06,2024-02-26,encounter note,started_before_or_near_symptom_onset
+CG-0131,MED-CG-0131-01,lisinopril,10-mg,daily,2023-01-01,,patient-reported,started_before_or_near_symptom_onset
+CG-0132,MED-CG-0132-01,ibuprofen,400mg,daily,2022-11-14,,patient-reported,started_after_symptom_onset
+CG-0132,MED-CG-0132-02,atorvastatin,20 mg,1x/day,2023-08-13,,encounter note,started_before_or_near_symptom_onset
+CG-0132,MED-CG-0132-03,ferrous sulfate,325mg,,2023-03-22,,patient-reported,started_before_or_near_symptom_onset
+CG-0133,MED-CG-0133-01,lisinopril,,,2023-04-02,,patient-reported,started_before_or_near_symptom_onset
+CG-0134,MED-CG-0134-01,lisinopril,10-mg,,2022-10-09,,patient-reported,started_after_symptom_onset
+CG-0134,MED-CG-0134-02,acetaminophen,500mg,unknown,2022-09-15,,patient-reported,started_after_symptom_onset
+CG-0136,MED-CG-0136-01,missing,,qday,2023-06-20,,synthetic med list,started_before_or_near_symptom_onset
+CG-0136,MED-CG-0136-02,ferrous sulfate,325mg,daily,2023-03-12,,synthetic med list,started_after_symptom_onset
+CG-0136,MED-CG-0136-03,lisinopril,10 MG,once daily,2023-07-23,,encounter note,started_before_or_near_symptom_onset
+CG-0139,MED-CG-0139-01,lisinopril,,once daily,2023-02-11,,synthetic med list,started_before_or_near_symptom_onset
+CG-0140,MED-CG-0140-01,lisinopril,10mg,unknown,2023-02-18,,patient-reported,started_before_or_near_symptom_onset
+CG-0142,MED-CG-0142-01,lisinopril,10 mg,once daily,2023-08-21,,patient-reported,started_before_or_near_symptom_onset
+CG-0142,MED-CG-0142-02,ferrous sulfate,325 MG,QD,2023-03-03,,synthetic med list,started_before_or_near_symptom_onset
+CG-0143,MED-CG-0143-01,lisinopril,10mg,missing,2023-05-12,,patient-reported,started_before_or_near_symptom_onset
+CG-0144,MED-CG-0144-01,ibuprofen,400 MG,once daily,2023-03-05,,patient-reported,started_before_or_near_symptom_onset
+CG-0144,MED-CG-0144-02,omeprazole,20 mg,missing,2023-02-08,,patient-reported,started_before_or_near_symptom_onset
+CG-0145,MED-CG-0145-01,lisinopril,unknown,once daily,2023-02-10,,patient-reported,started_after_symptom_onset
+CG-0145,MED-CG-0145-02,ibuprofen,400 mg,unknown,2023-01-13,,patient-reported,started_before_or_near_symptom_onset
+CG-0147,MED-CG-0147-01,lisinopril,10 mg,twice daily,2023-01-01,,synthetic med list,started_before_or_near_symptom_onset
+CG-0148,MED-CG-0148-01,lisinopril,10 mg,qday,2023-07-09,,patient-reported,started_before_or_near_symptom_onset
+CG-0149,MED-CG-0149-01,ibuprofen,400-mg,twice daily,2023-03-19,2023-12-11,patient-reported,started_after_symptom_onset
+CG-0149,MED-CG-0149-02,ferrous sulfate,325 MG,qday,2023-05-03,,patient-reported,started_before_or_near_symptom_onset
+CG-0150,MED-CG-0150-01,ibuprofen,400 mg,,2023-06-02,,patient-reported,started_before_or_near_symptom_onset
+CG-0150,MED-CG-0150-02,atorvastatin,20mg,QD,2023-01-21,,synthetic med list,started_before_or_near_symptom_onset
+CG-0150,MED-CG-0150-03,ferrous sulfate,325-mg,daily,2023-07-18,2024-08-09,patient-reported,started_before_or_near_symptom_onset
+CG-0151,MED-CG-0151-01,atorvastatin,20 MG,daily,2023-01-26,,synthetic med list,started_after_symptom_onset
+CG-0151,MED-CG-0151-02,acetaminophen,500 mg,once daily,2023-08-07,,encounter note,started_before_or_near_symptom_onset
+CG-0152,MED-CG-0152-01,atorvastatin,20 mg,qday,2022-12-03,,synthetic med list,started_after_symptom_onset
+CG-0153,MED-CG-0153-01,atorvastatin,20-mg,qday,2023-06-13,2023-10-07,patient-reported,started_before_or_near_symptom_onset
+CG-0154,MED-CG-0154-01,atorvastatin,unknown,daily,2023-02-16,,patient-reported,started_before_or_near_symptom_onset
+CG-0155,MED-CG-0155-01,atorvastatin,20 MG,QD,2023-04-13,,encounter note,started_before_or_near_symptom_onset
+CG-0155,MED-CG-0155-02,acetaminophen,500 MG,daily,2023-08-15,,encounter note,started_before_or_near_symptom_onset
+CG-0155,MED-CG-0155-03,omeprazole,20mg,unknown,None,,encounter note,started_after_symptom_onset
+CG-0156,MED-CG-0156-01,atorvastatin,20 mg,daily,2023-06-12,,patient-reported,started_before_or_near_symptom_onset
+CG-0157,MED-CG-0157-01,atorvastatin,20 MG,once daily,2023-09-14,,encounter note,started_before_or_near_symptom_onset
+CG-0158,MED-CG-0158-01,atorvastatin,20 mg,daily,2023-03-05,,patient-reported,started_before_or_near_symptom_onset
+CG-0159,MED-CG-0159-01,acetaminophen,500 mg,once daily,2023-03-08,,synthetic med list,started_before_or_near_symptom_onset
+CG-0159,MED-CG-0159-02,omeprazole,20mg,once daily,2023-03-04,2024-03-16,encounter note,started_before_or_near_symptom_onset
+CG-0160,MED-CG-0160-01,atorvastatin,20 MG,daily,2023-01-20,,encounter note,started_before_or_near_symptom_onset
+CG-0160,MED-CG-0160-02,acetaminophen,500 mg,twice daily,2023-01-11,,synthetic med list,started_before_or_near_symptom_onset
+CG-0161,MED-CG-0161-01,lisinopril,10 mg,missing,2023-07-08,,synthetic med list,started_before_or_near_symptom_onset
+CG-0161,MED-CG-0161-02,atorvastatin,20mg,daily,2022-12-13,,patient-reported,started_after_symptom_onset
+CG-0162,MED-CG-0162-01,atorvastatin,20 mg,once daily,2023-05-06,,patient-reported,started_before_or_near_symptom_onset
+CG-0162,MED-CG-0162-02,acetaminophen,None,unknown,2023-05-11,,encounter note,started_before_or_near_symptom_onset
+CG-0162,MED-CG-0162-03,vitamin D,1000IU,once daily,2023-07-07,,patient-reported,started_before_or_near_symptom_onset
+CG-0163,MED-CG-0163-01,atorvastatin,20 mg,unknown,,,patient-reported,started_before_or_near_symptom_onset
+CG-0163,MED-CG-0163-02,acetaminophen,500 mg,twice daily,2023-01-24,,synthetic med list,started_after_symptom_onset
+CG-0164,MED-CG-0164-01,atorvastatin,20 mg,,2023-09-15,,encounter note,started_before_or_near_symptom_onset
+CG-0164,MED-CG-0164-02,acetaminophen,500mg,once daily,2023-06-18,,encounter note,started_before_or_near_symptom_onset
+CG-0166,MED-CG-0166-01,acetaminophen,unknown,unknown,2023-06-10,2024-02-23,patient-reported,started_before_or_near_symptom_onset
+CG-0169,MED-CG-0169-01,acetaminophen,,daily,2023-02-08,,encounter note,started_before_or_near_symptom_onset
+CG-0170,MED-CG-0170-01,atorvastatin,unknown,once daily,2023-08-20,,patient-reported,started_before_or_near_symptom_onset
+CG-0171,MED-CG-0171-01,atorvastatin,20mg,None,2023-01-08,2024-01-21,synthetic med list,started_after_symptom_onset
+CG-0172,MED-CG-0172-01,atorvastatin,20 mg,,2022-12-11,,patient-reported,started_after_symptom_onset
+CG-0172,MED-CG-0172-02,acetaminophen,500mg,twice daily,2023-01-11,,patient-reported,started_after_symptom_onset
+CG-0173,MED-CG-0173-01,atorvastatin,20 mg,daily,2023-08-06,,synthetic med list,started_before_or_near_symptom_onset
+CG-0174,MED-CG-0174-01,atorvastatin,unknown,once daily,2023-07-17,,encounter note,started_before_or_near_symptom_onset
+CG-0174,MED-CG-0174-02,acetaminophen,500 mg,QD,2023-03-17,,patient-reported,started_before_or_near_symptom_onset
+CG-0174,MED-CG-0174-03,ferrous sulfate,325 mg,qday,2023-06-18,,patient-reported,started_before_or_near_symptom_onset
+CG-0175,MED-CG-0175-01,atorvastatin,None,qday,2023-01-03,,patient-reported,started_after_symptom_onset
+CG-0176,MED-CG-0176-01,acetaminophen,500 mg,qday,2023-07-23,,patient-reported,started_before_or_near_symptom_onset
+CG-0177,MED-CG-0177-01,acetaminophen,unknown,QD,2023-05-15,,patient-reported,started_before_or_near_symptom_onset
+CG-0178,MED-CG-0178-01,atorvastatin,20mg,None,2023-01-24,2024-05-17,patient-reported,started_before_or_near_symptom_onset
+CG-0179,MED-CG-0179-01,atorvastatin,20mg,daily,2023-02-04,,patient-reported,started_after_symptom_onset
+CG-0180,MED-CG-0180-01,atorvastatin,20 mg,once daily,2023-05-21,,patient-reported,started_before_or_near_symptom_onset
+CG-0180,MED-CG-0180-02,ibuprofen,,BID,2023-09-12,,encounter note,started_before_or_near_symptom_onset
+CG-0180,MED-CG-0180-03,levothyroxine,unknown,missing,2023-01-16,2023-06-16,patient-reported,started_after_symptom_onset
+CG-0181,MED-CG-0181-01,lisinopril,10mg,daily,,,patient-reported,started_before_or_near_symptom_onset
+CG-0182,MED-CG-0182-01,acetaminophen,500mg,,2023-07-02,,synthetic med list,started_before_or_near_symptom_onset
+CG-0183,MED-CG-0183-01,atorvastatin,missing,qday,2023-02-17,,synthetic med list,started_before_or_near_symptom_onset
+CG-0183,MED-CG-0183-02,acetaminophen,unknown,1x/day,2023-07-14,2024-08-07,synthetic med list,started_before_or_near_symptom_onset
+CG-0184,MED-CG-0184-01,atorvastatin,20 mg,qday,2023-04-02,,patient-reported,started_before_or_near_symptom_onset
+CG-0184,MED-CG-0184-02,acetaminophen,500mg,daily,2022-09-14,2023-05-10,synthetic med list,started_after_symptom_onset
+CG-0185,MED-CG-0185-01,atorvastatin,20 mg,qday,2022-12-05,,patient-reported,started_after_symptom_onset
+CG-0187,MED-CG-0187-01,atorvastatin,None,once daily,2023-04-08,,encounter note,started_before_or_near_symptom_onset
+CG-0187,MED-CG-0187-02,acetaminophen,500 mg,once daily,2023-01-06,,patient-reported,started_before_or_near_symptom_onset
+CG-0188,MED-CG-0188-01,atorvastatin,20mg,daily,2023-01-15,,synthetic med list,started_before_or_near_symptom_onset
+CG-0189,MED-CG-0189-01,atorvastatin,20mg,unknown,2023-02-06,,synthetic med list,started_before_or_near_symptom_onset
+CG-0190,MED-CG-0190-01,atorvastatin,20mg,QD,2023-01-23,2024-05-19,patient-reported,started_after_symptom_onset
+CG-0191,MED-CG-0191-01,atorvastatin,,twice daily,2023-01-16,,synthetic med list,started_before_or_near_symptom_onset
+CG-0191,MED-CG-0191-02,acetaminophen,500 MG,,2022-12-03,,synthetic med list,started_after_symptom_onset
+CG-0191,MED-CG-0191-03,metformin,500 MG,daily,2023-07-11,,encounter note,started_before_or_near_symptom_onset
+CG-0192,MED-CG-0192-01,atorvastatin,,BID,None,,synthetic med list,started_before_or_near_symptom_onset
+CG-0193,MED-CG-0193-01,atorvastatin,20-mg,twice daily,2023-01-17,,encounter note,started_before_or_near_symptom_onset
+CG-0194,MED-CG-0194-01,atorvastatin,,1x/day,2023-08-06,,patient-reported,started_before_or_near_symptom_onset
+CG-0194,MED-CG-0194-02,acetaminophen,500 mg,daily,2022-12-18,,encounter note,started_after_symptom_onset
+CG-0195,MED-CG-0195-01,,20 mg,twice daily,2023-08-15,,encounter note,started_before_or_near_symptom_onset
+CG-0195,MED-CG-0195-02,ferrous sulfate,325mg,daily,2023-05-23,,encounter note,started_before_or_near_symptom_onset
+CG-0196,MED-CG-0196-01,atorvastatin,20 mg,twice daily,2023-05-22,,patient-reported,started_before_or_near_symptom_onset
+CG-0197,MED-CG-0197-01,atorvastatin,20mg,,2023-05-08,,encounter note,started_before_or_near_symptom_onset
+CG-0197,MED-CG-0197-02,acetaminophen,,once daily,2022-12-30,2023-03-02,synthetic med list,started_after_symptom_onset
+CG-0197,MED-CG-0197-03,missing,400 mg,1x/day,2023-09-16,,patient-reported,started_before_or_near_symptom_onset
+CG-0198,MED-CG-0198-01,atorvastatin,20 MG,daily,2022-12-27,,patient-reported,started_after_symptom_onset
+CG-0199,MED-CG-0199-01,atorvastatin,20 MG,,2022-09-02,,encounter note,started_after_symptom_onset
+CG-0200,MED-CG-0200-01,acetaminophen,500 mg,once daily,2022-12-17,2023-11-04,synthetic med list,started_after_symptom_onset
+CG-0201,MED-CG-0201-01,omeprazole,unknown,1x/day,2023-08-20,,synthetic med list,started_before_or_near_symptom_onset
+CG-0202,MED-CG-0202-01,vitamin D,1000IU,,2023-05-16,,patient-reported,started_before_or_near_symptom_onset
+CG-0203,MED-CG-0203-01,ferrous sulfate,325mg,,2023-05-05,,synthetic med list,started_before_or_near_symptom_onset
+CG-0204,MED-CG-0204-01,ferrous sulfate,,1x/day,2022-12-26,,patient-reported,started_after_symptom_onset
+CG-0205,MED-CG-0205-01,ferrous sulfate,unknown,unknown,2022-12-19,,patient-reported,started_after_symptom_onset
+CG-0205,MED-CG-0205-02,vitamin D,1000 IU,once daily,2023-09-23,,patient-reported,started_before_or_near_symptom_onset
+CG-0205,MED-CG-0205-03,ibuprofen,400 mg,daily,2023-02-24,,patient-reported,started_before_or_near_symptom_onset
+CG-0206,MED-CG-0206-01,ferrous sulfate,325mg,once daily,2023-08-10,,patient-reported,started_before_or_near_symptom_onset
+CG-0207,MED-CG-0207-01,ferrous sulfate,325 MG,daily,2023-06-12,,synthetic med list,started_before_or_near_symptom_onset
+CG-0207,MED-CG-0207-02,metformin,500 mg,missing,2023-01-12,,synthetic med list,started_before_or_near_symptom_onset
+CG-0208,MED-CG-0208-01,ferrous sulfate,325mg,once daily,2023-02-01,2024-01-23,synthetic med list,started_before_or_near_symptom_onset
+CG-0210,MED-CG-0210-01,ferrous sulfate,325 mg,once daily,2023-03-20,,synthetic med list,started_before_or_near_symptom_onset
+CG-0210,MED-CG-0210-02,vitamin D,1000IU,once daily,2023-04-12,,patient-reported,started_before_or_near_symptom_onset
+CG-0211,MED-CG-0211-01,ferrous sulfate,325-mg,daily,2022-12-23,,synthetic med list,started_after_symptom_onset
+CG-0211,MED-CG-0211-02,vitamin D,unknown,,2023-07-18,,encounter note,started_before_or_near_symptom_onset
+CG-0211,MED-CG-0211-03,atorvastatin,unknown,unknown,2023-08-10,,patient-reported,started_before_or_near_symptom_onset
+CG-0212,MED-CG-0212-01,ferrous sulfate,325-mg,QD,2023-03-22,,patient-reported,started_before_or_near_symptom_onset
+CG-0212,MED-CG-0212-02,vitamin D,1000 IU,once daily,2023-02-12,2023-11-15,encounter note,started_before_or_near_symptom_onset
+CG-0212,MED-CG-0212-03,omeprazole,20mg,None,2023-01-17,,patient-reported,started_before_or_near_symptom_onset
+CG-0213,MED-CG-0213-01,vitamin D,1000IU,qday,2023-07-16,,patient-reported,started_before_or_near_symptom_onset
+CG-0214,MED-CG-0214-01,vitamin D,1000-IU,1x/day,2023-02-04,,patient-reported,started_after_symptom_onset
+CG-0214,MED-CG-0214-02,ibuprofen,400 mg,daily,2023-03-10,,patient-reported,started_after_symptom_onset
+CG-0215,MED-CG-0215-01,ferrous sulfate,,missing,2023-02-01,,patient-reported,started_before_or_near_symptom_onset
+CG-0216,MED-CG-0216-01,ferrous sulfate,325 mg,daily,2023-04-08,2024-01-05,patient-reported,started_before_or_near_symptom_onset
+CG-0218,MED-CG-0218-01,ferrous sulfate,325mg,once daily,2022-12-10,,patient-reported,started_after_symptom_onset
+CG-0218,MED-CG-0218-02,acetaminophen,500 mg,None,2023-07-17,,synthetic med list,started_before_or_near_symptom_onset
+CG-0219,MED-CG-0219-01,vitamin D,1000 IU,1x/day,2023-06-02,2024-03-01,patient-reported,started_before_or_near_symptom_onset
+CG-0219,MED-CG-0219-02,ibuprofen,400 mg,1x/day,2023-07-10,,synthetic med list,started_before_or_near_symptom_onset
+CG-0220,MED-CG-0220-01,ferrous sulfate,325-mg,BID,2023-06-13,,patient-reported,started_before_or_near_symptom_onset
+CG-0221,MED-CG-0221-01,ferrous sulfate,325-mg,qday,2023-01-13,,encounter note,started_before_or_near_symptom_onset
+CG-0221,MED-CG-0221-02,vitamin D,1000 IU,QD,2022-10-06,2023-08-19,patient-reported,started_after_symptom_onset
+CG-0222,MED-CG-0222-01,ferrous sulfate,325 mg,missing,2023-04-02,,patient-reported,started_before_or_near_symptom_onset
+CG-0222,MED-CG-0222-02,vitamin D,1000 IU,QD,2023-02-16,,patient-reported,started_before_or_near_symptom_onset
+CG-0223,MED-CG-0223-01,levothyroxine,,qday,2023-08-05,,patient-reported,started_before_or_near_symptom_onset
+CG-0223,MED-CG-0223-02,metformin,500mg,once daily,2022-11-14,,patient-reported,started_after_symptom_onset
+CG-0223,MED-CG-0223-03,atorvastatin,20 mg,,2023-04-20,,synthetic med list,started_before_or_near_symptom_onset
+CG-0224,MED-CG-0224-01,ferrous sulfate,,missing,2023-01-24,,patient-reported,started_before_or_near_symptom_onset
+CG-0225,MED-CG-0225-01,vitamin D,1000 IU,twice daily,2023-02-19,,synthetic med list,started_after_symptom_onset
+CG-0226,MED-CG-0226-01,ferrous sulfate,325 mg,once daily,2023-01-01,,patient-reported,started_after_symptom_onset
+CG-0228,MED-CG-0228-01,omeprazole,unknown,once daily,2023-06-10,2023-11-01,synthetic med list,started_before_or_near_symptom_onset
+CG-0228,MED-CG-0228-02,vitamin D,1000 IU,once daily,2023-04-03,2024-03-11,synthetic med list,started_after_symptom_onset
+CG-0228,MED-CG-0228-03,acetaminophen,unknown,twice daily,2023-03-10,,patient-reported,started_after_symptom_onset
+CG-0230,MED-CG-0230-01,ferrous sulfate,325mg,daily,2023-06-11,2024-03-18,synthetic med list,started_before_or_near_symptom_onset
+CG-0230,MED-CG-0230-02,omeprazole,20 mg,once daily,2023-07-22,,encounter note,started_before_or_near_symptom_onset
+CG-0231,MED-CG-0231-01,ferrous sulfate,,qday,2023-04-24,,patient-reported,started_before_or_near_symptom_onset
+CG-0231,MED-CG-0231-02,vitamin D,1000IU,daily,missing,,synthetic med list,started_before_or_near_symptom_onset
+CG-0233,MED-CG-0233-01,ferrous sulfate,325mg,daily,2023-04-03,,synthetic med list,started_before_or_near_symptom_onset
+CG-0235,MED-CG-0235-01,ferrous sulfate,325mg,twice daily,2023-09-17,,synthetic med list,started_before_or_near_symptom_onset
+CG-0236,MED-CG-0236-01,metformin,500mg,daily,2023-05-03,,patient-reported,started_before_or_near_symptom_onset
+CG-0236,MED-CG-0236-02,ferrous sulfate,325 MG,once daily,2023-09-22,,patient-reported,started_before_or_near_symptom_onset
+CG-0237,MED-CG-0237-01,ferrous sulfate,325mg,unknown,2023-02-02,,patient-reported,started_after_symptom_onset
+CG-0238,MED-CG-0238-01,vitamin D,,missing,2022-11-03,,synthetic med list,started_after_symptom_onset
+CG-0240,MED-CG-0240-01,ferrous sulfate,325mg,,2023-08-20,,patient-reported,started_before_or_near_symptom_onset
+CG-0241,MED-CG-0241-01,None,325mg,BID,2023-05-10,,patient-reported,started_before_or_near_symptom_onset
+CG-0241,MED-CG-0241-02,vitamin D,1000 IU,qday,2023-08-19,2024-10-04,synthetic med list,started_before_or_near_symptom_onset
+CG-0242,MED-CG-0242-01,ferrous sulfate,325 MG,twice daily,2023-02-01,,synthetic med list,started_before_or_near_symptom_onset
+CG-0242,MED-CG-0242-02,vitamin D,1000 IU,,2023-07-01,2024-10-15,patient-reported,started_before_or_near_symptom_onset
+CG-0243,MED-CG-0243-01,ferrous sulfate,missing,,2023-02-02,,synthetic med list,started_before_or_near_symptom_onset
+CG-0244,MED-CG-0244-01,vitamin D,missing,daily,2023-05-18,,patient-reported,started_before_or_near_symptom_onset
+CG-0244,MED-CG-0244-02,lisinopril,10 mg,unknown,2023-09-09,,encounter note,started_before_or_near_symptom_onset
+CG-0244,MED-CG-0244-03,levothyroxine,,1x/day,2023-09-15,2024-09-28,synthetic med list,started_before_or_near_symptom_onset
+CG-0246,MED-CG-0246-01,vitamin D,unknown,daily,2023-03-19,,patient-reported,started_before_or_near_symptom_onset
+CG-0246,MED-CG-0246-02,atorvastatin,unknown,once daily,2022-12-30,,synthetic med list,started_after_symptom_onset
+CG-0246,MED-CG-0246-03,ferrous sulfate,325mg,once daily,2023-01-23,2024-06-18,synthetic med list,started_before_or_near_symptom_onset
+CG-0247,MED-CG-0247-01,ferrous sulfate,325 MG,unknown,2022-12-30,,patient-reported,started_after_symptom_onset
+CG-0248,MED-CG-0248-01,ferrous sulfate,unknown,qday,2023-07-10,,synthetic med list,started_before_or_near_symptom_onset
+CG-0248,MED-CG-0248-02,vitamin D,missing,twice daily,None,,encounter note,started_after_symptom_onset
+CG-0249,MED-CG-0249-01,ferrous sulfate,325 mg,daily,2023-04-05,,patient-reported,started_before_or_near_symptom_onset
+CG-0249,MED-CG-0249-02,vitamin D,1000 IU,BID,2023-07-15,,patient-reported,started_before_or_near_symptom_onset
+CG-0249,MED-CG-0249-03,atorvastatin,20 mg,once daily,2023-05-16,,patient-reported,started_before_or_near_symptom_onset
+CG-0250,MED-CG-0250-01,vitamin D,,daily,2023-05-21,2024-01-03,encounter note,started_before_or_near_symptom_onset
+CG-0250,MED-CG-0250-02,ferrous sulfate,unknown,qday,2023-04-03,,synthetic med list,started_before_or_near_symptom_onset
+CG-0251,MED-CG-0251-01,vitamin D,1000 IU,qday,2023-02-05,2023-05-19,patient-reported,started_before_or_near_symptom_onset
+CG-0251,MED-CG-0251-02,ibuprofen,400 mg,,2023-09-22,,patient-reported,started_before_or_near_symptom_onset
+CG-0252,MED-CG-0252-01,levothyroxine,50mcg,daily,2023-02-11,,patient-reported,started_before_or_near_symptom_onset
+CG-0253,MED-CG-0253-01,vitamin D,1000IU,BID,2023-02-15,2023-11-25,patient-reported,started_before_or_near_symptom_onset
+CG-0254,MED-CG-0254-01,levothyroxine,50 MCG,daily,2023-04-18,,synthetic med list,started_after_symptom_onset
+CG-0254,MED-CG-0254-02,acetaminophen,500mg,,,,patient-reported,started_after_symptom_onset
+CG-0256,MED-CG-0256-01,atorvastatin,20mg,,2023-03-24,,synthetic med list,started_before_or_near_symptom_onset
+CG-0256,MED-CG-0256-02,ibuprofen,400-mg,daily,2023-08-10,,patient-reported,started_before_or_near_symptom_onset
+CG-0257,MED-CG-0257-01,levothyroxine,,daily,2023-02-24,,patient-reported,started_before_or_near_symptom_onset
+CG-0257,MED-CG-0257-02,vitamin D,1000-IU,,2023-01-22,,encounter note,started_before_or_near_symptom_onset
+CG-0257,MED-CG-0257-03,atorvastatin,20 MG,unknown,2022-09-25,,encounter note,started_after_symptom_onset
+CG-0258,MED-CG-0258-01,levothyroxine,50 mcg,daily,2023-05-07,,patient-reported,started_before_or_near_symptom_onset
+CG-0258,MED-CG-0258-02,vitamin D,1000IU,daily,2023-01-16,,synthetic med list,started_before_or_near_symptom_onset
+CG-0259,MED-CG-0259-01,levothyroxine,unknown,None,2023-03-20,2023-06-07,encounter note,started_before_or_near_symptom_onset
+CG-0259,MED-CG-0259-02,vitamin D,1000 IU,BID,2023-05-06,,encounter note,started_before_or_near_symptom_onset
+CG-0259,MED-CG-0259-03,atorvastatin,20 MG,1x/day,2023-06-04,,synthetic med list,started_before_or_near_symptom_onset
+CG-0260,MED-CG-0260-01,atorvastatin,20 mg,None,2023-04-04,,patient-reported,started_before_or_near_symptom_onset
+CG-0261,MED-CG-0261-01,levothyroxine,50mcg,1x/day,2023-07-17,2024-11-25,patient-reported,started_before_or_near_symptom_onset
+CG-0265,MED-CG-0265-01,levothyroxine,unknown,1x/day,2023-06-06,,synthetic med list,started_before_or_near_symptom_onset
+CG-0265,MED-CG-0265-02,vitamin D,1000IU,twice daily,2023-09-07,2024-10-25,patient-reported,started_before_or_near_symptom_onset
+CG-0266,MED-CG-0266-01,levothyroxine,50mcg,daily,2023-05-08,2024-06-10,synthetic med list,started_before_or_near_symptom_onset
+CG-0267,MED-CG-0267-01,levothyroxine,50mcg,1x/day,2023-06-16,,synthetic med list,started_before_or_near_symptom_onset
+CG-0267,MED-CG-0267-02,vitamin D,1000 IU,daily,2023-04-08,,synthetic med list,started_before_or_near_symptom_onset
+CG-0267,MED-CG-0267-03,acetaminophen,500mg,qday,2023-06-17,,patient-reported,started_before_or_near_symptom_onset
+CG-0268,MED-CG-0268-01,levothyroxine,50 mcg,None,2023-03-22,,synthetic med list,started_after_symptom_onset
+CG-0268,MED-CG-0268-02,ibuprofen,400 mg,qday,2023-05-05,2024-04-01,synthetic med list,started_before_or_near_symptom_onset
+CG-0269,MED-CG-0269-01,metformin,None,qday,2023-08-21,,patient-reported,started_before_or_near_symptom_onset
+CG-0269,MED-CG-0269-02,acetaminophen,,unknown,2023-04-01,,synthetic med list,started_before_or_near_symptom_onset
+CG-0270,MED-CG-0270-01,levothyroxine,50 MCG,qday,2023-09-17,,synthetic med list,started_before_or_near_symptom_onset
+CG-0270,MED-CG-0270-02,vitamin D,1000IU,QD,,,patient-reported,started_before_or_near_symptom_onset
+CG-0270,MED-CG-0270-03,acetaminophen,500 MG,,2023-05-16,2023-07-16,patient-reported,started_before_or_near_symptom_onset
+CG-0273,MED-CG-0273-01,levothyroxine,50 mcg,once daily,2023-02-17,2023-07-21,synthetic med list,started_after_symptom_onset
+CG-0274,MED-CG-0274-01,levothyroxine,,daily,2023-06-24,,patient-reported,started_before_or_near_symptom_onset
+CG-0274,MED-CG-0274-02,vitamin D,1000 IU,once daily,2022-10-04,2023-01-03,synthetic med list,started_after_symptom_onset
+CG-0274,MED-CG-0274-03,ferrous sulfate,325 mg,,2023-04-05,,patient-reported,started_before_or_near_symptom_onset
+CG-0275,MED-CG-0275-01,levothyroxine,50-mcg,once daily,2023-01-12,,patient-reported,started_before_or_near_symptom_onset
+CG-0276,MED-CG-0276-01,levothyroxine,missing,,2023-01-09,,patient-reported,started_after_symptom_onset
+CG-0277,MED-CG-0277-01,vitamin D,unknown,daily,2023-02-09,,encounter note,started_before_or_near_symptom_onset
+CG-0278,MED-CG-0278-01,vitamin D,1000IU,qday,None,,patient-reported,started_before_or_near_symptom_onset
+CG-0279,MED-CG-0279-01,levothyroxine,50 MCG,unknown,2022-11-05,,patient-reported,started_after_symptom_onset
+CG-0279,MED-CG-0279-02,vitamin D,1000 IU,daily,2023-02-01,,synthetic med list,started_before_or_near_symptom_onset
+CG-0280,MED-CG-0280-01,levothyroxine,50mcg,QD,2023-01-20,,synthetic med list,started_before_or_near_symptom_onset
+CG-0281,MED-CG-0281-01,vitamin D,1000-IU,daily,2023-09-06,,patient-reported,started_before_or_near_symptom_onset
+CG-0281,MED-CG-0281-02,ibuprofen,400 mg,qday,2023-06-11,,encounter note,started_before_or_near_symptom_onset
+CG-0284,MED-CG-0284-01,levothyroxine,,1x/day,2023-02-04,,encounter note,started_before_or_near_symptom_onset
+CG-0284,MED-CG-0284-02,ferrous sulfate,unknown,missing,2023-06-11,,patient-reported,started_before_or_near_symptom_onset
+CG-0284,MED-CG-0284-03,omeprazole,None,qday,2023-01-02,,patient-reported,started_before_or_near_symptom_onset
+CG-0285,MED-CG-0285-01,atorvastatin,20 MG,daily,2022-12-06,,patient-reported,started_after_symptom_onset
+CG-0287,MED-CG-0287-01,levothyroxine,50 MCG,,2023-02-11,,patient-reported,started_before_or_near_symptom_onset
+CG-0287,MED-CG-0287-02,vitamin D,1000 IU,qday,2023-03-21,,patient-reported,started_before_or_near_symptom_onset
+CG-0288,MED-CG-0288-01,levothyroxine,50 mcg,daily,2023-01-21,2023-08-22,synthetic med list,started_after_symptom_onset
+CG-0288,MED-CG-0288-02,atorvastatin,20mg,once daily,2023-06-08,,synthetic med list,started_before_or_near_symptom_onset
+CG-0289,MED-CG-0289-01,levothyroxine,50mcg,1x/day,2023-06-09,,patient-reported,started_before_or_near_symptom_onset
+CG-0290,MED-CG-0290-01,vitamin D,1000IU,daily,2023-03-21,,synthetic med list,started_before_or_near_symptom_onset
+CG-0291,MED-CG-0291-01,vitamin D,1000 IU,qday,2023-01-02,,patient-reported,started_before_or_near_symptom_onset
+CG-0292,MED-CG-0292-01,levothyroxine,,daily,2022-11-28,,patient-reported,started_after_symptom_onset
+CG-0293,MED-CG-0293-01,levothyroxine,50 mcg,once daily,2023-01-02,,patient-reported,started_after_symptom_onset
+CG-0293,MED-CG-0293-02,ibuprofen,400 mg,BID,2023-01-12,,synthetic med list,started_before_or_near_symptom_onset
+CG-0293,MED-CG-0293-03,ferrous sulfate,325 mg,daily,2023-03-18,,synthetic med list,started_before_or_near_symptom_onset
+CG-0294,MED-CG-0294-01,vitamin D,,,2023-07-18,,patient-reported,started_before_or_near_symptom_onset
+CG-0294,MED-CG-0294-02,ibuprofen,400 mg,unknown,2023-02-20,2024-03-12,synthetic med list,started_before_or_near_symptom_onset
+CG-0295,MED-CG-0295-01,levothyroxine,,,2023-03-13,,synthetic med list,started_before_or_near_symptom_onset
+CG-0296,MED-CG-0296-01,levothyroxine,50 mcg,once daily,2023-02-24,,patient-reported,started_after_symptom_onset
+CG-0297,MED-CG-0297-01,levothyroxine,50 MCG,once daily,2022-10-25,,encounter note,started_after_symptom_onset
+CG-0297,MED-CG-0297-02,vitamin D,unknown,missing,,,synthetic med list,started_before_or_near_symptom_onset
+CG-0298,MED-CG-0298-01,levothyroxine,50mcg,twice daily,2023-02-19,2023-07-04,patient-reported,started_before_or_near_symptom_onset
+CG-0298,MED-CG-0298-02,acetaminophen,500 mg,1x/day,2023-01-14,,encounter note,started_before_or_near_symptom_onset
+CG-0299,MED-CG-0299-01,levothyroxine,unknown,qday,2022-09-11,,patient-reported,started_after_symptom_onset
+CG-0299,MED-CG-0299-02,acetaminophen,None,qday,2022-10-16,,synthetic med list,started_after_symptom_onset
+CG-0299,MED-CG-0299-03,metformin,500mg,once daily,None,,patient-reported,started_after_symptom_onset
+CG-0300,MED-CG-0300-01,vitamin D,1000 IU,,2023-03-07,,patient-reported,started_before_or_near_symptom_onset
+CG-0300,MED-CG-0300-02,acetaminophen,500 mg,daily,2023-04-22,,patient-reported,started_before_or_near_symptom_onset
+CG-0301,MED-CG-0301-01,ibuprofen,400mg,daily,2022-11-13,,patient-reported,started_after_symptom_onset
+CG-0301,MED-CG-0301-02,omeprazole,20mg,qday,2023-09-14,,patient-reported,started_before_or_near_symptom_onset
+CG-0301,MED-CG-0301-03,acetaminophen,500mg,None,2023-04-13,,encounter note,started_before_or_near_symptom_onset
+CG-0302,MED-CG-0302-01,atorvastatin,20mg,QD,2023-08-02,,synthetic med list,started_before_or_near_symptom_onset
+CG-0302,MED-CG-0302-02,ibuprofen,400-mg,BID,2023-09-15,2023-11-20,patient-reported,started_before_or_near_symptom_onset
+CG-0302,MED-CG-0302-03,omeprazole,20-mg,daily,2023-04-01,2023-05-25,synthetic med list,started_before_or_near_symptom_onset
+CG-0302,MED-CG-0302-04,lisinopril,10-mg,daily,2023-05-17,2024-09-14,patient-reported,started_before_or_near_symptom_onset
+CG-0303,MED-CG-0303-01,ibuprofen,400 mg,,2023-03-09,2024-06-24,patient-reported,started_after_symptom_onset
+CG-0303,MED-CG-0303-02,ferrous sulfate,325mg,1x/day,2023-01-04,2023-06-20,encounter note,started_before_or_near_symptom_onset
+CG-0304,MED-CG-0304-01,atorvastatin,20 MG,unknown,missing,,patient-reported,started_before_or_near_symptom_onset
+CG-0304,MED-CG-0304-02,ibuprofen,400 MG,unknown,2023-07-12,,encounter note,started_before_or_near_symptom_onset
+CG-0304,MED-CG-0304-03,omeprazole,20 mg,BID,2023-08-05,,patient-reported,started_before_or_near_symptom_onset
+CG-0304,MED-CG-0304-04,lisinopril,10-mg,once daily,2023-02-17,,patient-reported,started_before_or_near_symptom_onset
+CG-0305,MED-CG-0305-01,atorvastatin,20mg,once daily,2023-03-04,,patient-reported,started_before_or_near_symptom_onset
+CG-0305,MED-CG-0305-02,ibuprofen,400mg,daily,2023-05-22,2023-08-01,synthetic med list,started_before_or_near_symptom_onset
+CG-0305,MED-CG-0305-03,vitamin D,unknown,once daily,2023-08-16,,patient-reported,started_before_or_near_symptom_onset
+CG-0306,MED-CG-0306-01,ibuprofen,400 mg,once daily,2023-07-03,,patient-reported,started_before_or_near_symptom_onset
+CG-0306,MED-CG-0306-02,omeprazole,20 mg,daily,2023-04-23,,patient-reported,started_before_or_near_symptom_onset
+CG-0306,MED-CG-0306-03,vitamin D,unknown,once daily,2023-03-12,,synthetic med list,started_before_or_near_symptom_onset
+CG-0307,MED-CG-0307-01,atorvastatin,missing,unknown,2023-03-21,,patient-reported,started_before_or_near_symptom_onset
+CG-0307,MED-CG-0307-02,ibuprofen,,QD,2023-09-16,,synthetic med list,started_before_or_near_symptom_onset
+CG-0308,MED-CG-0308-01,atorvastatin,,unknown,2023-03-13,,patient-reported,started_before_or_near_symptom_onset
+CG-0308,MED-CG-0308-02,ibuprofen,400-mg,,2023-04-01,,synthetic med list,started_before_or_near_symptom_onset
+CG-0308,MED-CG-0308-03,omeprazole,unknown,once daily,2022-12-19,,encounter note,started_after_symptom_onset
+CG-0309,MED-CG-0309-01,atorvastatin,20mg,daily,2023-06-14,,encounter note,started_before_or_near_symptom_onset
+CG-0309,MED-CG-0309-02,ibuprofen,400mg,daily,2023-08-10,,patient-reported,started_before_or_near_symptom_onset
+CG-0310,MED-CG-0310-01,atorvastatin,None,qday,2023-02-05,,encounter note,started_after_symptom_onset
+CG-0310,MED-CG-0310-02,omeprazole,20 MG,daily,2023-05-24,,patient-reported,started_before_or_near_symptom_onset
+CG-0310,MED-CG-0310-03,ibuprofen,missing,,2023-05-11,2024-05-04,patient-reported,started_before_or_near_symptom_onset
+CG-0311,MED-CG-0311-01,atorvastatin,20 MG,qday,2023-01-03,,synthetic med list,started_before_or_near_symptom_onset
+CG-0311,MED-CG-0311-02,,unknown,once daily,2023-02-15,,patient-reported,started_after_symptom_onset
+CG-0312,MED-CG-0312-01,atorvastatin,20mg,BID,2023-01-15,,patient-reported,started_before_or_near_symptom_onset
+CG-0312,MED-CG-0312-02,,,daily,2023-01-12,,patient-reported,started_before_or_near_symptom_onset
+CG-0312,MED-CG-0312-03,omeprazole,unknown,,2023-03-18,,synthetic med list,started_before_or_near_symptom_onset
+CG-0313,MED-CG-0313-01,omeprazole,20 mg,QD,2023-03-05,,patient-reported,started_before_or_near_symptom_onset
+CG-0313,MED-CG-0313-02,lisinopril,10mg,daily,2023-08-02,2024-03-07,synthetic med list,started_before_or_near_symptom_onset
+CG-0314,MED-CG-0314-01,ibuprofen,400 MG,1x/day,2023-01-02,,encounter note,started_before_or_near_symptom_onset
+CG-0314,MED-CG-0314-02,omeprazole,20 mg,missing,2023-04-17,,patient-reported,started_before_or_near_symptom_onset
+CG-0314,MED-CG-0314-03,levothyroxine,50 mcg,qday,2023-05-17,,synthetic med list,started_before_or_near_symptom_onset
+CG-0315,MED-CG-0315-01,atorvastatin,unknown,None,2023-05-01,,synthetic med list,started_before_or_near_symptom_onset
+CG-0315,MED-CG-0315-02,ibuprofen,missing,qday,2023-03-24,2024-01-17,patient-reported,started_before_or_near_symptom_onset
+CG-0315,MED-CG-0315-03,levothyroxine,50 mcg,missing,2022-12-20,,patient-reported,started_after_symptom_onset
+CG-0316,MED-CG-0316-01,atorvastatin,,once daily,2023-09-01,,encounter note,started_before_or_near_symptom_onset
+CG-0316,MED-CG-0316-02,ibuprofen,400 mg,qday,2023-04-22,2024-03-19,patient-reported,started_before_or_near_symptom_onset
+CG-0316,MED-CG-0316-03,acetaminophen,500-mg,qday,2022-12-13,,encounter note,started_after_symptom_onset
+CG-0317,MED-CG-0317-01,ibuprofen,400 mg,qday,,,patient-reported,started_before_or_near_symptom_onset
+CG-0317,MED-CG-0317-02,omeprazole,20 MG,unknown,2023-04-22,2024-04-30,patient-reported,started_before_or_near_symptom_onset
+CG-0317,MED-CG-0317-03,atorvastatin,20 MG,qday,2022-10-02,,encounter note,started_after_symptom_onset
+CG-0317,MED-CG-0317-04,acetaminophen,500 MG,once daily,2023-05-03,,patient-reported,started_before_or_near_symptom_onset
+CG-0318,MED-CG-0318-01,ibuprofen,400 MG,QD,,,patient-reported,started_after_symptom_onset
+CG-0318,MED-CG-0318-02,omeprazole,unknown,1x/day,2023-05-16,,synthetic med list,started_before_or_near_symptom_onset
+CG-0318,MED-CG-0318-03,levothyroxine,50-mcg,1x/day,2023-09-03,,patient-reported,started_before_or_near_symptom_onset
+CG-0319,MED-CG-0319-01,omeprazole,missing,daily,2023-06-16,,synthetic med list,started_before_or_near_symptom_onset
+CG-0319,MED-CG-0319-02,levothyroxine,,QD,2023-04-07,,synthetic med list,started_before_or_near_symptom_onset
+CG-0319,MED-CG-0319-03,ferrous sulfate,,BID,,,patient-reported,started_before_or_near_symptom_onset
+CG-0320,MED-CG-0320-01,atorvastatin,,twice daily,2023-06-15,,synthetic med list,started_before_or_near_symptom_onset
+CG-0320,MED-CG-0320-02,omeprazole,20mg,unknown,2023-01-19,,patient-reported,started_after_symptom_onset
+CG-0321,MED-CG-0321-01,atorvastatin,None,daily,2023-03-15,,encounter note,started_after_symptom_onset
+CG-0321,MED-CG-0321-02,omeprazole,20-mg,daily,2023-02-22,,patient-reported,started_before_or_near_symptom_onset
+CG-0322,MED-CG-0322-01,atorvastatin,20 mg,once daily,2023-04-11,,synthetic med list,started_before_or_near_symptom_onset
+CG-0322,MED-CG-0322-02,omeprazole,20 mg,once daily,2023-04-08,,patient-reported,started_before_or_near_symptom_onset
+CG-0322,MED-CG-0322-03,levothyroxine,50-mcg,daily,2023-09-05,,patient-reported,started_before_or_near_symptom_onset
+CG-0323,MED-CG-0323-01,atorvastatin,20 mg,daily,2023-08-06,,patient-reported,started_before_or_near_symptom_onset
+CG-0323,MED-CG-0323-02,ibuprofen,400 MG,qday,2023-05-08,,patient-reported,started_after_symptom_onset
+CG-0324,MED-CG-0324-01,atorvastatin,20mg,once daily,2023-02-27,,encounter note,started_after_symptom_onset
+CG-0324,MED-CG-0324-02,ibuprofen,400 MG,daily,2023-05-22,2023-08-14,patient-reported,started_before_or_near_symptom_onset
+CG-0324,MED-CG-0324-03,omeprazole,unknown,once daily,2023-01-18,2023-11-16,synthetic med list,started_before_or_near_symptom_onset
+CG-0324,MED-CG-0324-04,levothyroxine,50 mcg,daily,2023-03-14,,patient-reported,started_before_or_near_symptom_onset
+CG-0325,MED-CG-0325-01,atorvastatin,20 MG,qday,2023-03-17,,synthetic med list,started_before_or_near_symptom_onset
+CG-0325,MED-CG-0325-02,ibuprofen,,once daily,2023-04-13,,synthetic med list,started_before_or_near_symptom_onset
+CG-0325,MED-CG-0325-03,metformin,500mg,daily,2023-04-09,,patient-reported,started_after_symptom_onset
+CG-0325,MED-CG-0325-04,levothyroxine,50-mcg,once daily,2023-02-06,,patient-reported,started_before_or_near_symptom_onset
+CG-0326,MED-CG-0326-01,ibuprofen,unknown,None,2023-08-18,2024-07-20,encounter note,started_before_or_near_symptom_onset
+CG-0326,MED-CG-0326-02,omeprazole,20 mg,once daily,None,,synthetic med list,started_before_or_near_symptom_onset
+CG-0326,MED-CG-0326-03,metformin,unknown,qday,2023-04-14,2024-02-19,encounter note,started_before_or_near_symptom_onset
+CG-0327,MED-CG-0327-01,atorvastatin,None,unknown,2022-09-27,,patient-reported,started_after_symptom_onset
+CG-0327,MED-CG-0327-02,ibuprofen,400 mg,,2023-04-16,,synthetic med list,started_before_or_near_symptom_onset
+CG-0328,MED-CG-0328-01,,20 mg,daily,,,patient-reported,started_before_or_near_symptom_onset
+CG-0328,MED-CG-0328-02,ibuprofen,400mg,unknown,2023-08-10,2023-12-31,patient-reported,started_before_or_near_symptom_onset
+CG-0328,MED-CG-0328-03,omeprazole,20 mg,once daily,2023-06-11,,patient-reported,started_before_or_near_symptom_onset
+CG-0328,MED-CG-0328-04,vitamin D,1000 IU,QD,2023-04-01,2024-05-07,synthetic med list,started_before_or_near_symptom_onset
+CG-0329,MED-CG-0329-01,missing,unknown,,2023-01-21,,patient-reported,started_after_symptom_onset
+CG-0329,MED-CG-0329-02,ferrous sulfate,325mg,QD,2023-02-11,,patient-reported,started_after_symptom_onset
+CG-0330,MED-CG-0330-01,atorvastatin,20 mg,1x/day,2023-09-10,,encounter note,started_before_or_near_symptom_onset
+CG-0330,MED-CG-0330-02,ibuprofen,400mg,once daily,2023-07-12,,synthetic med list,started_before_or_near_symptom_onset
+CG-0331,MED-CG-0331-01,ibuprofen,missing,once daily,2023-05-20,,patient-reported,started_before_or_near_symptom_onset
+CG-0331,MED-CG-0331-02,omeprazole,unknown,daily,2023-03-21,,synthetic med list,started_after_symptom_onset
+CG-0331,MED-CG-0331-03,ferrous sulfate,325 mg,1x/day,2023-03-16,,synthetic med list,started_before_or_near_symptom_onset
+CG-0332,MED-CG-0332-01,atorvastatin,20 mg,BID,2022-12-25,,synthetic med list,started_after_symptom_onset
+CG-0332,MED-CG-0332-02,ibuprofen,400mg,missing,2023-09-05,,synthetic med list,started_before_or_near_symptom_onset
+CG-0333,MED-CG-0333-01,ibuprofen,400-mg,daily,2023-08-14,,patient-reported,started_before_or_near_symptom_onset
+CG-0333,MED-CG-0333-02,omeprazole,20-mg,QD,2023-05-19,,encounter note,started_before_or_near_symptom_onset
+CG-0333,MED-CG-0333-03,vitamin D,1000 IU,twice daily,2023-02-17,,patient-reported,started_before_or_near_symptom_onset
+CG-0334,MED-CG-0334-01,ibuprofen,400mg,once daily,2023-06-14,2024-09-02,patient-reported,started_before_or_near_symptom_onset
+CG-0334,MED-CG-0334-02,lisinopril,unknown,once daily,2022-10-13,,synthetic med list,started_after_symptom_onset
+CG-0334,MED-CG-0334-03,ferrous sulfate,,,2023-08-03,,synthetic med list,started_before_or_near_symptom_onset
+CG-0334,MED-CG-0334-04,atorvastatin,20 mg,once daily,missing,,encounter note,started_before_or_near_symptom_onset
+CG-0335,MED-CG-0335-01,omeprazole,20 mg,qday,2022-09-28,2023-12-24,encounter note,started_after_symptom_onset
+CG-0335,MED-CG-0335-02,metformin,500 mg,once daily,2022-10-27,2023-06-10,synthetic med list,started_after_symptom_onset
+CG-0335,MED-CG-0335-03,ibuprofen,unknown,1x/day,2023-02-18,,patient-reported,started_before_or_near_symptom_onset
+CG-0335,MED-CG-0335-04,acetaminophen,500-mg,daily,2022-10-23,,patient-reported,started_after_symptom_onset
+CG-0336,MED-CG-0336-01,atorvastatin,20-mg,daily,2023-03-11,,encounter note,started_before_or_near_symptom_onset
+CG-0336,MED-CG-0336-02,ibuprofen,400mg,unknown,2023-06-23,,patient-reported,started_before_or_near_symptom_onset
+CG-0336,MED-CG-0336-03,ferrous sulfate,325 MG,qday,2023-05-01,,patient-reported,started_before_or_near_symptom_onset
+CG-0337,MED-CG-0337-01,atorvastatin,unknown,None,2022-11-10,,patient-reported,started_after_symptom_onset
+CG-0337,MED-CG-0337-02,ibuprofen,400 mg,daily,2023-02-14,,encounter note,started_before_or_near_symptom_onset
+CG-0337,MED-CG-0337-03,vitamin D,1000IU,BID,2023-09-09,,synthetic med list,started_before_or_near_symptom_onset
+CG-0338,MED-CG-0338-01,lisinopril,10mg,daily,2023-09-16,,encounter note,started_before_or_near_symptom_onset
+CG-0338,MED-CG-0338-02,omeprazole,unknown,QD,2023-01-09,,encounter note,started_before_or_near_symptom_onset
+CG-0338,MED-CG-0338-03,metformin,unknown,,2023-05-23,,synthetic med list,started_before_or_near_symptom_onset
+CG-0339,MED-CG-0339-01,atorvastatin,20 mg,,2023-03-02,,encounter note,started_before_or_near_symptom_onset
+CG-0339,MED-CG-0339-02,ibuprofen,400 mg,None,2023-03-06,2023-07-14,patient-reported,started_before_or_near_symptom_onset
+CG-0339,MED-CG-0339-03,omeprazole,20mg,daily,2023-08-06,,synthetic med list,started_before_or_near_symptom_onset
+CG-0340,MED-CG-0340-01,atorvastatin,missing,QD,2023-01-11,,patient-reported,started_before_or_near_symptom_onset
+CG-0340,MED-CG-0340-02,acetaminophen,500-mg,qday,2022-11-27,2023-12-10,synthetic med list,started_after_symptom_onset
+CG-0340,MED-CG-0340-03,ferrous sulfate,,twice daily,2023-08-15,,patient-reported,started_before_or_near_symptom_onset
+CG-0341,MED-CG-0341-01,,400mg,,2023-07-09,,encounter note,started_before_or_near_symptom_onset
+CG-0341,MED-CG-0341-02,atorvastatin,,once daily,2023-06-12,,patient-reported,started_before_or_near_symptom_onset
+CG-0342,MED-CG-0342-01,atorvastatin,unknown,1x/day,,,encounter note,started_before_or_near_symptom_onset
+CG-0342,MED-CG-0342-02,ibuprofen,,daily,2023-08-15,2024-02-04,encounter note,started_before_or_near_symptom_onset
+CG-0342,MED-CG-0342-03,omeprazole,20 MG,daily,2023-05-05,,encounter note,started_before_or_near_symptom_onset
+CG-0343,MED-CG-0343-01,atorvastatin,20 mg,daily,2022-09-04,,synthetic med list,started_after_symptom_onset
+CG-0343,MED-CG-0343-02,ibuprofen,400mg,daily,2023-07-16,,patient-reported,started_before_or_near_symptom_onset
+CG-0343,MED-CG-0343-03,omeprazole,20mg,qday,2023-09-06,,patient-reported,started_before_or_near_symptom_onset
+CG-0344,MED-CG-0344-01,atorvastatin,20 MG,once daily,2023-07-01,,encounter note,started_before_or_near_symptom_onset
+CG-0344,MED-CG-0344-02,omeprazole,20 MG,once daily,2023-07-12,,patient-reported,started_before_or_near_symptom_onset
+CG-0344,MED-CG-0344-03,levothyroxine,50mcg,once daily,2023-09-10,,synthetic med list,started_before_or_near_symptom_onset
+CG-0345,MED-CG-0345-01,atorvastatin,,None,2023-08-15,,patient-reported,started_before_or_near_symptom_onset
+CG-0345,MED-CG-0345-02,ibuprofen,400 mg,qday,2023-01-17,,patient-reported,started_after_symptom_onset
+CG-0345,MED-CG-0345-03,omeprazole,20mg,qday,2023-04-15,,patient-reported,started_before_or_near_symptom_onset
+CG-0346,MED-CG-0346-01,atorvastatin,,None,,,synthetic med list,started_before_or_near_symptom_onset
+CG-0346,MED-CG-0346-02,ibuprofen,400 mg,daily,2023-02-19,2023-10-07,synthetic med list,started_before_or_near_symptom_onset
+CG-0347,MED-CG-0347-01,atorvastatin,20mg,qday,2022-10-10,,patient-reported,started_after_symptom_onset
+CG-0347,MED-CG-0347-02,acetaminophen,,daily,2023-07-19,,patient-reported,started_before_or_near_symptom_onset
+CG-0347,MED-CG-0347-03,,325 mg,1x/day,2023-08-06,,patient-reported,started_before_or_near_symptom_onset
+CG-0348,MED-CG-0348-01,atorvastatin,20 mg,qday,,,patient-reported,started_before_or_near_symptom_onset
+CG-0348,MED-CG-0348-02,ibuprofen,missing,once daily,2023-06-10,,synthetic med list,started_before_or_near_symptom_onset
+CG-0348,MED-CG-0348-03,metformin,500 mg,once daily,2023-08-14,2024-04-05,patient-reported,started_before_or_near_symptom_onset
+CG-0349,MED-CG-0349-01,omeprazole,20 MG,QD,2023-03-17,,patient-reported,started_before_or_near_symptom_onset
+CG-0349,MED-CG-0349-02,ibuprofen,,,2023-04-19,,patient-reported,started_before_or_near_symptom_onset
+CG-0349,MED-CG-0349-03,metformin,500mg,,2023-08-15,,encounter note,started_before_or_near_symptom_onset
+CG-0350,MED-CG-0350-01,atorvastatin,20 mg,qday,2023-06-03,,synthetic med list,started_before_or_near_symptom_onset
+CG-0350,MED-CG-0350-02,omeprazole,,daily,2023-06-15,,patient-reported,started_before_or_near_symptom_onset
+CG-0350,MED-CG-0350-03,vitamin D,1000 IU,once daily,2023-07-22,,encounter note,started_before_or_near_symptom_onset
+CG-0351,MED-CG-0351-01,ibuprofen,400mg,once daily,2023-09-20,2024-01-28,encounter note,started_before_or_near_symptom_onset
+CG-0351,MED-CG-0351-02,acetaminophen,500mg,missing,2023-05-18,,encounter note,started_before_or_near_symptom_onset
+CG-0352,MED-CG-0352-01,ibuprofen,unknown,daily,,,encounter note,started_before_or_near_symptom_onset
+CG-0353,MED-CG-0353-01,acetaminophen,500-mg,once daily,2023-07-01,,patient-reported,started_before_or_near_symptom_onset
+CG-0354,MED-CG-0354-01,ibuprofen,None,,2023-09-12,,patient-reported,started_before_or_near_symptom_onset
+CG-0355,MED-CG-0355-01,vitamin D,1000 IU,BID,2023-06-07,2023-12-17,synthetic med list,started_before_or_near_symptom_onset
+CG-0355,MED-CG-0355-02,lisinopril,10 MG,daily,2023-01-14,,encounter note,started_before_or_near_symptom_onset
+CG-0355,MED-CG-0355-03,metformin,,twice daily,2023-09-22,,patient-reported,started_before_or_near_symptom_onset
+CG-0357,MED-CG-0357-01,ibuprofen,None,unknown,2023-06-08,2024-10-22,encounter note,started_before_or_near_symptom_onset
+CG-0358,MED-CG-0358-01,lisinopril,10mg,unknown,2022-12-03,,synthetic med list,started_after_symptom_onset
+CG-0359,MED-CG-0359-01,ibuprofen,400 MG,unknown,2023-03-07,,patient-reported,started_before_or_near_symptom_onset
+CG-0361,MED-CG-0361-01,ibuprofen,400 mg,qday,2023-01-15,,patient-reported,started_before_or_near_symptom_onset
+CG-0362,MED-CG-0362-01,ibuprofen,400mg,qday,2023-09-07,,patient-reported,started_before_or_near_symptom_onset
+CG-0363,MED-CG-0363-01,ibuprofen,400 mg,daily,2023-06-17,2024-10-27,patient-reported,started_before_or_near_symptom_onset
+CG-0364,MED-CG-0364-01,ibuprofen,400 mg,QD,,,synthetic med list,started_before_or_near_symptom_onset
+CG-0365,MED-CG-0365-01,ibuprofen,400 MG,QD,2023-01-24,,encounter note,started_before_or_near_symptom_onset
+CG-0366,MED-CG-0366-01,ibuprofen,400 MG,daily,2023-07-20,2023-10-10,patient-reported,started_before_or_near_symptom_onset
+CG-0366,MED-CG-0366-02,acetaminophen,500 MG,QD,2023-06-13,,encounter note,started_before_or_near_symptom_onset
+CG-0367,MED-CG-0367-01,ibuprofen,400mg,daily,2023-05-02,,encounter note,started_before_or_near_symptom_onset
+CG-0367,MED-CG-0367-02,acetaminophen,,daily,2023-08-02,,encounter note,started_before_or_near_symptom_onset
+CG-0367,MED-CG-0367-03,omeprazole,,QD,2023-01-01,,patient-reported,started_after_symptom_onset
+CG-0368,MED-CG-0368-01,ibuprofen,400 mg,once daily,2023-04-01,,patient-reported,started_before_or_near_symptom_onset
+CG-0369,MED-CG-0369-01,ibuprofen,400-mg,unknown,2022-09-14,,synthetic med list,started_after_symptom_onset
+CG-0369,MED-CG-0369-02,acetaminophen,500 mg,qday,2023-08-22,,synthetic med list,started_before_or_near_symptom_onset
+CG-0370,MED-CG-0370-01,atorvastatin,20mg,qday,2023-05-19,,patient-reported,started_before_or_near_symptom_onset
+CG-0371,MED-CG-0371-01,ibuprofen,,daily,2023-03-23,,encounter note,started_after_symptom_onset
+CG-0372,MED-CG-0372-01,ibuprofen,400 mg,,2023-09-14,,encounter note,started_before_or_near_symptom_onset
+CG-0372,MED-CG-0372-02,metformin,500mg,twice daily,2023-02-28,,patient-reported,started_after_symptom_onset
+CG-0372,MED-CG-0372-03,atorvastatin,20mg,daily,2023-04-15,,encounter note,started_before_or_near_symptom_onset
+CG-0373,MED-CG-0373-01,acetaminophen,500 MG,QD,2023-07-23,,patient-reported,started_before_or_near_symptom_onset
+CG-0373,MED-CG-0373-02,ferrous sulfate,325mg,once daily,2023-06-17,,encounter note,started_before_or_near_symptom_onset
+CG-0373,MED-CG-0373-03,vitamin D,1000IU,QD,2023-08-06,,synthetic med list,started_before_or_near_symptom_onset
+CG-0374,MED-CG-0374-01,ibuprofen,400mg,once daily,2023-03-16,,patient-reported,started_before_or_near_symptom_onset
+CG-0374,MED-CG-0374-02,omeprazole,20 mg,qday,2023-01-03,,patient-reported,started_before_or_near_symptom_onset
+CG-0375,MED-CG-0375-01,ibuprofen,400-mg,daily,2022-11-03,,synthetic med list,started_after_symptom_onset
+CG-0376,MED-CG-0376-01,ibuprofen,400mg,once daily,2023-06-16,,patient-reported,started_before_or_near_symptom_onset
+CG-0378,MED-CG-0378-01,ibuprofen,,once daily,2023-01-16,2023-12-04,patient-reported,started_before_or_near_symptom_onset
+CG-0379,MED-CG-0379-01,ibuprofen,,daily,None,,patient-reported,started_after_symptom_onset
+CG-0379,MED-CG-0379-02,acetaminophen,,qday,2023-02-03,,synthetic med list,started_after_symptom_onset
+CG-0380,MED-CG-0380-01,ibuprofen,unknown,unknown,2023-02-04,,patient-reported,started_after_symptom_onset
+CG-0381,MED-CG-0381-01,acetaminophen,500 mg,daily,2023-06-24,2023-12-29,patient-reported,started_before_or_near_symptom_onset
+CG-0382,MED-CG-0382-01,ibuprofen,400 MG,daily,2023-04-13,2024-08-12,patient-reported,started_before_or_near_symptom_onset
+CG-0382,MED-CG-0382-02,acetaminophen,500-mg,qday,2023-09-03,,synthetic med list,started_before_or_near_symptom_onset
+CG-0383,MED-CG-0383-01,ibuprofen,400mg,daily,2023-05-07,2023-09-12,patient-reported,started_before_or_near_symptom_onset
+CG-0385,MED-CG-0385-01,ibuprofen,,qday,2023-05-04,2024-09-24,synthetic med list,started_before_or_near_symptom_onset
+CG-0385,MED-CG-0385-02,acetaminophen,500 MG,unknown,2023-06-02,,patient-reported,started_before_or_near_symptom_onset
+CG-0386,MED-CG-0386-01,acetaminophen,500 mg,daily,2023-07-15,,patient-reported,started_before_or_near_symptom_onset
+CG-0386,MED-CG-0386-02,metformin,unknown,once daily,2023-06-12,,patient-reported,started_before_or_near_symptom_onset
+CG-0386,MED-CG-0386-03,ferrous sulfate,325 MG,once daily,2023-03-12,,encounter note,started_before_or_near_symptom_onset
+CG-0388,MED-CG-0388-01,ibuprofen,400-mg,1x/day,2023-02-21,,patient-reported,started_after_symptom_onset
+CG-0389,MED-CG-0389-01,acetaminophen,500 MG,once daily,2023-08-24,2024-09-03,synthetic med list,started_before_or_near_symptom_onset
+CG-0390,MED-CG-0390-01,ibuprofen,400-mg,qday,2022-12-27,2023-07-28,encounter note,started_after_symptom_onset
+CG-0390,MED-CG-0390-02,levothyroxine,50 mcg,once daily,2023-01-08,,synthetic med list,started_after_symptom_onset
+CG-0392,MED-CG-0392-01,ibuprofen,unknown,unknown,2023-08-06,2024-06-29,patient-reported,started_before_or_near_symptom_onset
+CG-0392,MED-CG-0392-02,ferrous sulfate,325-mg,once daily,2023-06-22,2024-06-05,synthetic med list,started_before_or_near_symptom_onset
+CG-0393,MED-CG-0393-01,ibuprofen,missing,twice daily,2023-05-14,,encounter note,started_before_or_near_symptom_onset
+CG-0395,MED-CG-0395-01,acetaminophen,,daily,2023-02-17,,patient-reported,started_after_symptom_onset
+CG-0395,MED-CG-0395-02,levothyroxine,50 mcg,once daily,2023-01-03,,patient-reported,started_after_symptom_onset
+CG-0399,MED-CG-0399-01,vitamin D,,qday,2023-01-03,,synthetic med list,started_after_symptom_onset
+CG-0400,MED-CG-0400-01,ibuprofen,400 mg,qday,2023-09-06,,synthetic med list,started_before_or_near_symptom_onset
+CG-0400,MED-CG-0400-02,acetaminophen,unknown,once daily,2023-05-05,,patient-reported,started_before_or_near_symptom_onset
+CG-0400,MED-CG-0400-03,lisinopril,10 mg,once daily,2023-07-20,,synthetic med list,started_before_or_near_symptom_onset

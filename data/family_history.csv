@@ -1,0 +1,1601 @@
+patient_id,family_history_id,relative,condition,status,notes
+CG-0001,FH-CG-0001-01,grandparent,diabetes,absent,unknown in intake
+CG-0001,FH-CG-0001-02,father,heart disease,present,self-reported
+CG-0001,FH-CG-0001-03,mother,kidney disease,unknown,
+CG-0001,FH-CG-0001-04,sibling,autoimmune disease,absent,self-reported
+CG-0002,FH-CG-0002-01,father,diabetes,missing,self-reported
+CG-0002,FH-CG-0002-02,father,heart disease,unknown,not asked this visit
+CG-0002,FH-CG-0002-03,father,kidney disease,absent,self-reported
+CG-0002,FH-CG-0002-04,mother,autoimmune disease,absent,unknown in intake
+CG-0003,FH-CG-0003-01,None,diabetes,unknown,not asked this visit
+CG-0003,FH-CG-0003-02,unknown relative,heart disease,absent,not asked this visit
+CG-0003,FH-CG-0003-03,father,kidney disease,absent,unknown in intake
+CG-0003,FH-CG-0003-04,sibling,autoimmune disease,absent,self-reported
+CG-0004,FH-CG-0004-01,unknown relative,diabetes,present,
+CG-0004,FH-CG-0004-02,mother,heart disease,absent,unknown in intake
+CG-0004,FH-CG-0004-03,father,kidney disease,unknown,self-reported
+CG-0004,FH-CG-0004-04,father,autoimmune disease,absent,
+CG-0005,FH-CG-0005-01,sibling,diabetes,,
+CG-0005,FH-CG-0005-02,father,heart disease,unknown,
+CG-0005,FH-CG-0005-03,mother,kidney disease,absent,self-reported
+CG-0005,FH-CG-0005-04,father,autoimmune disease,absent,not asked this visit
+CG-0006,FH-CG-0006-01,unknown relative,diabetes,absent,unknown in intake
+CG-0006,FH-CG-0006-02,sibling,heart disease,present,unknown in intake
+CG-0006,FH-CG-0006-03,grandparent,kidney disease,absent,
+CG-0006,FH-CG-0006-04,father,autoimmune disease,absent,not asked this visit
+CG-0007,FH-CG-0007-01,sibling,diabetes,present,unknown in intake
+CG-0007,FH-CG-0007-02,sibling,heart disease,present,self-reported
+CG-0007,FH-CG-0007-03,grandparent,kidney disease,absent,self-reported
+CG-0007,FH-CG-0007-04,missing,autoimmune disease,absent,
+CG-0008,FH-CG-0008-01,missing,diabetes,unknown,not asked this visit
+CG-0008,FH-CG-0008-02,sibling,heart disease,present,
+CG-0008,FH-CG-0008-03,sibling,kidney disease,absent,not asked this visit
+CG-0008,FH-CG-0008-04,father,autoimmune disease,absent,unknown in intake
+CG-0009,FH-CG-0009-01,grandparent,diabetes,absent,unknown in intake
+CG-0009,FH-CG-0009-02,grandparent,heart disease,absent,
+CG-0009,FH-CG-0009-03,grandparent,kidney disease,unknown,self-reported
+CG-0009,FH-CG-0009-04,sibling,autoimmune disease,absent,self-reported
+CG-0010,FH-CG-0010-01,unknown relative,diabetes,absent,unknown in intake
+CG-0010,FH-CG-0010-02,grandparent,heart disease,absent,self-reported
+CG-0010,FH-CG-0010-03,missing,kidney disease,absent,not asked this visit
+CG-0010,FH-CG-0010-04,mother,autoimmune disease,unknown,unknown in intake
+CG-0011,FH-CG-0011-01,unknown relative,diabetes,present,self-reported
+CG-0011,FH-CG-0011-02,mother,heart disease,absent,
+CG-0011,FH-CG-0011-03,father,kidney disease,unknown,self-reported
+CG-0011,FH-CG-0011-04,sibling,autoimmune disease,absent,unknown in intake
+CG-0012,FH-CG-0012-01,sibling,diabetes,None,not asked this visit
+CG-0012,FH-CG-0012-02,grandparent,heart disease,unknown,not asked this visit
+CG-0012,FH-CG-0012-03,father,kidney disease,absent,unknown in intake
+CG-0012,FH-CG-0012-04,mother,autoimmune disease,unknown,unknown in intake
+CG-0013,FH-CG-0013-01,unknown relative,diabetes,None,unknown in intake
+CG-0013,FH-CG-0013-02,sibling,heart disease,absent,not asked this visit
+CG-0013,FH-CG-0013-03,father,kidney disease,unknown,self-reported
+CG-0013,FH-CG-0013-04,grandparent,autoimmune disease,absent,not asked this visit
+CG-0014,FH-CG-0014-01,sibling,diabetes,,
+CG-0014,FH-CG-0014-02,unknown relative,heart disease,absent,not asked this visit
+CG-0014,FH-CG-0014-03,mother,kidney disease,absent,self-reported
+CG-0014,FH-CG-0014-04,father,autoimmune disease,unknown,not asked this visit
+CG-0015,FH-CG-0015-01,sibling,diabetes,present,self-reported
+CG-0015,FH-CG-0015-02,None,heart disease,absent,not asked this visit
+CG-0015,FH-CG-0015-03,mother,kidney disease,absent,self-reported
+CG-0015,FH-CG-0015-04,father,autoimmune disease,absent,
+CG-0016,FH-CG-0016-01,sibling,diabetes,absent,self-reported
+CG-0016,FH-CG-0016-02,sibling,heart disease,absent,unknown in intake
+CG-0016,FH-CG-0016-03,unknown relative,kidney disease,unknown,not asked this visit
+CG-0016,FH-CG-0016-04,grandparent,autoimmune disease,unknown,self-reported
+CG-0017,FH-CG-0017-01,grandparent,diabetes,unknown,unknown in intake
+CG-0017,FH-CG-0017-02,grandparent,heart disease,absent,not asked this visit
+CG-0017,FH-CG-0017-03,mother,kidney disease,absent,unknown in intake
+CG-0017,FH-CG-0017-04,sibling,autoimmune disease,absent,not asked this visit
+CG-0018,FH-CG-0018-01,mother,diabetes,absent,unknown in intake
+CG-0018,FH-CG-0018-02,mother,heart disease,present,
+CG-0018,FH-CG-0018-03,mother,kidney disease,absent,unknown in intake
+CG-0018,FH-CG-0018-04,father,autoimmune disease,absent,
+CG-0019,FH-CG-0019-01,father,diabetes,absent,
+CG-0019,FH-CG-0019-02,unknown relative,heart disease,absent,unknown in intake
+CG-0019,FH-CG-0019-03,unknown relative,kidney disease,absent,self-reported
+CG-0019,FH-CG-0019-04,sibling,autoimmune disease,absent,not asked this visit
+CG-0020,FH-CG-0020-01,grandparent,diabetes,absent,not asked this visit
+CG-0020,FH-CG-0020-02,grandparent,heart disease,present,self-reported
+CG-0020,FH-CG-0020-03,sibling,kidney disease,absent,unknown in intake
+CG-0020,FH-CG-0020-04,father,autoimmune disease,absent,
+CG-0021,FH-CG-0021-01,father,diabetes,,self-reported
+CG-0021,FH-CG-0021-02,father,heart disease,absent,unknown in intake
+CG-0021,FH-CG-0021-03,mother,kidney disease,unknown,self-reported
+CG-0021,FH-CG-0021-04,sibling,autoimmune disease,absent,self-reported
+CG-0022,FH-CG-0022-01,father,diabetes,,unknown in intake
+CG-0022,FH-CG-0022-02,mother,heart disease,present,self-reported
+CG-0022,FH-CG-0022-03,unknown,kidney disease,absent,self-reported
+CG-0022,FH-CG-0022-04,father,autoimmune disease,unknown,unknown in intake
+CG-0023,FH-CG-0023-01,sibling,diabetes,absent,self-reported
+CG-0023,FH-CG-0023-02,grandparent,heart disease,present,unknown in intake
+CG-0023,FH-CG-0023-03,sibling,kidney disease,absent,self-reported
+CG-0023,FH-CG-0023-04,father,autoimmune disease,unknown,not asked this visit
+CG-0024,FH-CG-0024-01,grandparent,diabetes,absent,self-reported
+CG-0024,FH-CG-0024-02,grandparent,heart disease,absent,unknown in intake
+CG-0024,FH-CG-0024-03,sibling,kidney disease,absent,self-reported
+CG-0024,FH-CG-0024-04,sibling,autoimmune disease,absent,self-reported
+CG-0025,FH-CG-0025-01,None,diabetes,unknown,unknown in intake
+CG-0025,FH-CG-0025-02,sibling,heart disease,absent,self-reported
+CG-0025,FH-CG-0025-03,mother,kidney disease,absent,
+CG-0025,FH-CG-0025-04,grandparent,autoimmune disease,absent,self-reported
+CG-0026,FH-CG-0026-01,mother,diabetes,absent,
+CG-0026,FH-CG-0026-02,mother,heart disease,present,unknown in intake
+CG-0026,FH-CG-0026-03,sibling,kidney disease,absent,not asked this visit
+CG-0026,FH-CG-0026-04,mother,autoimmune disease,unknown,
+CG-0027,FH-CG-0027-01,unknown,diabetes,absent,unknown in intake
+CG-0027,FH-CG-0027-02,unknown relative,heart disease,present,self-reported
+CG-0027,FH-CG-0027-03,mother,kidney disease,absent,self-reported
+CG-0027,FH-CG-0027-04,father,autoimmune disease,unknown,unknown in intake
+CG-0028,FH-CG-0028-01,sibling,diabetes,absent,self-reported
+CG-0028,FH-CG-0028-02,father,heart disease,absent,not asked this visit
+CG-0028,FH-CG-0028-03,mother,kidney disease,absent,
+CG-0028,FH-CG-0028-04,sibling,autoimmune disease,absent,
+CG-0029,FH-CG-0029-01,father,diabetes,absent,self-reported
+CG-0029,FH-CG-0029-02,father,heart disease,absent,self-reported
+CG-0029,FH-CG-0029-03,father,kidney disease,absent,not asked this visit
+CG-0029,FH-CG-0029-04,unknown relative,autoimmune disease,unknown,not asked this visit
+CG-0030,FH-CG-0030-01,mother,diabetes,,unknown in intake
+CG-0030,FH-CG-0030-02,father,heart disease,present,self-reported
+CG-0030,FH-CG-0030-03,unknown relative,kidney disease,absent,unknown in intake
+CG-0030,FH-CG-0030-04,sibling,autoimmune disease,unknown,self-reported
+CG-0031,FH-CG-0031-01,mother,diabetes,absent,
+CG-0031,FH-CG-0031-02,grandparent,heart disease,absent,
+CG-0031,FH-CG-0031-03,father,kidney disease,absent,self-reported
+CG-0031,FH-CG-0031-04,None,autoimmune disease,absent,self-reported
+CG-0032,FH-CG-0032-01,unknown relative,diabetes,,not asked this visit
+CG-0032,FH-CG-0032-02,grandparent,heart disease,present,not asked this visit
+CG-0032,FH-CG-0032-03,father,kidney disease,absent,not asked this visit
+CG-0032,FH-CG-0032-04,mother,autoimmune disease,absent,not asked this visit
+CG-0033,FH-CG-0033-01,mother,diabetes,,
+CG-0033,FH-CG-0033-02,grandparent,heart disease,present,unknown in intake
+CG-0033,FH-CG-0033-03,unknown relative,kidney disease,absent,not asked this visit
+CG-0033,FH-CG-0033-04,unknown relative,autoimmune disease,unknown,not asked this visit
+CG-0034,FH-CG-0034-01,mother,diabetes,absent,unknown in intake
+CG-0034,FH-CG-0034-02,father,heart disease,present,self-reported
+CG-0034,FH-CG-0034-03,unknown relative,kidney disease,absent,self-reported
+CG-0034,FH-CG-0034-04,grandparent,autoimmune disease,absent,self-reported
+CG-0035,FH-CG-0035-01,mother,diabetes,,not asked this visit
+CG-0035,FH-CG-0035-02,father,heart disease,absent,unknown in intake
+CG-0035,FH-CG-0035-03,mother,kidney disease,absent,not asked this visit
+CG-0035,FH-CG-0035-04,mother,autoimmune disease,absent,self-reported
+CG-0036,FH-CG-0036-01,mother,diabetes,absent,unknown in intake
+CG-0036,FH-CG-0036-02,grandparent,heart disease,absent,unknown in intake
+CG-0036,FH-CG-0036-03,mother,kidney disease,absent,not asked this visit
+CG-0036,FH-CG-0036-04,grandparent,autoimmune disease,present,
+CG-0037,FH-CG-0037-01,mother,diabetes,absent,self-reported
+CG-0037,FH-CG-0037-02,grandparent,heart disease,absent,not asked this visit
+CG-0037,FH-CG-0037-03,father,kidney disease,unknown,unknown in intake
+CG-0037,FH-CG-0037-04,unknown relative,autoimmune disease,unknown,self-reported
+CG-0038,FH-CG-0038-01,father,diabetes,absent,not asked this visit
+CG-0038,FH-CG-0038-02,mother,heart disease,present,
+CG-0038,FH-CG-0038-03,father,kidney disease,present,not asked this visit
+CG-0038,FH-CG-0038-04,father,autoimmune disease,absent,self-reported
+CG-0039,FH-CG-0039-01,unknown relative,diabetes,absent,self-reported
+CG-0039,FH-CG-0039-02,mother,heart disease,absent,unknown in intake
+CG-0039,FH-CG-0039-03,sibling,kidney disease,absent,
+CG-0039,FH-CG-0039-04,unknown relative,autoimmune disease,absent,not asked this visit
+CG-0040,FH-CG-0040-01,mother,diabetes,None,self-reported
+CG-0040,FH-CG-0040-02,mother,heart disease,unknown,not asked this visit
+CG-0040,FH-CG-0040-03,father,kidney disease,absent,self-reported
+CG-0040,FH-CG-0040-04,grandparent,autoimmune disease,absent,self-reported
+CG-0041,FH-CG-0041-01,unknown relative,diabetes,absent,self-reported
+CG-0041,FH-CG-0041-02,grandparent,heart disease,absent,not asked this visit
+CG-0041,FH-CG-0041-03,mother,kidney disease,absent,self-reported
+CG-0041,FH-CG-0041-04,unknown relative,autoimmune disease,absent,unknown in intake
+CG-0042,FH-CG-0042-01,father,diabetes,absent,self-reported
+CG-0042,FH-CG-0042-02,father,heart disease,present,self-reported
+CG-0042,FH-CG-0042-03,unknown relative,kidney disease,unknown,self-reported
+CG-0042,FH-CG-0042-04,sibling,autoimmune disease,absent,not asked this visit
+CG-0043,FH-CG-0043-01,father,diabetes,absent,not asked this visit
+CG-0043,FH-CG-0043-02,sibling,heart disease,absent,self-reported
+CG-0043,FH-CG-0043-03,mother,kidney disease,unknown,
+CG-0043,FH-CG-0043-04,,autoimmune disease,absent,self-reported
+CG-0044,FH-CG-0044-01,father,diabetes,absent,not asked this visit
+CG-0044,FH-CG-0044-02,mother,heart disease,unknown,not asked this visit
+CG-0044,FH-CG-0044-03,mother,kidney disease,unknown,self-reported
+CG-0044,FH-CG-0044-04,father,autoimmune disease,unknown,self-reported
+CG-0045,FH-CG-0045-01,missing,diabetes,,
+CG-0045,FH-CG-0045-02,mother,heart disease,absent,unknown in intake
+CG-0045,FH-CG-0045-03,mother,kidney disease,present,self-reported
+CG-0045,FH-CG-0045-04,father,autoimmune disease,absent,self-reported
+CG-0046,FH-CG-0046-01,mother,diabetes,unknown,self-reported
+CG-0046,FH-CG-0046-02,mother,heart disease,present,
+CG-0046,FH-CG-0046-03,grandparent,kidney disease,absent,
+CG-0046,FH-CG-0046-04,mother,autoimmune disease,unknown,self-reported
+CG-0047,FH-CG-0047-01,father,diabetes,None,self-reported
+CG-0047,FH-CG-0047-02,unknown relative,heart disease,absent,self-reported
+CG-0047,FH-CG-0047-03,unknown relative,kidney disease,absent,
+CG-0047,FH-CG-0047-04,unknown relative,autoimmune disease,absent,self-reported
+CG-0048,FH-CG-0048-01,mother,diabetes,unknown,self-reported
+CG-0048,FH-CG-0048-02,father,heart disease,absent,not asked this visit
+CG-0048,FH-CG-0048-03,grandparent,kidney disease,absent,self-reported
+CG-0048,FH-CG-0048-04,mother,autoimmune disease,absent,not asked this visit
+CG-0049,FH-CG-0049-01,father,diabetes,absent,self-reported
+CG-0049,FH-CG-0049-02,grandparent,heart disease,unknown,not asked this visit
+CG-0049,FH-CG-0049-03,grandparent,kidney disease,absent,unknown in intake
+CG-0049,FH-CG-0049-04,mother,autoimmune disease,unknown,
+CG-0050,FH-CG-0050-01,mother,diabetes,unknown,unknown in intake
+CG-0050,FH-CG-0050-02,unknown relative,heart disease,present,self-reported
+CG-0050,FH-CG-0050-03,,kidney disease,absent,unknown in intake
+CG-0050,FH-CG-0050-04,sibling,autoimmune disease,absent,self-reported
+CG-0051,FH-CG-0051-01,unknown relative,diabetes,absent,not asked this visit
+CG-0051,FH-CG-0051-02,father,heart disease,absent,
+CG-0051,FH-CG-0051-03,mother,kidney disease,absent,self-reported
+CG-0051,FH-CG-0051-04,grandparent,autoimmune disease,absent,
+CG-0052,FH-CG-0052-01,father,diabetes,present,not asked this visit
+CG-0052,FH-CG-0052-02,unknown relative,heart disease,missing,not asked this visit
+CG-0052,FH-CG-0052-03,mother,kidney disease,unknown,
+CG-0052,FH-CG-0052-04,unknown relative,autoimmune disease,absent,self-reported
+CG-0053,FH-CG-0053-01,sibling,diabetes,absent,self-reported
+CG-0053,FH-CG-0053-02,unknown relative,heart disease,unknown,not asked this visit
+CG-0053,FH-CG-0053-03,unknown relative,kidney disease,absent,self-reported
+CG-0053,FH-CG-0053-04,father,autoimmune disease,absent,self-reported
+CG-0054,FH-CG-0054-01,father,diabetes,absent,self-reported
+CG-0054,FH-CG-0054-02,father,heart disease,present,self-reported
+CG-0054,FH-CG-0054-03,father,kidney disease,absent,self-reported
+CG-0054,FH-CG-0054-04,father,autoimmune disease,unknown,not asked this visit
+CG-0055,FH-CG-0055-01,sibling,diabetes,present,not asked this visit
+CG-0055,FH-CG-0055-02,sibling,heart disease,,unknown in intake
+CG-0055,FH-CG-0055-03,mother,kidney disease,absent,self-reported
+CG-0055,FH-CG-0055-04,mother,autoimmune disease,absent,self-reported
+CG-0056,FH-CG-0056-01,sibling,diabetes,unknown,
+CG-0056,FH-CG-0056-02,mother,heart disease,absent,self-reported
+CG-0056,FH-CG-0056-03,mother,kidney disease,absent,self-reported
+CG-0056,FH-CG-0056-04,grandparent,autoimmune disease,unknown,unknown in intake
+CG-0057,FH-CG-0057-01,unknown relative,diabetes,absent,not asked this visit
+CG-0057,FH-CG-0057-02,mother,heart disease,unknown,self-reported
+CG-0057,FH-CG-0057-03,sibling,kidney disease,absent,self-reported
+CG-0057,FH-CG-0057-04,father,autoimmune disease,absent,
+CG-0058,FH-CG-0058-01,mother,diabetes,absent,self-reported
+CG-0058,FH-CG-0058-02,grandparent,heart disease,,unknown in intake
+CG-0058,FH-CG-0058-03,sibling,kidney disease,unknown,self-reported
+CG-0058,FH-CG-0058-04,father,autoimmune disease,absent,self-reported
+CG-0059,FH-CG-0059-01,father,diabetes,present,not asked this visit
+CG-0059,FH-CG-0059-02,father,heart disease,present,self-reported
+CG-0059,FH-CG-0059-03,sibling,kidney disease,absent,not asked this visit
+CG-0059,FH-CG-0059-04,unknown relative,autoimmune disease,absent,
+CG-0060,FH-CG-0060-01,mother,diabetes,absent,not asked this visit
+CG-0060,FH-CG-0060-02,father,heart disease,absent,self-reported
+CG-0060,FH-CG-0060-03,father,kidney disease,absent,
+CG-0060,FH-CG-0060-04,sibling,autoimmune disease,unknown,
+CG-0061,FH-CG-0061-01,father,diabetes,present,
+CG-0061,FH-CG-0061-02,sibling,heart disease,unknown,self-reported
+CG-0061,FH-CG-0061-03,sibling,kidney disease,unknown,self-reported
+CG-0061,FH-CG-0061-04,,autoimmune disease,unknown,not asked this visit
+CG-0062,FH-CG-0062-01,grandparent,diabetes,unknown,self-reported
+CG-0062,FH-CG-0062-02,father,heart disease,absent,self-reported
+CG-0062,FH-CG-0062-03,grandparent,kidney disease,present,not asked this visit
+CG-0062,FH-CG-0062-04,sibling,autoimmune disease,unknown,
+CG-0063,FH-CG-0063-01,father,diabetes,absent,not asked this visit
+CG-0063,FH-CG-0063-02,grandparent,heart disease,absent,unknown in intake
+CG-0063,FH-CG-0063-03,unknown relative,kidney disease,unknown,
+CG-0063,FH-CG-0063-04,father,autoimmune disease,present,self-reported
+CG-0064,FH-CG-0064-01,unknown relative,diabetes,present,
+CG-0064,FH-CG-0064-02,sibling,heart disease,absent,
+CG-0064,FH-CG-0064-03,father,kidney disease,absent,not asked this visit
+CG-0064,FH-CG-0064-04,mother,autoimmune disease,absent,self-reported
+CG-0065,FH-CG-0065-01,sibling,diabetes,absent,
+CG-0065,FH-CG-0065-02,father,heart disease,present,not asked this visit
+CG-0065,FH-CG-0065-03,mother,kidney disease,absent,not asked this visit
+CG-0065,FH-CG-0065-04,father,autoimmune disease,absent,
+CG-0066,FH-CG-0066-01,mother,diabetes,present,self-reported
+CG-0066,FH-CG-0066-02,father,heart disease,present,not asked this visit
+CG-0066,FH-CG-0066-03,grandparent,kidney disease,present,unknown in intake
+CG-0066,FH-CG-0066-04,sibling,autoimmune disease,absent,self-reported
+CG-0067,FH-CG-0067-01,sibling,diabetes,present,self-reported
+CG-0067,FH-CG-0067-02,father,heart disease,absent,self-reported
+CG-0067,FH-CG-0067-03,grandparent,kidney disease,absent,
+CG-0067,FH-CG-0067-04,missing,autoimmune disease,absent,self-reported
+CG-0068,FH-CG-0068-01,father,diabetes,present,unknown in intake
+CG-0068,FH-CG-0068-02,grandparent,heart disease,None,self-reported
+CG-0068,FH-CG-0068-03,sibling,kidney disease,present,unknown in intake
+CG-0068,FH-CG-0068-04,father,autoimmune disease,present,not asked this visit
+CG-0069,FH-CG-0069-01,unknown relative,diabetes,absent,not asked this visit
+CG-0069,FH-CG-0069-02,sibling,heart disease,absent,unknown in intake
+CG-0069,FH-CG-0069-03,sibling,kidney disease,unknown,self-reported
+CG-0069,FH-CG-0069-04,father,autoimmune disease,unknown,not asked this visit
+CG-0070,FH-CG-0070-01,None,diabetes,absent,unknown in intake
+CG-0070,FH-CG-0070-02,father,heart disease,None,
+CG-0070,FH-CG-0070-03,father,kidney disease,absent,
+CG-0070,FH-CG-0070-04,sibling,autoimmune disease,absent,self-reported
+CG-0071,FH-CG-0071-01,mother,diabetes,absent,self-reported
+CG-0071,FH-CG-0071-02,unknown relative,heart disease,present,self-reported
+CG-0071,FH-CG-0071-03,father,kidney disease,absent,unknown in intake
+CG-0071,FH-CG-0071-04,grandparent,autoimmune disease,absent,self-reported
+CG-0072,FH-CG-0072-01,sibling,diabetes,present,self-reported
+CG-0072,FH-CG-0072-02,father,heart disease,absent,self-reported
+CG-0072,FH-CG-0072-03,sibling,kidney disease,unknown,self-reported
+CG-0072,FH-CG-0072-04,mother,autoimmune disease,absent,unknown in intake
+CG-0073,FH-CG-0073-01,unknown relative,diabetes,absent,self-reported
+CG-0073,FH-CG-0073-02,sibling,heart disease,absent,self-reported
+CG-0073,FH-CG-0073-03,sibling,kidney disease,absent,self-reported
+CG-0073,FH-CG-0073-04,unknown relative,autoimmune disease,absent,unknown in intake
+CG-0074,FH-CG-0074-01,father,diabetes,absent,
+CG-0074,FH-CG-0074-02,mother,heart disease,None,unknown in intake
+CG-0074,FH-CG-0074-03,mother,kidney disease,unknown,not asked this visit
+CG-0074,FH-CG-0074-04,mother,autoimmune disease,present,
+CG-0075,FH-CG-0075-01,father,diabetes,absent,unknown in intake
+CG-0075,FH-CG-0075-02,sibling,heart disease,present,self-reported
+CG-0075,FH-CG-0075-03,sibling,kidney disease,unknown,unknown in intake
+CG-0075,FH-CG-0075-04,sibling,autoimmune disease,absent,
+CG-0076,FH-CG-0076-01,mother,diabetes,unknown,unknown in intake
+CG-0076,FH-CG-0076-02,mother,heart disease,absent,not asked this visit
+CG-0076,FH-CG-0076-03,,kidney disease,absent,not asked this visit
+CG-0076,FH-CG-0076-04,sibling,autoimmune disease,absent,self-reported
+CG-0077,FH-CG-0077-01,unknown relative,diabetes,absent,
+CG-0077,FH-CG-0077-02,grandparent,heart disease,unknown,self-reported
+CG-0077,FH-CG-0077-03,father,kidney disease,absent,self-reported
+CG-0077,FH-CG-0077-04,father,autoimmune disease,unknown,unknown in intake
+CG-0078,FH-CG-0078-01,None,diabetes,present,
+CG-0078,FH-CG-0078-02,grandparent,heart disease,absent,self-reported
+CG-0078,FH-CG-0078-03,grandparent,kidney disease,absent,
+CG-0078,FH-CG-0078-04,father,autoimmune disease,unknown,self-reported
+CG-0079,FH-CG-0079-01,mother,diabetes,absent,self-reported
+CG-0079,FH-CG-0079-02,unknown relative,heart disease,absent,
+CG-0079,FH-CG-0079-03,mother,kidney disease,present,not asked this visit
+CG-0079,FH-CG-0079-04,grandparent,autoimmune disease,absent,unknown in intake
+CG-0080,FH-CG-0080-01,sibling,diabetes,absent,unknown in intake
+CG-0080,FH-CG-0080-02,mother,heart disease,absent,not asked this visit
+CG-0080,FH-CG-0080-03,sibling,kidney disease,absent,not asked this visit
+CG-0080,FH-CG-0080-04,father,autoimmune disease,absent,self-reported
+CG-0081,FH-CG-0081-01,grandparent,diabetes,absent,not asked this visit
+CG-0081,FH-CG-0081-02,father,heart disease,absent,not asked this visit
+CG-0081,FH-CG-0081-03,sibling,kidney disease,unknown,self-reported
+CG-0081,FH-CG-0081-04,father,autoimmune disease,absent,self-reported
+CG-0082,FH-CG-0082-01,unknown relative,diabetes,unknown,unknown in intake
+CG-0082,FH-CG-0082-02,mother,heart disease,absent,unknown in intake
+CG-0082,FH-CG-0082-03,father,kidney disease,absent,self-reported
+CG-0082,FH-CG-0082-04,grandparent,autoimmune disease,unknown,unknown in intake
+CG-0083,FH-CG-0083-01,grandparent,diabetes,absent,self-reported
+CG-0083,FH-CG-0083-02,mother,heart disease,absent,
+CG-0083,FH-CG-0083-03,sibling,kidney disease,absent,self-reported
+CG-0083,FH-CG-0083-04,mother,autoimmune disease,present,self-reported
+CG-0084,FH-CG-0084-01,father,diabetes,present,self-reported
+CG-0084,FH-CG-0084-02,,heart disease,present,self-reported
+CG-0084,FH-CG-0084-03,unknown relative,kidney disease,unknown,self-reported
+CG-0084,FH-CG-0084-04,father,autoimmune disease,absent,
+CG-0085,FH-CG-0085-01,mother,diabetes,present,not asked this visit
+CG-0085,FH-CG-0085-02,grandparent,heart disease,absent,self-reported
+CG-0085,FH-CG-0085-03,sibling,kidney disease,absent,self-reported
+CG-0085,FH-CG-0085-04,grandparent,autoimmune disease,absent,self-reported
+CG-0086,FH-CG-0086-01,sibling,diabetes,absent,self-reported
+CG-0086,FH-CG-0086-02,unknown relative,heart disease,unknown,self-reported
+CG-0086,FH-CG-0086-03,father,kidney disease,absent,unknown in intake
+CG-0086,FH-CG-0086-04,father,autoimmune disease,absent,self-reported
+CG-0087,FH-CG-0087-01,sibling,diabetes,present,not asked this visit
+CG-0087,FH-CG-0087-02,mother,heart disease,absent,unknown in intake
+CG-0087,FH-CG-0087-03,sibling,kidney disease,unknown,
+CG-0087,FH-CG-0087-04,father,autoimmune disease,absent,
+CG-0088,FH-CG-0088-01,father,diabetes,present,unknown in intake
+CG-0088,FH-CG-0088-02,father,heart disease,unknown,self-reported
+CG-0088,FH-CG-0088-03,unknown relative,kidney disease,present,self-reported
+CG-0088,FH-CG-0088-04,grandparent,autoimmune disease,unknown,self-reported
+CG-0089,FH-CG-0089-01,father,diabetes,absent,
+CG-0089,FH-CG-0089-02,sibling,heart disease,,not asked this visit
+CG-0089,FH-CG-0089-03,sibling,kidney disease,unknown,self-reported
+CG-0089,FH-CG-0089-04,mother,autoimmune disease,absent,self-reported
+CG-0090,FH-CG-0090-01,grandparent,diabetes,unknown,not asked this visit
+CG-0090,FH-CG-0090-02,unknown relative,heart disease,absent,unknown in intake
+CG-0090,FH-CG-0090-03,father,kidney disease,absent,self-reported
+CG-0090,FH-CG-0090-04,grandparent,autoimmune disease,absent,self-reported
+CG-0091,FH-CG-0091-01,father,diabetes,present,unknown in intake
+CG-0091,FH-CG-0091-02,unknown relative,heart disease,absent,self-reported
+CG-0091,FH-CG-0091-03,unknown relative,kidney disease,absent,
+CG-0091,FH-CG-0091-04,sibling,autoimmune disease,present,self-reported
+CG-0092,FH-CG-0092-01,unknown relative,diabetes,absent,not asked this visit
+CG-0092,FH-CG-0092-02,grandparent,heart disease,present,self-reported
+CG-0092,FH-CG-0092-03,None,kidney disease,absent,unknown in intake
+CG-0092,FH-CG-0092-04,sibling,autoimmune disease,present,not asked this visit
+CG-0093,FH-CG-0093-01,sibling,diabetes,unknown,not asked this visit
+CG-0093,FH-CG-0093-02,mother,heart disease,unknown,self-reported
+CG-0093,FH-CG-0093-03,mother,kidney disease,unknown,self-reported
+CG-0093,FH-CG-0093-04,unknown relative,autoimmune disease,absent,unknown in intake
+CG-0094,FH-CG-0094-01,father,diabetes,absent,self-reported
+CG-0094,FH-CG-0094-02,mother,heart disease,absent,self-reported
+CG-0094,FH-CG-0094-03,father,kidney disease,unknown,self-reported
+CG-0094,FH-CG-0094-04,mother,autoimmune disease,unknown,unknown in intake
+CG-0095,FH-CG-0095-01,grandparent,diabetes,present,unknown in intake
+CG-0095,FH-CG-0095-02,mother,heart disease,missing,unknown in intake
+CG-0095,FH-CG-0095-03,unknown relative,kidney disease,absent,self-reported
+CG-0095,FH-CG-0095-04,sibling,autoimmune disease,absent,self-reported
+CG-0096,FH-CG-0096-01,unknown,diabetes,absent,
+CG-0096,FH-CG-0096-02,unknown relative,heart disease,present,self-reported
+CG-0096,FH-CG-0096-03,mother,kidney disease,absent,not asked this visit
+CG-0096,FH-CG-0096-04,father,autoimmune disease,absent,
+CG-0097,FH-CG-0097-01,grandparent,diabetes,absent,self-reported
+CG-0097,FH-CG-0097-02,sibling,heart disease,unknown,self-reported
+CG-0097,FH-CG-0097-03,grandparent,kidney disease,absent,unknown in intake
+CG-0097,FH-CG-0097-04,sibling,autoimmune disease,absent,not asked this visit
+CG-0098,FH-CG-0098-01,father,diabetes,unknown,
+CG-0098,FH-CG-0098-02,sibling,heart disease,absent,unknown in intake
+CG-0098,FH-CG-0098-03,sibling,kidney disease,absent,self-reported
+CG-0098,FH-CG-0098-04,mother,autoimmune disease,absent,unknown in intake
+CG-0099,FH-CG-0099-01,grandparent,diabetes,unknown,unknown in intake
+CG-0099,FH-CG-0099-02,sibling,heart disease,absent,self-reported
+CG-0099,FH-CG-0099-03,sibling,kidney disease,absent,unknown in intake
+CG-0099,FH-CG-0099-04,grandparent,autoimmune disease,absent,unknown in intake
+CG-0100,FH-CG-0100-01,mother,diabetes,absent,
+CG-0100,FH-CG-0100-02,sibling,heart disease,present,
+CG-0100,FH-CG-0100-03,mother,kidney disease,absent,unknown in intake
+CG-0100,FH-CG-0100-04,father,autoimmune disease,unknown,self-reported
+CG-0101,FH-CG-0101-01,father,diabetes,absent,self-reported
+CG-0101,FH-CG-0101-02,father,heart disease,absent,not asked this visit
+CG-0101,FH-CG-0101-03,unknown relative,kidney disease,absent,self-reported
+CG-0101,FH-CG-0101-04,father,autoimmune disease,unknown,self-reported
+CG-0102,FH-CG-0102-01,sibling,diabetes,present,
+CG-0102,FH-CG-0102-02,father,heart disease,absent,self-reported
+CG-0102,FH-CG-0102-03,father,kidney disease,present,not asked this visit
+CG-0102,FH-CG-0102-04,father,autoimmune disease,absent,unknown in intake
+CG-0103,FH-CG-0103-01,unknown relative,diabetes,absent,self-reported
+CG-0103,FH-CG-0103-02,father,heart disease,present,self-reported
+CG-0103,FH-CG-0103-03,sibling,kidney disease,absent,self-reported
+CG-0103,FH-CG-0103-04,unknown relative,autoimmune disease,unknown,self-reported
+CG-0104,FH-CG-0104-01,father,diabetes,absent,self-reported
+CG-0104,FH-CG-0104-02,unknown relative,heart disease,absent,self-reported
+CG-0104,FH-CG-0104-03,unknown relative,kidney disease,absent,self-reported
+CG-0104,FH-CG-0104-04,grandparent,autoimmune disease,present,unknown in intake
+CG-0105,FH-CG-0105-01,mother,diabetes,absent,self-reported
+CG-0105,FH-CG-0105-02,unknown relative,heart disease,absent,
+CG-0105,FH-CG-0105-03,grandparent,kidney disease,absent,self-reported
+CG-0105,FH-CG-0105-04,unknown relative,autoimmune disease,absent,self-reported
+CG-0106,FH-CG-0106-01,grandparent,diabetes,absent,not asked this visit
+CG-0106,FH-CG-0106-02,father,heart disease,present,unknown in intake
+CG-0106,FH-CG-0106-03,father,kidney disease,absent,not asked this visit
+CG-0106,FH-CG-0106-04,mother,autoimmune disease,absent,unknown in intake
+CG-0107,FH-CG-0107-01,father,diabetes,unknown,self-reported
+CG-0107,FH-CG-0107-02,mother,heart disease,absent,unknown in intake
+CG-0107,FH-CG-0107-03,father,kidney disease,absent,
+CG-0107,FH-CG-0107-04,grandparent,autoimmune disease,absent,self-reported
+CG-0108,FH-CG-0108-01,unknown relative,diabetes,absent,unknown in intake
+CG-0108,FH-CG-0108-02,sibling,heart disease,present,unknown in intake
+CG-0108,FH-CG-0108-03,unknown relative,kidney disease,absent,self-reported
+CG-0108,FH-CG-0108-04,father,autoimmune disease,absent,
+CG-0109,FH-CG-0109-01,mother,diabetes,absent,not asked this visit
+CG-0109,FH-CG-0109-02,unknown,heart disease,absent,
+CG-0109,FH-CG-0109-03,father,kidney disease,absent,not asked this visit
+CG-0109,FH-CG-0109-04,sibling,autoimmune disease,unknown,self-reported
+CG-0110,FH-CG-0110-01,mother,diabetes,absent,self-reported
+CG-0110,FH-CG-0110-02,mother,heart disease,present,
+CG-0110,FH-CG-0110-03,father,kidney disease,absent,self-reported
+CG-0110,FH-CG-0110-04,grandparent,autoimmune disease,absent,self-reported
+CG-0111,FH-CG-0111-01,grandparent,diabetes,absent,unknown in intake
+CG-0111,FH-CG-0111-02,unknown relative,heart disease,unknown,self-reported
+CG-0111,FH-CG-0111-03,mother,kidney disease,absent,
+CG-0111,FH-CG-0111-04,sibling,autoimmune disease,unknown,unknown in intake
+CG-0112,FH-CG-0112-01,unknown relative,diabetes,present,not asked this visit
+CG-0112,FH-CG-0112-02,mother,heart disease,unknown,unknown in intake
+CG-0112,FH-CG-0112-03,father,kidney disease,absent,
+CG-0112,FH-CG-0112-04,father,autoimmune disease,unknown,self-reported
+CG-0113,FH-CG-0113-01,mother,diabetes,present,
+CG-0113,FH-CG-0113-02,mother,heart disease,absent,unknown in intake
+CG-0113,FH-CG-0113-03,grandparent,kidney disease,absent,
+CG-0113,FH-CG-0113-04,mother,autoimmune disease,absent,self-reported
+CG-0114,FH-CG-0114-01,mother,diabetes,absent,not asked this visit
+CG-0114,FH-CG-0114-02,grandparent,heart disease,absent,
+CG-0114,FH-CG-0114-03,father,kidney disease,unknown,unknown in intake
+CG-0114,FH-CG-0114-04,mother,autoimmune disease,unknown,self-reported
+CG-0115,FH-CG-0115-01,unknown relative,diabetes,absent,unknown in intake
+CG-0115,FH-CG-0115-02,father,heart disease,unknown,
+CG-0115,FH-CG-0115-03,grandparent,kidney disease,absent,self-reported
+CG-0115,FH-CG-0115-04,father,autoimmune disease,absent,self-reported
+CG-0116,FH-CG-0116-01,unknown relative,diabetes,absent,not asked this visit
+CG-0116,FH-CG-0116-02,,heart disease,absent,not asked this visit
+CG-0116,FH-CG-0116-03,unknown relative,kidney disease,absent,not asked this visit
+CG-0116,FH-CG-0116-04,sibling,autoimmune disease,absent,self-reported
+CG-0117,FH-CG-0117-01,grandparent,diabetes,absent,
+CG-0117,FH-CG-0117-02,mother,heart disease,absent,self-reported
+CG-0117,FH-CG-0117-03,father,kidney disease,present,
+CG-0117,FH-CG-0117-04,unknown relative,autoimmune disease,present,self-reported
+CG-0118,FH-CG-0118-01,sibling,diabetes,unknown,self-reported
+CG-0118,FH-CG-0118-02,grandparent,heart disease,absent,unknown in intake
+CG-0118,FH-CG-0118-03,unknown relative,kidney disease,absent,self-reported
+CG-0118,FH-CG-0118-04,unknown relative,autoimmune disease,present,self-reported
+CG-0119,FH-CG-0119-01,father,diabetes,absent,self-reported
+CG-0119,FH-CG-0119-02,mother,heart disease,present,self-reported
+CG-0119,FH-CG-0119-03,mother,kidney disease,absent,unknown in intake
+CG-0119,FH-CG-0119-04,father,autoimmune disease,absent,unknown in intake
+CG-0120,FH-CG-0120-01,grandparent,diabetes,absent,not asked this visit
+CG-0120,FH-CG-0120-02,sibling,heart disease,absent,unknown in intake
+CG-0120,FH-CG-0120-03,grandparent,kidney disease,unknown,unknown in intake
+CG-0120,FH-CG-0120-04,father,autoimmune disease,absent,not asked this visit
+CG-0121,FH-CG-0121-01,grandparent,diabetes,unknown,self-reported
+CG-0121,FH-CG-0121-02,unknown relative,heart disease,present,
+CG-0121,FH-CG-0121-03,unknown relative,kidney disease,unknown,unknown in intake
+CG-0121,FH-CG-0121-04,grandparent,autoimmune disease,present,
+CG-0122,FH-CG-0122-01,mother,diabetes,absent,self-reported
+CG-0122,FH-CG-0122-02,unknown relative,heart disease,absent,unknown in intake
+CG-0122,FH-CG-0122-03,father,kidney disease,absent,self-reported
+CG-0122,FH-CG-0122-04,unknown relative,autoimmune disease,absent,unknown in intake
+CG-0123,FH-CG-0123-01,grandparent,diabetes,present,not asked this visit
+CG-0123,FH-CG-0123-02,mother,heart disease,absent,self-reported
+CG-0123,FH-CG-0123-03,sibling,kidney disease,absent,unknown in intake
+CG-0123,FH-CG-0123-04,father,autoimmune disease,unknown,self-reported
+CG-0124,FH-CG-0124-01,,diabetes,present,not asked this visit
+CG-0124,FH-CG-0124-02,sibling,heart disease,unknown,self-reported
+CG-0124,FH-CG-0124-03,father,kidney disease,present,not asked this visit
+CG-0124,FH-CG-0124-04,grandparent,autoimmune disease,absent,self-reported
+CG-0125,FH-CG-0125-01,father,diabetes,present,unknown in intake
+CG-0125,FH-CG-0125-02,sibling,heart disease,absent,self-reported
+CG-0125,FH-CG-0125-03,mother,kidney disease,absent,unknown in intake
+CG-0125,FH-CG-0125-04,grandparent,autoimmune disease,absent,self-reported
+CG-0126,FH-CG-0126-01,father,diabetes,present,self-reported
+CG-0126,FH-CG-0126-02,father,heart disease,unknown,not asked this visit
+CG-0126,FH-CG-0126-03,grandparent,kidney disease,absent,self-reported
+CG-0126,FH-CG-0126-04,grandparent,autoimmune disease,absent,self-reported
+CG-0127,FH-CG-0127-01,sibling,diabetes,absent,
+CG-0127,FH-CG-0127-02,mother,heart disease,absent,self-reported
+CG-0127,FH-CG-0127-03,grandparent,kidney disease,absent,unknown in intake
+CG-0127,FH-CG-0127-04,unknown relative,autoimmune disease,present,self-reported
+CG-0128,FH-CG-0128-01,father,diabetes,absent,self-reported
+CG-0128,FH-CG-0128-02,sibling,heart disease,absent,not asked this visit
+CG-0128,FH-CG-0128-03,father,kidney disease,present,self-reported
+CG-0128,FH-CG-0128-04,unknown relative,autoimmune disease,unknown,not asked this visit
+CG-0129,FH-CG-0129-01,unknown relative,diabetes,absent,self-reported
+CG-0129,FH-CG-0129-02,sibling,heart disease,present,unknown in intake
+CG-0129,FH-CG-0129-03,unknown relative,kidney disease,absent,not asked this visit
+CG-0129,FH-CG-0129-04,father,autoimmune disease,absent,self-reported
+CG-0130,FH-CG-0130-01,unknown relative,diabetes,present,unknown in intake
+CG-0130,FH-CG-0130-02,mother,heart disease,absent,not asked this visit
+CG-0130,FH-CG-0130-03,unknown,kidney disease,absent,self-reported
+CG-0130,FH-CG-0130-04,sibling,autoimmune disease,present,unknown in intake
+CG-0131,FH-CG-0131-01,father,diabetes,unknown,unknown in intake
+CG-0131,FH-CG-0131-02,mother,heart disease,absent,not asked this visit
+CG-0131,FH-CG-0131-03,grandparent,kidney disease,unknown,self-reported
+CG-0131,FH-CG-0131-04,father,autoimmune disease,absent,unknown in intake
+CG-0132,FH-CG-0132-01,grandparent,diabetes,absent,unknown in intake
+CG-0132,FH-CG-0132-02,missing,heart disease,absent,not asked this visit
+CG-0132,FH-CG-0132-03,grandparent,kidney disease,absent,unknown in intake
+CG-0132,FH-CG-0132-04,grandparent,autoimmune disease,absent,self-reported
+CG-0133,FH-CG-0133-01,grandparent,diabetes,absent,not asked this visit
+CG-0133,FH-CG-0133-02,grandparent,heart disease,absent,not asked this visit
+CG-0133,FH-CG-0133-03,mother,kidney disease,absent,self-reported
+CG-0133,FH-CG-0133-04,grandparent,autoimmune disease,absent,self-reported
+CG-0134,FH-CG-0134-01,father,diabetes,absent,self-reported
+CG-0134,FH-CG-0134-02,grandparent,heart disease,absent,not asked this visit
+CG-0134,FH-CG-0134-03,mother,kidney disease,absent,self-reported
+CG-0134,FH-CG-0134-04,,autoimmune disease,absent,
+CG-0135,FH-CG-0135-01,mother,diabetes,present,self-reported
+CG-0135,FH-CG-0135-02,grandparent,heart disease,absent,not asked this visit
+CG-0135,FH-CG-0135-03,unknown relative,kidney disease,absent,self-reported
+CG-0135,FH-CG-0135-04,sibling,autoimmune disease,absent,self-reported
+CG-0136,FH-CG-0136-01,mother,diabetes,absent,self-reported
+CG-0136,FH-CG-0136-02,unknown relative,heart disease,absent,self-reported
+CG-0136,FH-CG-0136-03,grandparent,kidney disease,absent,self-reported
+CG-0136,FH-CG-0136-04,sibling,autoimmune disease,present,not asked this visit
+CG-0137,FH-CG-0137-01,unknown relative,diabetes,present,
+CG-0137,FH-CG-0137-02,mother,heart disease,present,
+CG-0137,FH-CG-0137-03,grandparent,kidney disease,unknown,self-reported
+CG-0137,FH-CG-0137-04,sibling,autoimmune disease,absent,self-reported
+CG-0138,FH-CG-0138-01,unknown relative,diabetes,unknown,self-reported
+CG-0138,FH-CG-0138-02,mother,heart disease,absent,self-reported
+CG-0138,FH-CG-0138-03,unknown relative,kidney disease,absent,not asked this visit
+CG-0138,FH-CG-0138-04,sibling,autoimmune disease,absent,self-reported
+CG-0139,FH-CG-0139-01,mother,diabetes,present,self-reported
+CG-0139,FH-CG-0139-02,mother,heart disease,absent,not asked this visit
+CG-0139,FH-CG-0139-03,father,kidney disease,absent,self-reported
+CG-0139,FH-CG-0139-04,mother,autoimmune disease,unknown,self-reported
+CG-0140,FH-CG-0140-01,unknown,diabetes,present,self-reported
+CG-0140,FH-CG-0140-02,unknown relative,heart disease,unknown,
+CG-0140,FH-CG-0140-03,sibling,kidney disease,absent,self-reported
+CG-0140,FH-CG-0140-04,grandparent,autoimmune disease,unknown,
+CG-0141,FH-CG-0141-01,mother,diabetes,absent,unknown in intake
+CG-0141,FH-CG-0141-02,sibling,heart disease,present,
+CG-0141,FH-CG-0141-03,father,kidney disease,present,self-reported
+CG-0141,FH-CG-0141-04,father,autoimmune disease,absent,
+CG-0142,FH-CG-0142-01,unknown relative,diabetes,present,not asked this visit
+CG-0142,FH-CG-0142-02,grandparent,heart disease,absent,unknown in intake
+CG-0142,FH-CG-0142-03,father,kidney disease,absent,
+CG-0142,FH-CG-0142-04,mother,autoimmune disease,present,not asked this visit
+CG-0143,FH-CG-0143-01,mother,diabetes,absent,
+CG-0143,FH-CG-0143-02,sibling,heart disease,absent,not asked this visit
+CG-0143,FH-CG-0143-03,grandparent,kidney disease,unknown,self-reported
+CG-0143,FH-CG-0143-04,unknown relative,autoimmune disease,absent,self-reported
+CG-0144,FH-CG-0144-01,mother,diabetes,present,
+CG-0144,FH-CG-0144-02,grandparent,heart disease,absent,self-reported
+CG-0144,FH-CG-0144-03,mother,kidney disease,absent,unknown in intake
+CG-0144,FH-CG-0144-04,mother,autoimmune disease,absent,self-reported
+CG-0145,FH-CG-0145-01,unknown relative,diabetes,absent,not asked this visit
+CG-0145,FH-CG-0145-02,mother,heart disease,absent,unknown in intake
+CG-0145,FH-CG-0145-03,mother,kidney disease,unknown,self-reported
+CG-0145,FH-CG-0145-04,grandparent,autoimmune disease,absent,unknown in intake
+CG-0146,FH-CG-0146-01,father,diabetes,absent,not asked this visit
+CG-0146,FH-CG-0146-02,unknown relative,heart disease,absent,self-reported
+CG-0146,FH-CG-0146-03,father,kidney disease,absent,self-reported
+CG-0146,FH-CG-0146-04,sibling,autoimmune disease,absent,not asked this visit
+CG-0147,FH-CG-0147-01,mother,diabetes,absent,
+CG-0147,FH-CG-0147-02,sibling,heart disease,unknown,self-reported
+CG-0147,FH-CG-0147-03,mother,kidney disease,absent,unknown in intake
+CG-0147,FH-CG-0147-04,unknown relative,autoimmune disease,absent,not asked this visit
+CG-0148,FH-CG-0148-01,grandparent,diabetes,present,self-reported
+CG-0148,FH-CG-0148-02,sibling,heart disease,absent,not asked this visit
+CG-0148,FH-CG-0148-03,father,kidney disease,unknown,self-reported
+CG-0148,FH-CG-0148-04,sibling,autoimmune disease,absent,self-reported
+CG-0149,FH-CG-0149-01,,diabetes,absent,self-reported
+CG-0149,FH-CG-0149-02,mother,heart disease,present,self-reported
+CG-0149,FH-CG-0149-03,father,kidney disease,absent,not asked this visit
+CG-0149,FH-CG-0149-04,sibling,autoimmune disease,unknown,self-reported
+CG-0150,FH-CG-0150-01,unknown relative,diabetes,present,self-reported
+CG-0150,FH-CG-0150-02,,heart disease,absent,self-reported
+CG-0150,FH-CG-0150-03,grandparent,kidney disease,absent,unknown in intake
+CG-0150,FH-CG-0150-04,sibling,autoimmune disease,absent,unknown in intake
+CG-0151,FH-CG-0151-01,unknown relative,diabetes,unknown,not asked this visit
+CG-0151,FH-CG-0151-02,mother,heart disease,unknown,unknown in intake
+CG-0151,FH-CG-0151-03,father,kidney disease,unknown,self-reported
+CG-0151,FH-CG-0151-04,sibling,autoimmune disease,absent,
+CG-0152,FH-CG-0152-01,mother,diabetes,present,self-reported
+CG-0152,FH-CG-0152-02,sibling,heart disease,unknown,not asked this visit
+CG-0152,FH-CG-0152-03,mother,kidney disease,absent,unknown in intake
+CG-0152,FH-CG-0152-04,father,autoimmune disease,absent,unknown in intake
+CG-0153,FH-CG-0153-01,father,diabetes,absent,unknown in intake
+CG-0153,FH-CG-0153-02,father,heart disease,present,self-reported
+CG-0153,FH-CG-0153-03,unknown relative,kidney disease,absent,self-reported
+CG-0153,FH-CG-0153-04,grandparent,autoimmune disease,absent,unknown in intake
+CG-0154,FH-CG-0154-01,unknown relative,diabetes,absent,self-reported
+CG-0154,FH-CG-0154-02,sibling,heart disease,present,not asked this visit
+CG-0154,FH-CG-0154-03,father,kidney disease,absent,unknown in intake
+CG-0154,FH-CG-0154-04,father,autoimmune disease,absent,self-reported
+CG-0155,FH-CG-0155-01,father,diabetes,absent,
+CG-0155,FH-CG-0155-02,mother,heart disease,absent,unknown in intake
+CG-0155,FH-CG-0155-03,grandparent,kidney disease,absent,
+CG-0155,FH-CG-0155-04,mother,autoimmune disease,absent,unknown in intake
+CG-0156,FH-CG-0156-01,sibling,diabetes,absent,unknown in intake
+CG-0156,FH-CG-0156-02,sibling,heart disease,absent,unknown in intake
+CG-0156,FH-CG-0156-03,grandparent,kidney disease,absent,not asked this visit
+CG-0156,FH-CG-0156-04,sibling,autoimmune disease,unknown,self-reported
+CG-0157,FH-CG-0157-01,sibling,diabetes,present,self-reported
+CG-0157,FH-CG-0157-02,unknown relative,heart disease,absent,not asked this visit
+CG-0157,FH-CG-0157-03,father,kidney disease,absent,self-reported
+CG-0157,FH-CG-0157-04,grandparent,autoimmune disease,absent,unknown in intake
+CG-0158,FH-CG-0158-01,grandparent,diabetes,present,not asked this visit
+CG-0158,FH-CG-0158-02,unknown relative,heart disease,present,
+CG-0158,FH-CG-0158-03,mother,kidney disease,present,
+CG-0158,FH-CG-0158-04,sibling,autoimmune disease,present,not asked this visit
+CG-0159,FH-CG-0159-01,mother,diabetes,present,self-reported
+CG-0159,FH-CG-0159-02,unknown relative,heart disease,present,unknown in intake
+CG-0159,FH-CG-0159-03,sibling,kidney disease,unknown,
+CG-0159,FH-CG-0159-04,grandparent,autoimmune disease,absent,not asked this visit
+CG-0160,FH-CG-0160-01,,diabetes,absent,unknown in intake
+CG-0160,FH-CG-0160-02,grandparent,heart disease,present,self-reported
+CG-0160,FH-CG-0160-03,unknown relative,kidney disease,absent,
+CG-0160,FH-CG-0160-04,sibling,autoimmune disease,absent,unknown in intake
+CG-0161,FH-CG-0161-01,father,diabetes,absent,self-reported
+CG-0161,FH-CG-0161-02,sibling,heart disease,present,self-reported
+CG-0161,FH-CG-0161-03,father,kidney disease,absent,
+CG-0161,FH-CG-0161-04,unknown relative,autoimmune disease,unknown,self-reported
+CG-0162,FH-CG-0162-01,mother,diabetes,present,self-reported
+CG-0162,FH-CG-0162-02,mother,heart disease,present,self-reported
+CG-0162,FH-CG-0162-03,sibling,kidney disease,absent,
+CG-0162,FH-CG-0162-04,grandparent,autoimmune disease,absent,self-reported
+CG-0163,FH-CG-0163-01,mother,diabetes,present,self-reported
+CG-0163,FH-CG-0163-02,sibling,heart disease,absent,not asked this visit
+CG-0163,FH-CG-0163-03,grandparent,kidney disease,absent,self-reported
+CG-0163,FH-CG-0163-04,unknown relative,autoimmune disease,absent,self-reported
+CG-0164,FH-CG-0164-01,father,diabetes,present,self-reported
+CG-0164,FH-CG-0164-02,father,heart disease,absent,self-reported
+CG-0164,FH-CG-0164-03,unknown relative,kidney disease,absent,self-reported
+CG-0164,FH-CG-0164-04,grandparent,autoimmune disease,present,
+CG-0165,FH-CG-0165-01,grandparent,diabetes,present,unknown in intake
+CG-0165,FH-CG-0165-02,mother,heart disease,absent,not asked this visit
+CG-0165,FH-CG-0165-03,unknown relative,kidney disease,absent,
+CG-0165,FH-CG-0165-04,mother,autoimmune disease,absent,self-reported
+CG-0166,FH-CG-0166-01,father,diabetes,absent,not asked this visit
+CG-0166,FH-CG-0166-02,mother,heart disease,absent,self-reported
+CG-0166,FH-CG-0166-03,mother,kidney disease,unknown,unknown in intake
+CG-0166,FH-CG-0166-04,father,autoimmune disease,absent,self-reported
+CG-0167,FH-CG-0167-01,unknown relative,diabetes,present,
+CG-0167,FH-CG-0167-02,father,heart disease,absent,
+CG-0167,FH-CG-0167-03,unknown relative,kidney disease,unknown,not asked this visit
+CG-0167,FH-CG-0167-04,father,autoimmune disease,present,
+CG-0168,FH-CG-0168-01,father,diabetes,absent,
+CG-0168,FH-CG-0168-02,father,heart disease,present,self-reported
+CG-0168,FH-CG-0168-03,grandparent,kidney disease,unknown,unknown in intake
+CG-0168,FH-CG-0168-04,,autoimmune disease,unknown,not asked this visit
+CG-0169,FH-CG-0169-01,father,diabetes,present,self-reported
+CG-0169,FH-CG-0169-02,None,heart disease,absent,
+CG-0169,FH-CG-0169-03,grandparent,kidney disease,absent,
+CG-0169,FH-CG-0169-04,unknown relative,autoimmune disease,absent,self-reported
+CG-0170,FH-CG-0170-01,sibling,diabetes,present,self-reported
+CG-0170,FH-CG-0170-02,mother,heart disease,absent,self-reported
+CG-0170,FH-CG-0170-03,mother,kidney disease,absent,
+CG-0170,FH-CG-0170-04,father,autoimmune disease,unknown,self-reported
+CG-0171,FH-CG-0171-01,mother,diabetes,present,
+CG-0171,FH-CG-0171-02,mother,heart disease,absent,unknown in intake
+CG-0171,FH-CG-0171-03,father,kidney disease,present,
+CG-0171,FH-CG-0171-04,sibling,autoimmune disease,absent,unknown in intake
+CG-0172,FH-CG-0172-01,unknown relative,diabetes,present,self-reported
+CG-0172,FH-CG-0172-02,mother,heart disease,unknown,not asked this visit
+CG-0172,FH-CG-0172-03,mother,kidney disease,absent,self-reported
+CG-0172,FH-CG-0172-04,sibling,autoimmune disease,absent,self-reported
+CG-0173,FH-CG-0173-01,mother,diabetes,unknown,self-reported
+CG-0173,FH-CG-0173-02,father,heart disease,absent,self-reported
+CG-0173,FH-CG-0173-03,unknown,kidney disease,absent,
+CG-0173,FH-CG-0173-04,grandparent,autoimmune disease,absent,unknown in intake
+CG-0174,FH-CG-0174-01,father,diabetes,present,self-reported
+CG-0174,FH-CG-0174-02,mother,heart disease,absent,not asked this visit
+CG-0174,FH-CG-0174-03,father,kidney disease,unknown,self-reported
+CG-0174,FH-CG-0174-04,unknown relative,autoimmune disease,absent,self-reported
+CG-0175,FH-CG-0175-01,father,diabetes,unknown,self-reported
+CG-0175,FH-CG-0175-02,father,heart disease,absent,not asked this visit
+CG-0175,FH-CG-0175-03,grandparent,kidney disease,unknown,self-reported
+CG-0175,FH-CG-0175-04,unknown relative,autoimmune disease,absent,not asked this visit
+CG-0176,FH-CG-0176-01,unknown relative,diabetes,present,not asked this visit
+CG-0176,FH-CG-0176-02,unknown relative,heart disease,absent,self-reported
+CG-0176,FH-CG-0176-03,grandparent,kidney disease,absent,self-reported
+CG-0176,FH-CG-0176-04,grandparent,autoimmune disease,absent,self-reported
+CG-0177,FH-CG-0177-01,father,diabetes,absent,self-reported
+CG-0177,FH-CG-0177-02,grandparent,heart disease,unknown,self-reported
+CG-0177,FH-CG-0177-03,unknown relative,kidney disease,absent,self-reported
+CG-0177,FH-CG-0177-04,grandparent,autoimmune disease,unknown,not asked this visit
+CG-0178,FH-CG-0178-01,unknown relative,diabetes,absent,self-reported
+CG-0178,FH-CG-0178-02,sibling,heart disease,absent,
+CG-0178,FH-CG-0178-03,mother,kidney disease,absent,self-reported
+CG-0178,FH-CG-0178-04,father,autoimmune disease,absent,self-reported
+CG-0179,FH-CG-0179-01,father,diabetes,absent,not asked this visit
+CG-0179,FH-CG-0179-02,unknown relative,heart disease,present,self-reported
+CG-0179,FH-CG-0179-03,grandparent,kidney disease,absent,unknown in intake
+CG-0179,FH-CG-0179-04,father,autoimmune disease,unknown,self-reported
+CG-0180,FH-CG-0180-01,grandparent,diabetes,absent,
+CG-0180,FH-CG-0180-02,father,heart disease,absent,self-reported
+CG-0180,FH-CG-0180-03,unknown relative,kidney disease,unknown,self-reported
+CG-0180,FH-CG-0180-04,unknown relative,autoimmune disease,absent,self-reported
+CG-0181,FH-CG-0181-01,father,diabetes,absent,self-reported
+CG-0181,FH-CG-0181-02,unknown relative,heart disease,absent,not asked this visit
+CG-0181,FH-CG-0181-03,father,kidney disease,absent,unknown in intake
+CG-0181,FH-CG-0181-04,father,autoimmune disease,unknown,unknown in intake
+CG-0182,FH-CG-0182-01,grandparent,diabetes,absent,unknown in intake
+CG-0182,FH-CG-0182-02,mother,heart disease,absent,unknown in intake
+CG-0182,FH-CG-0182-03,sibling,kidney disease,present,self-reported
+CG-0182,FH-CG-0182-04,father,autoimmune disease,absent,self-reported
+CG-0183,FH-CG-0183-01,father,diabetes,absent,not asked this visit
+CG-0183,FH-CG-0183-02,father,heart disease,unknown,self-reported
+CG-0183,FH-CG-0183-03,mother,kidney disease,unknown,unknown in intake
+CG-0183,FH-CG-0183-04,father,autoimmune disease,absent,not asked this visit
+CG-0184,FH-CG-0184-01,grandparent,diabetes,absent,not asked this visit
+CG-0184,FH-CG-0184-02,father,heart disease,present,not asked this visit
+CG-0184,FH-CG-0184-03,grandparent,kidney disease,absent,
+CG-0184,FH-CG-0184-04,sibling,autoimmune disease,absent,self-reported
+CG-0185,FH-CG-0185-01,mother,diabetes,absent,self-reported
+CG-0185,FH-CG-0185-02,sibling,heart disease,absent,self-reported
+CG-0185,FH-CG-0185-03,father,kidney disease,absent,not asked this visit
+CG-0185,FH-CG-0185-04,sibling,autoimmune disease,absent,not asked this visit
+CG-0186,FH-CG-0186-01,father,diabetes,present,not asked this visit
+CG-0186,FH-CG-0186-02,mother,heart disease,absent,self-reported
+CG-0186,FH-CG-0186-03,father,kidney disease,unknown,unknown in intake
+CG-0186,FH-CG-0186-04,mother,autoimmune disease,absent,not asked this visit
+CG-0187,FH-CG-0187-01,grandparent,diabetes,absent,
+CG-0187,FH-CG-0187-02,mother,heart disease,absent,self-reported
+CG-0187,FH-CG-0187-03,mother,kidney disease,absent,self-reported
+CG-0187,FH-CG-0187-04,unknown relative,autoimmune disease,absent,
+CG-0188,FH-CG-0188-01,mother,diabetes,absent,self-reported
+CG-0188,FH-CG-0188-02,grandparent,heart disease,absent,not asked this visit
+CG-0188,FH-CG-0188-03,mother,kidney disease,absent,self-reported
+CG-0188,FH-CG-0188-04,mother,autoimmune disease,unknown,
+CG-0189,FH-CG-0189-01,grandparent,diabetes,absent,self-reported
+CG-0189,FH-CG-0189-02,grandparent,heart disease,unknown,self-reported
+CG-0189,FH-CG-0189-03,unknown relative,kidney disease,absent,self-reported
+CG-0189,FH-CG-0189-04,mother,autoimmune disease,absent,self-reported
+CG-0190,FH-CG-0190-01,mother,diabetes,absent,unknown in intake
+CG-0190,FH-CG-0190-02,grandparent,heart disease,absent,self-reported
+CG-0190,FH-CG-0190-03,sibling,kidney disease,absent,self-reported
+CG-0190,FH-CG-0190-04,unknown relative,autoimmune disease,absent,not asked this visit
+CG-0191,FH-CG-0191-01,grandparent,diabetes,absent,self-reported
+CG-0191,FH-CG-0191-02,unknown relative,heart disease,unknown,
+CG-0191,FH-CG-0191-03,father,kidney disease,absent,unknown in intake
+CG-0191,FH-CG-0191-04,sibling,autoimmune disease,absent,self-reported
+CG-0192,FH-CG-0192-01,mother,diabetes,unknown,unknown in intake
+CG-0192,FH-CG-0192-02,sibling,heart disease,absent,not asked this visit
+CG-0192,FH-CG-0192-03,father,kidney disease,absent,self-reported
+CG-0192,FH-CG-0192-04,unknown relative,autoimmune disease,unknown,self-reported
+CG-0193,FH-CG-0193-01,sibling,diabetes,unknown,self-reported
+CG-0193,FH-CG-0193-02,sibling,heart disease,absent,
+CG-0193,FH-CG-0193-03,mother,kidney disease,unknown,
+CG-0193,FH-CG-0193-04,sibling,autoimmune disease,absent,self-reported
+CG-0194,FH-CG-0194-01,father,diabetes,present,self-reported
+CG-0194,FH-CG-0194-02,grandparent,heart disease,absent,
+CG-0194,FH-CG-0194-03,missing,kidney disease,absent,
+CG-0194,FH-CG-0194-04,grandparent,autoimmune disease,absent,self-reported
+CG-0195,FH-CG-0195-01,None,diabetes,absent,self-reported
+CG-0195,FH-CG-0195-02,mother,heart disease,absent,unknown in intake
+CG-0195,FH-CG-0195-03,father,kidney disease,absent,self-reported
+CG-0195,FH-CG-0195-04,mother,autoimmune disease,unknown,self-reported
+CG-0196,FH-CG-0196-01,grandparent,diabetes,present,
+CG-0196,FH-CG-0196-02,mother,heart disease,absent,self-reported
+CG-0196,FH-CG-0196-03,grandparent,kidney disease,present,unknown in intake
+CG-0196,FH-CG-0196-04,grandparent,autoimmune disease,absent,
+CG-0197,FH-CG-0197-01,mother,diabetes,present,self-reported
+CG-0197,FH-CG-0197-02,unknown relative,heart disease,absent,not asked this visit
+CG-0197,FH-CG-0197-03,sibling,kidney disease,absent,not asked this visit
+CG-0197,FH-CG-0197-04,father,autoimmune disease,unknown,unknown in intake
+CG-0198,FH-CG-0198-01,unknown relative,diabetes,present,
+CG-0198,FH-CG-0198-02,father,heart disease,present,self-reported
+CG-0198,FH-CG-0198-03,father,kidney disease,absent,not asked this visit
+CG-0198,FH-CG-0198-04,father,autoimmune disease,absent,not asked this visit
+CG-0199,FH-CG-0199-01,unknown relative,diabetes,unknown,not asked this visit
+CG-0199,FH-CG-0199-02,mother,heart disease,unknown,self-reported
+CG-0199,FH-CG-0199-03,mother,kidney disease,unknown,self-reported
+CG-0199,FH-CG-0199-04,father,autoimmune disease,absent,self-reported
+CG-0200,FH-CG-0200-01,father,diabetes,present,
+CG-0200,FH-CG-0200-02,sibling,heart disease,unknown,self-reported
+CG-0200,FH-CG-0200-03,sibling,kidney disease,absent,not asked this visit
+CG-0200,FH-CG-0200-04,,autoimmune disease,absent,self-reported
+CG-0201,FH-CG-0201-01,mother,diabetes,absent,
+CG-0201,FH-CG-0201-02,father,heart disease,absent,
+CG-0201,FH-CG-0201-03,mother,kidney disease,unknown,
+CG-0201,FH-CG-0201-04,sibling,autoimmune disease,present,self-reported
+CG-0202,FH-CG-0202-01,grandparent,diabetes,absent,self-reported
+CG-0202,FH-CG-0202-02,,heart disease,unknown,
+CG-0202,FH-CG-0202-03,grandparent,kidney disease,unknown,self-reported
+CG-0202,FH-CG-0202-04,sibling,autoimmune disease,absent,self-reported
+CG-0203,FH-CG-0203-01,grandparent,diabetes,unknown,unknown in intake
+CG-0203,FH-CG-0203-02,mother,heart disease,absent,unknown in intake
+CG-0203,FH-CG-0203-03,grandparent,kidney disease,unknown,not asked this visit
+CG-0203,FH-CG-0203-04,sibling,autoimmune disease,absent,
+CG-0204,FH-CG-0204-01,father,diabetes,absent,
+CG-0204,FH-CG-0204-02,unknown relative,heart disease,absent,self-reported
+CG-0204,FH-CG-0204-03,father,kidney disease,absent,unknown in intake
+CG-0204,FH-CG-0204-04,sibling,autoimmune disease,absent,unknown in intake
+CG-0205,FH-CG-0205-01,unknown relative,diabetes,unknown,unknown in intake
+CG-0205,FH-CG-0205-02,unknown relative,heart disease,absent,unknown in intake
+CG-0205,FH-CG-0205-03,father,kidney disease,absent,not asked this visit
+CG-0205,FH-CG-0205-04,sibling,autoimmune disease,unknown,self-reported
+CG-0206,FH-CG-0206-01,father,diabetes,absent,self-reported
+CG-0206,FH-CG-0206-02,father,heart disease,absent,self-reported
+CG-0206,FH-CG-0206-03,sibling,kidney disease,absent,
+CG-0206,FH-CG-0206-04,father,autoimmune disease,absent,
+CG-0207,FH-CG-0207-01,father,diabetes,unknown,self-reported
+CG-0207,FH-CG-0207-02,unknown relative,heart disease,absent,
+CG-0207,FH-CG-0207-03,unknown relative,kidney disease,absent,
+CG-0207,FH-CG-0207-04,grandparent,autoimmune disease,absent,self-reported
+CG-0208,FH-CG-0208-01,father,diabetes,present,not asked this visit
+CG-0208,FH-CG-0208-02,unknown relative,heart disease,unknown,self-reported
+CG-0208,FH-CG-0208-03,father,kidney disease,absent,self-reported
+CG-0208,FH-CG-0208-04,mother,autoimmune disease,absent,unknown in intake
+CG-0209,FH-CG-0209-01,sibling,diabetes,unknown,self-reported
+CG-0209,FH-CG-0209-02,unknown relative,heart disease,present,self-reported
+CG-0209,FH-CG-0209-03,mother,kidney disease,present,self-reported
+CG-0209,FH-CG-0209-04,mother,autoimmune disease,unknown,not asked this visit
+CG-0210,FH-CG-0210-01,mother,diabetes,present,self-reported
+CG-0210,FH-CG-0210-02,father,heart disease,absent,unknown in intake
+CG-0210,FH-CG-0210-03,sibling,kidney disease,absent,self-reported
+CG-0210,FH-CG-0210-04,unknown relative,autoimmune disease,absent,not asked this visit
+CG-0211,FH-CG-0211-01,sibling,diabetes,present,self-reported
+CG-0211,FH-CG-0211-02,sibling,heart disease,absent,
+CG-0211,FH-CG-0211-03,unknown relative,kidney disease,absent,self-reported
+CG-0211,FH-CG-0211-04,father,autoimmune disease,absent,unknown in intake
+CG-0212,FH-CG-0212-01,father,diabetes,absent,self-reported
+CG-0212,FH-CG-0212-02,grandparent,heart disease,unknown,
+CG-0212,FH-CG-0212-03,mother,kidney disease,absent,
+CG-0212,FH-CG-0212-04,mother,autoimmune disease,absent,not asked this visit
+CG-0213,FH-CG-0213-01,father,diabetes,absent,self-reported
+CG-0213,FH-CG-0213-02,mother,heart disease,absent,not asked this visit
+CG-0213,FH-CG-0213-03,grandparent,kidney disease,absent,self-reported
+CG-0213,FH-CG-0213-04,father,autoimmune disease,absent,not asked this visit
+CG-0214,FH-CG-0214-01,grandparent,diabetes,present,
+CG-0214,FH-CG-0214-02,father,heart disease,absent,
+CG-0214,FH-CG-0214-03,unknown relative,kidney disease,present,
+CG-0214,FH-CG-0214-04,grandparent,autoimmune disease,absent,self-reported
+CG-0215,FH-CG-0215-01,unknown relative,diabetes,absent,
+CG-0215,FH-CG-0215-02,grandparent,heart disease,present,not asked this visit
+CG-0215,FH-CG-0215-03,unknown relative,kidney disease,unknown,self-reported
+CG-0215,FH-CG-0215-04,father,autoimmune disease,present,unknown in intake
+CG-0216,FH-CG-0216-01,unknown relative,diabetes,absent,
+CG-0216,FH-CG-0216-02,unknown relative,heart disease,absent,not asked this visit
+CG-0216,FH-CG-0216-03,sibling,kidney disease,unknown,
+CG-0216,FH-CG-0216-04,grandparent,autoimmune disease,present,not asked this visit
+CG-0217,FH-CG-0217-01,unknown relative,diabetes,absent,not asked this visit
+CG-0217,FH-CG-0217-02,mother,heart disease,absent,self-reported
+CG-0217,FH-CG-0217-03,,kidney disease,absent,not asked this visit
+CG-0217,FH-CG-0217-04,sibling,autoimmune disease,absent,not asked this visit
+CG-0218,FH-CG-0218-01,grandparent,diabetes,present,self-reported
+CG-0218,FH-CG-0218-02,mother,heart disease,absent,
+CG-0218,FH-CG-0218-03,unknown relative,kidney disease,absent,unknown in intake
+CG-0218,FH-CG-0218-04,grandparent,autoimmune disease,absent,self-reported
+CG-0219,FH-CG-0219-01,father,diabetes,absent,self-reported
+CG-0219,FH-CG-0219-02,unknown relative,heart disease,present,unknown in intake
+CG-0219,FH-CG-0219-03,mother,kidney disease,absent,
+CG-0219,FH-CG-0219-04,mother,autoimmune disease,unknown,
+CG-0220,FH-CG-0220-01,father,diabetes,present,self-reported
+CG-0220,FH-CG-0220-02,sibling,heart disease,absent,
+CG-0220,FH-CG-0220-03,sibling,kidney disease,unknown,
+CG-0220,FH-CG-0220-04,unknown relative,autoimmune disease,unknown,not asked this visit
+CG-0221,FH-CG-0221-01,unknown,diabetes,present,self-reported
+CG-0221,FH-CG-0221-02,father,heart disease,absent,unknown in intake
+CG-0221,FH-CG-0221-03,grandparent,kidney disease,absent,not asked this visit
+CG-0221,FH-CG-0221-04,mother,autoimmune disease,absent,self-reported
+CG-0222,FH-CG-0222-01,mother,diabetes,present,unknown in intake
+CG-0222,FH-CG-0222-02,father,heart disease,present,unknown in intake
+CG-0222,FH-CG-0222-03,mother,kidney disease,absent,self-reported
+CG-0222,FH-CG-0222-04,mother,autoimmune disease,absent,self-reported
+CG-0223,FH-CG-0223-01,father,diabetes,present,not asked this visit
+CG-0223,FH-CG-0223-02,grandparent,heart disease,absent,
+CG-0223,FH-CG-0223-03,grandparent,kidney disease,absent,self-reported
+CG-0223,FH-CG-0223-04,father,autoimmune disease,present,self-reported
+CG-0224,FH-CG-0224-01,sibling,diabetes,present,not asked this visit
+CG-0224,FH-CG-0224-02,sibling,heart disease,absent,not asked this visit
+CG-0224,FH-CG-0224-03,sibling,kidney disease,present,self-reported
+CG-0224,FH-CG-0224-04,sibling,autoimmune disease,unknown,not asked this visit
+CG-0225,FH-CG-0225-01,mother,diabetes,absent,not asked this visit
+CG-0225,FH-CG-0225-02,mother,heart disease,absent,unknown in intake
+CG-0225,FH-CG-0225-03,grandparent,kidney disease,absent,not asked this visit
+CG-0225,FH-CG-0225-04,grandparent,autoimmune disease,absent,self-reported
+CG-0226,FH-CG-0226-01,father,diabetes,absent,self-reported
+CG-0226,FH-CG-0226-02,unknown relative,heart disease,absent,
+CG-0226,FH-CG-0226-03,father,kidney disease,unknown,
+CG-0226,FH-CG-0226-04,unknown relative,autoimmune disease,absent,not asked this visit
+CG-0227,FH-CG-0227-01,sibling,diabetes,absent,self-reported
+CG-0227,FH-CG-0227-02,mother,heart disease,absent,unknown in intake
+CG-0227,FH-CG-0227-03,sibling,kidney disease,present,self-reported
+CG-0227,FH-CG-0227-04,father,autoimmune disease,unknown,self-reported
+CG-0228,FH-CG-0228-01,mother,diabetes,absent,self-reported
+CG-0228,FH-CG-0228-02,father,heart disease,present,
+CG-0228,FH-CG-0228-03,father,kidney disease,absent,self-reported
+CG-0228,FH-CG-0228-04,father,autoimmune disease,absent,self-reported
+CG-0229,FH-CG-0229-01,sibling,diabetes,present,self-reported
+CG-0229,FH-CG-0229-02,grandparent,heart disease,absent,
+CG-0229,FH-CG-0229-03,mother,kidney disease,present,not asked this visit
+CG-0229,FH-CG-0229-04,unknown relative,autoimmune disease,absent,self-reported
+CG-0230,FH-CG-0230-01,unknown relative,diabetes,absent,self-reported
+CG-0230,FH-CG-0230-02,father,heart disease,absent,not asked this visit
+CG-0230,FH-CG-0230-03,father,kidney disease,unknown,self-reported
+CG-0230,FH-CG-0230-04,unknown relative,autoimmune disease,absent,self-reported
+CG-0231,FH-CG-0231-01,grandparent,diabetes,absent,unknown in intake
+CG-0231,FH-CG-0231-02,unknown relative,heart disease,absent,
+CG-0231,FH-CG-0231-03,father,kidney disease,absent,unknown in intake
+CG-0231,FH-CG-0231-04,father,autoimmune disease,absent,unknown in intake
+CG-0232,FH-CG-0232-01,unknown,diabetes,present,unknown in intake
+CG-0232,FH-CG-0232-02,grandparent,heart disease,absent,unknown in intake
+CG-0232,FH-CG-0232-03,mother,kidney disease,absent,unknown in intake
+CG-0232,FH-CG-0232-04,unknown relative,autoimmune disease,absent,unknown in intake
+CG-0233,FH-CG-0233-01,grandparent,diabetes,absent,
+CG-0233,FH-CG-0233-02,father,heart disease,absent,
+CG-0233,FH-CG-0233-03,grandparent,kidney disease,absent,not asked this visit
+CG-0233,FH-CG-0233-04,father,autoimmune disease,absent,
+CG-0234,FH-CG-0234-01,mother,diabetes,absent,
+CG-0234,FH-CG-0234-02,mother,heart disease,absent,self-reported
+CG-0234,FH-CG-0234-03,grandparent,kidney disease,absent,self-reported
+CG-0234,FH-CG-0234-04,grandparent,autoimmune disease,absent,unknown in intake
+CG-0235,FH-CG-0235-01,father,diabetes,absent,
+CG-0235,FH-CG-0235-02,unknown relative,heart disease,unknown,unknown in intake
+CG-0235,FH-CG-0235-03,sibling,kidney disease,unknown,self-reported
+CG-0235,FH-CG-0235-04,grandparent,autoimmune disease,absent,self-reported
+CG-0236,FH-CG-0236-01,mother,diabetes,present,not asked this visit
+CG-0236,FH-CG-0236-02,grandparent,heart disease,present,not asked this visit
+CG-0236,FH-CG-0236-03,mother,kidney disease,absent,unknown in intake
+CG-0236,FH-CG-0236-04,grandparent,autoimmune disease,absent,self-reported
+CG-0237,FH-CG-0237-01,mother,diabetes,absent,not asked this visit
+CG-0237,FH-CG-0237-02,grandparent,heart disease,absent,
+CG-0237,FH-CG-0237-03,,kidney disease,absent,self-reported
+CG-0237,FH-CG-0237-04,father,autoimmune disease,unknown,unknown in intake
+CG-0238,FH-CG-0238-01,grandparent,diabetes,absent,
+CG-0238,FH-CG-0238-02,father,heart disease,absent,self-reported
+CG-0238,FH-CG-0238-03,mother,kidney disease,absent,
+CG-0238,FH-CG-0238-04,grandparent,autoimmune disease,present,unknown in intake
+CG-0239,FH-CG-0239-01,mother,diabetes,present,unknown in intake
+CG-0239,FH-CG-0239-02,father,heart disease,absent,
+CG-0239,FH-CG-0239-03,unknown relative,kidney disease,absent,unknown in intake
+CG-0239,FH-CG-0239-04,unknown relative,autoimmune disease,absent,
+CG-0240,FH-CG-0240-01,sibling,diabetes,absent,
+CG-0240,FH-CG-0240-02,unknown relative,heart disease,absent,unknown in intake
+CG-0240,FH-CG-0240-03,sibling,kidney disease,absent,not asked this visit
+CG-0240,FH-CG-0240-04,sibling,autoimmune disease,present,
+CG-0241,FH-CG-0241-01,father,diabetes,present,self-reported
+CG-0241,FH-CG-0241-02,sibling,heart disease,present,self-reported
+CG-0241,FH-CG-0241-03,mother,kidney disease,present,not asked this visit
+CG-0241,FH-CG-0241-04,unknown relative,autoimmune disease,absent,not asked this visit
+CG-0242,FH-CG-0242-01,father,diabetes,present,
+CG-0242,FH-CG-0242-02,father,heart disease,absent,unknown in intake
+CG-0242,FH-CG-0242-03,mother,kidney disease,absent,self-reported
+CG-0242,FH-CG-0242-04,mother,autoimmune disease,absent,unknown in intake
+CG-0243,FH-CG-0243-01,unknown relative,diabetes,present,
+CG-0243,FH-CG-0243-02,mother,heart disease,absent,unknown in intake
+CG-0243,FH-CG-0243-03,mother,kidney disease,absent,not asked this visit
+CG-0243,FH-CG-0243-04,father,autoimmune disease,unknown,not asked this visit
+CG-0244,FH-CG-0244-01,mother,diabetes,absent,self-reported
+CG-0244,FH-CG-0244-02,father,heart disease,absent,unknown in intake
+CG-0244,FH-CG-0244-03,missing,kidney disease,absent,
+CG-0244,FH-CG-0244-04,sibling,autoimmune disease,absent,self-reported
+CG-0245,FH-CG-0245-01,unknown relative,diabetes,present,self-reported
+CG-0245,FH-CG-0245-02,mother,heart disease,absent,self-reported
+CG-0245,FH-CG-0245-03,father,kidney disease,absent,
+CG-0245,FH-CG-0245-04,grandparent,autoimmune disease,absent,self-reported
+CG-0246,FH-CG-0246-01,grandparent,diabetes,present,self-reported
+CG-0246,FH-CG-0246-02,unknown relative,heart disease,present,
+CG-0246,FH-CG-0246-03,grandparent,kidney disease,absent,not asked this visit
+CG-0246,FH-CG-0246-04,sibling,autoimmune disease,absent,
+CG-0247,FH-CG-0247-01,mother,diabetes,absent,self-reported
+CG-0247,FH-CG-0247-02,father,heart disease,present,self-reported
+CG-0247,FH-CG-0247-03,unknown relative,kidney disease,absent,not asked this visit
+CG-0247,FH-CG-0247-04,grandparent,autoimmune disease,absent,not asked this visit
+CG-0248,FH-CG-0248-01,father,diabetes,absent,not asked this visit
+CG-0248,FH-CG-0248-02,sibling,heart disease,present,not asked this visit
+CG-0248,FH-CG-0248-03,mother,kidney disease,absent,
+CG-0248,FH-CG-0248-04,mother,autoimmune disease,absent,not asked this visit
+CG-0249,FH-CG-0249-01,father,diabetes,absent,not asked this visit
+CG-0249,FH-CG-0249-02,unknown relative,heart disease,unknown,
+CG-0249,FH-CG-0249-03,mother,kidney disease,absent,self-reported
+CG-0249,FH-CG-0249-04,father,autoimmune disease,absent,self-reported
+CG-0250,FH-CG-0250-01,unknown relative,diabetes,present,
+CG-0250,FH-CG-0250-02,father,heart disease,present,self-reported
+CG-0250,FH-CG-0250-03,mother,kidney disease,present,
+CG-0250,FH-CG-0250-04,sibling,autoimmune disease,absent,unknown in intake
+CG-0251,FH-CG-0251-01,unknown relative,diabetes,unknown,self-reported
+CG-0251,FH-CG-0251-02,mother,heart disease,unknown,unknown in intake
+CG-0251,FH-CG-0251-03,grandparent,kidney disease,present,unknown in intake
+CG-0251,FH-CG-0251-04,unknown relative,autoimmune disease,absent,
+CG-0252,FH-CG-0252-01,father,diabetes,present,self-reported
+CG-0252,FH-CG-0252-02,mother,heart disease,absent,unknown in intake
+CG-0252,FH-CG-0252-03,unknown relative,kidney disease,absent,not asked this visit
+CG-0252,FH-CG-0252-04,mother,autoimmune disease,absent,not asked this visit
+CG-0253,FH-CG-0253-01,unknown relative,diabetes,absent,not asked this visit
+CG-0253,FH-CG-0253-02,sibling,heart disease,absent,self-reported
+CG-0253,FH-CG-0253-03,mother,kidney disease,absent,not asked this visit
+CG-0253,FH-CG-0253-04,grandparent,autoimmune disease,absent,self-reported
+CG-0254,FH-CG-0254-01,sibling,diabetes,present,not asked this visit
+CG-0254,FH-CG-0254-02,None,heart disease,unknown,unknown in intake
+CG-0254,FH-CG-0254-03,grandparent,kidney disease,absent,self-reported
+CG-0254,FH-CG-0254-04,father,autoimmune disease,absent,not asked this visit
+CG-0255,FH-CG-0255-01,unknown relative,diabetes,unknown,
+CG-0255,FH-CG-0255-02,father,heart disease,absent,self-reported
+CG-0255,FH-CG-0255-03,grandparent,kidney disease,absent,self-reported
+CG-0255,FH-CG-0255-04,sibling,autoimmune disease,unknown,self-reported
+CG-0256,FH-CG-0256-01,sibling,diabetes,unknown,self-reported
+CG-0256,FH-CG-0256-02,mother,heart disease,unknown,self-reported
+CG-0256,FH-CG-0256-03,father,kidney disease,absent,unknown in intake
+CG-0256,FH-CG-0256-04,grandparent,autoimmune disease,absent,self-reported
+CG-0257,FH-CG-0257-01,sibling,diabetes,unknown,self-reported
+CG-0257,FH-CG-0257-02,grandparent,heart disease,present,unknown in intake
+CG-0257,FH-CG-0257-03,sibling,kidney disease,present,
+CG-0257,FH-CG-0257-04,sibling,autoimmune disease,absent,self-reported
+CG-0258,FH-CG-0258-01,mother,diabetes,absent,self-reported
+CG-0258,FH-CG-0258-02,mother,heart disease,absent,not asked this visit
+CG-0258,FH-CG-0258-03,father,kidney disease,present,self-reported
+CG-0258,FH-CG-0258-04,grandparent,autoimmune disease,absent,not asked this visit
+CG-0259,FH-CG-0259-01,mother,diabetes,absent,
+CG-0259,FH-CG-0259-02,mother,heart disease,absent,not asked this visit
+CG-0259,FH-CG-0259-03,grandparent,kidney disease,absent,not asked this visit
+CG-0259,FH-CG-0259-04,None,autoimmune disease,absent,
+CG-0260,FH-CG-0260-01,sibling,diabetes,absent,unknown in intake
+CG-0260,FH-CG-0260-02,sibling,heart disease,present,not asked this visit
+CG-0260,FH-CG-0260-03,mother,kidney disease,absent,self-reported
+CG-0260,FH-CG-0260-04,grandparent,autoimmune disease,absent,not asked this visit
+CG-0261,FH-CG-0261-01,grandparent,diabetes,absent,not asked this visit
+CG-0261,FH-CG-0261-02,unknown relative,heart disease,absent,unknown in intake
+CG-0261,FH-CG-0261-03,mother,kidney disease,absent,unknown in intake
+CG-0261,FH-CG-0261-04,mother,autoimmune disease,absent,not asked this visit
+CG-0262,FH-CG-0262-01,unknown relative,diabetes,absent,unknown in intake
+CG-0262,FH-CG-0262-02,mother,heart disease,absent,
+CG-0262,FH-CG-0262-03,grandparent,kidney disease,absent,self-reported
+CG-0262,FH-CG-0262-04,mother,autoimmune disease,absent,
+CG-0263,FH-CG-0263-01,father,diabetes,absent,self-reported
+CG-0263,FH-CG-0263-02,unknown relative,heart disease,absent,
+CG-0263,FH-CG-0263-03,mother,kidney disease,present,
+CG-0263,FH-CG-0263-04,father,autoimmune disease,unknown,
+CG-0264,FH-CG-0264-01,father,diabetes,absent,unknown in intake
+CG-0264,FH-CG-0264-02,mother,heart disease,unknown,unknown in intake
+CG-0264,FH-CG-0264-03,father,kidney disease,present,unknown in intake
+CG-0264,FH-CG-0264-04,father,autoimmune disease,present,not asked this visit
+CG-0265,FH-CG-0265-01,grandparent,diabetes,absent,
+CG-0265,FH-CG-0265-02,father,heart disease,absent,self-reported
+CG-0265,FH-CG-0265-03,mother,kidney disease,absent,not asked this visit
+CG-0265,FH-CG-0265-04,mother,autoimmune disease,unknown,
+CG-0266,FH-CG-0266-01,grandparent,diabetes,absent,
+CG-0266,FH-CG-0266-02,sibling,heart disease,absent,unknown in intake
+CG-0266,FH-CG-0266-03,sibling,kidney disease,absent,not asked this visit
+CG-0266,FH-CG-0266-04,mother,autoimmune disease,absent,unknown in intake
+CG-0267,FH-CG-0267-01,unknown relative,diabetes,absent,self-reported
+CG-0267,FH-CG-0267-02,mother,heart disease,absent,unknown in intake
+CG-0267,FH-CG-0267-03,father,kidney disease,absent,self-reported
+CG-0267,FH-CG-0267-04,grandparent,autoimmune disease,absent,self-reported
+CG-0268,FH-CG-0268-01,grandparent,diabetes,unknown,not asked this visit
+CG-0268,FH-CG-0268-02,father,heart disease,absent,self-reported
+CG-0268,FH-CG-0268-03,mother,kidney disease,absent,self-reported
+CG-0268,FH-CG-0268-04,unknown relative,autoimmune disease,absent,self-reported
+CG-0269,FH-CG-0269-01,mother,diabetes,absent,self-reported
+CG-0269,FH-CG-0269-02,unknown relative,heart disease,absent,not asked this visit
+CG-0269,FH-CG-0269-03,grandparent,kidney disease,absent,self-reported
+CG-0269,FH-CG-0269-04,unknown relative,autoimmune disease,unknown,unknown in intake
+CG-0270,FH-CG-0270-01,father,diabetes,absent,self-reported
+CG-0270,FH-CG-0270-02,sibling,heart disease,absent,unknown in intake
+CG-0270,FH-CG-0270-03,unknown relative,kidney disease,absent,
+CG-0270,FH-CG-0270-04,missing,autoimmune disease,absent,self-reported
+CG-0271,FH-CG-0271-01,father,diabetes,absent,not asked this visit
+CG-0271,FH-CG-0271-02,father,heart disease,absent,self-reported
+CG-0271,FH-CG-0271-03,mother,kidney disease,unknown,self-reported
+CG-0271,FH-CG-0271-04,unknown relative,autoimmune disease,absent,unknown in intake
+CG-0272,FH-CG-0272-01,grandparent,diabetes,absent,self-reported
+CG-0272,FH-CG-0272-02,sibling,heart disease,unknown,self-reported
+CG-0272,FH-CG-0272-03,sibling,kidney disease,absent,not asked this visit
+CG-0272,FH-CG-0272-04,grandparent,autoimmune disease,absent,unknown in intake
+CG-0273,FH-CG-0273-01,unknown relative,diabetes,absent,self-reported
+CG-0273,FH-CG-0273-02,sibling,heart disease,absent,self-reported
+CG-0273,FH-CG-0273-03,sibling,kidney disease,absent,self-reported
+CG-0273,FH-CG-0273-04,unknown relative,autoimmune disease,absent,
+CG-0274,FH-CG-0274-01,mother,diabetes,unknown,
+CG-0274,FH-CG-0274-02,grandparent,heart disease,absent,self-reported
+CG-0274,FH-CG-0274-03,grandparent,kidney disease,unknown,self-reported
+CG-0274,FH-CG-0274-04,sibling,autoimmune disease,absent,self-reported
+CG-0275,FH-CG-0275-01,mother,diabetes,absent,unknown in intake
+CG-0275,FH-CG-0275-02,unknown relative,heart disease,absent,self-reported
+CG-0275,FH-CG-0275-03,father,kidney disease,unknown,self-reported
+CG-0275,FH-CG-0275-04,None,autoimmune disease,absent,self-reported
+CG-0276,FH-CG-0276-01,sibling,diabetes,present,self-reported
+CG-0276,FH-CG-0276-02,unknown relative,heart disease,absent,not asked this visit
+CG-0276,FH-CG-0276-03,mother,kidney disease,present,not asked this visit
+CG-0276,FH-CG-0276-04,father,autoimmune disease,present,not asked this visit
+CG-0277,FH-CG-0277-01,mother,diabetes,absent,
+CG-0277,FH-CG-0277-02,mother,heart disease,absent,not asked this visit
+CG-0277,FH-CG-0277-03,grandparent,kidney disease,absent,self-reported
+CG-0277,FH-CG-0277-04,sibling,autoimmune disease,present,self-reported
+CG-0278,FH-CG-0278-01,grandparent,diabetes,absent,unknown in intake
+CG-0278,FH-CG-0278-02,sibling,heart disease,absent,self-reported
+CG-0278,FH-CG-0278-03,father,kidney disease,unknown,self-reported
+CG-0278,FH-CG-0278-04,grandparent,autoimmune disease,absent,
+CG-0279,FH-CG-0279-01,grandparent,diabetes,absent,self-reported
+CG-0279,FH-CG-0279-02,grandparent,heart disease,unknown,self-reported
+CG-0279,FH-CG-0279-03,mother,kidney disease,absent,
+CG-0279,FH-CG-0279-04,unknown relative,autoimmune disease,absent,self-reported
+CG-0280,FH-CG-0280-01,sibling,diabetes,absent,
+CG-0280,FH-CG-0280-02,father,heart disease,present,self-reported
+CG-0280,FH-CG-0280-03,sibling,kidney disease,absent,self-reported
+CG-0280,FH-CG-0280-04,unknown relative,autoimmune disease,absent,not asked this visit
+CG-0281,FH-CG-0281-01,grandparent,diabetes,absent,not asked this visit
+CG-0281,FH-CG-0281-02,unknown relative,heart disease,present,self-reported
+CG-0281,FH-CG-0281-03,sibling,kidney disease,absent,not asked this visit
+CG-0281,FH-CG-0281-04,grandparent,autoimmune disease,absent,self-reported
+CG-0282,FH-CG-0282-01,grandparent,diabetes,absent,self-reported
+CG-0282,FH-CG-0282-02,mother,heart disease,absent,unknown in intake
+CG-0282,FH-CG-0282-03,mother,kidney disease,absent,
+CG-0282,FH-CG-0282-04,grandparent,autoimmune disease,unknown,
+CG-0283,FH-CG-0283-01,sibling,diabetes,absent,unknown in intake
+CG-0283,FH-CG-0283-02,father,heart disease,absent,not asked this visit
+CG-0283,FH-CG-0283-03,sibling,kidney disease,absent,unknown in intake
+CG-0283,FH-CG-0283-04,unknown relative,autoimmune disease,absent,not asked this visit
+CG-0284,FH-CG-0284-01,father,diabetes,absent,
+CG-0284,FH-CG-0284-02,father,heart disease,absent,
+CG-0284,FH-CG-0284-03,missing,kidney disease,absent,not asked this visit
+CG-0284,FH-CG-0284-04,father,autoimmune disease,absent,not asked this visit
+CG-0285,FH-CG-0285-01,mother,diabetes,unknown,self-reported
+CG-0285,FH-CG-0285-02,unknown relative,heart disease,absent,
+CG-0285,FH-CG-0285-03,mother,kidney disease,absent,unknown in intake
+CG-0285,FH-CG-0285-04,sibling,autoimmune disease,unknown,self-reported
+CG-0286,FH-CG-0286-01,sibling,diabetes,present,self-reported
+CG-0286,FH-CG-0286-02,unknown relative,heart disease,absent,unknown in intake
+CG-0286,FH-CG-0286-03,father,kidney disease,absent,not asked this visit
+CG-0286,FH-CG-0286-04,father,autoimmune disease,unknown,self-reported
+CG-0287,FH-CG-0287-01,grandparent,diabetes,absent,
+CG-0287,FH-CG-0287-02,father,heart disease,present,self-reported
+CG-0287,FH-CG-0287-03,father,kidney disease,absent,unknown in intake
+CG-0287,FH-CG-0287-04,father,autoimmune disease,unknown,self-reported
+CG-0288,FH-CG-0288-01,grandparent,diabetes,absent,not asked this visit
+CG-0288,FH-CG-0288-02,unknown relative,heart disease,absent,self-reported
+CG-0288,FH-CG-0288-03,father,kidney disease,unknown,not asked this visit
+CG-0288,FH-CG-0288-04,father,autoimmune disease,unknown,unknown in intake
+CG-0289,FH-CG-0289-01,father,diabetes,absent,self-reported
+CG-0289,FH-CG-0289-02,unknown relative,heart disease,absent,self-reported
+CG-0289,FH-CG-0289-03,mother,kidney disease,present,self-reported
+CG-0289,FH-CG-0289-04,grandparent,autoimmune disease,unknown,not asked this visit
+CG-0290,FH-CG-0290-01,grandparent,diabetes,present,self-reported
+CG-0290,FH-CG-0290-02,sibling,heart disease,absent,self-reported
+CG-0290,FH-CG-0290-03,father,kidney disease,absent,not asked this visit
+CG-0290,FH-CG-0290-04,father,autoimmune disease,absent,not asked this visit
+CG-0291,FH-CG-0291-01,mother,diabetes,unknown,not asked this visit
+CG-0291,FH-CG-0291-02,mother,heart disease,unknown,not asked this visit
+CG-0291,FH-CG-0291-03,unknown relative,kidney disease,absent,self-reported
+CG-0291,FH-CG-0291-04,grandparent,autoimmune disease,unknown,self-reported
+CG-0292,FH-CG-0292-01,grandparent,diabetes,absent,self-reported
+CG-0292,FH-CG-0292-02,unknown relative,heart disease,unknown,unknown in intake
+CG-0292,FH-CG-0292-03,unknown relative,kidney disease,unknown,
+CG-0292,FH-CG-0292-04,mother,autoimmune disease,absent,self-reported
+CG-0293,FH-CG-0293-01,father,diabetes,absent,not asked this visit
+CG-0293,FH-CG-0293-02,mother,heart disease,absent,self-reported
+CG-0293,FH-CG-0293-03,father,kidney disease,absent,unknown in intake
+CG-0293,FH-CG-0293-04,mother,autoimmune disease,absent,unknown in intake
+CG-0294,FH-CG-0294-01,father,diabetes,present,unknown in intake
+CG-0294,FH-CG-0294-02,father,heart disease,absent,self-reported
+CG-0294,FH-CG-0294-03,mother,kidney disease,absent,unknown in intake
+CG-0294,FH-CG-0294-04,sibling,autoimmune disease,present,unknown in intake
+CG-0295,FH-CG-0295-01,father,diabetes,absent,not asked this visit
+CG-0295,FH-CG-0295-02,father,heart disease,absent,self-reported
+CG-0295,FH-CG-0295-03,unknown relative,kidney disease,unknown,self-reported
+CG-0295,FH-CG-0295-04,unknown relative,autoimmune disease,absent,not asked this visit
+CG-0296,FH-CG-0296-01,sibling,diabetes,absent,not asked this visit
+CG-0296,FH-CG-0296-02,mother,heart disease,absent,not asked this visit
+CG-0296,FH-CG-0296-03,father,kidney disease,absent,
+CG-0296,FH-CG-0296-04,grandparent,autoimmune disease,unknown,
+CG-0297,FH-CG-0297-01,unknown relative,diabetes,unknown,not asked this visit
+CG-0297,FH-CG-0297-02,father,heart disease,absent,self-reported
+CG-0297,FH-CG-0297-03,father,kidney disease,unknown,self-reported
+CG-0297,FH-CG-0297-04,sibling,autoimmune disease,absent,not asked this visit
+CG-0298,FH-CG-0298-01,sibling,diabetes,present,not asked this visit
+CG-0298,FH-CG-0298-02,father,heart disease,present,not asked this visit
+CG-0298,FH-CG-0298-03,father,kidney disease,absent,unknown in intake
+CG-0298,FH-CG-0298-04,unknown relative,autoimmune disease,absent,not asked this visit
+CG-0299,FH-CG-0299-01,sibling,diabetes,present,unknown in intake
+CG-0299,FH-CG-0299-02,,heart disease,absent,self-reported
+CG-0299,FH-CG-0299-03,father,kidney disease,absent,
+CG-0299,FH-CG-0299-04,unknown relative,autoimmune disease,absent,self-reported
+CG-0300,FH-CG-0300-01,father,diabetes,unknown,self-reported
+CG-0300,FH-CG-0300-02,grandparent,heart disease,present,self-reported
+CG-0300,FH-CG-0300-03,mother,kidney disease,unknown,not asked this visit
+CG-0300,FH-CG-0300-04,mother,autoimmune disease,unknown,unknown in intake
+CG-0301,FH-CG-0301-01,father,diabetes,present,self-reported
+CG-0301,FH-CG-0301-02,father,heart disease,absent,
+CG-0301,FH-CG-0301-03,grandparent,kidney disease,absent,self-reported
+CG-0301,FH-CG-0301-04,father,autoimmune disease,absent,unknown in intake
+CG-0302,FH-CG-0302-01,sibling,diabetes,absent,self-reported
+CG-0302,FH-CG-0302-02,father,heart disease,absent,unknown in intake
+CG-0302,FH-CG-0302-03,father,kidney disease,present,not asked this visit
+CG-0302,FH-CG-0302-04,,autoimmune disease,absent,self-reported
+CG-0303,FH-CG-0303-01,father,diabetes,absent,unknown in intake
+CG-0303,FH-CG-0303-02,grandparent,heart disease,absent,not asked this visit
+CG-0303,FH-CG-0303-03,father,kidney disease,unknown,not asked this visit
+CG-0303,FH-CG-0303-04,grandparent,autoimmune disease,absent,unknown in intake
+CG-0304,FH-CG-0304-01,mother,diabetes,absent,unknown in intake
+CG-0304,FH-CG-0304-02,grandparent,heart disease,absent,self-reported
+CG-0304,FH-CG-0304-03,father,kidney disease,absent,not asked this visit
+CG-0304,FH-CG-0304-04,mother,autoimmune disease,present,not asked this visit
+CG-0305,FH-CG-0305-01,sibling,diabetes,present,not asked this visit
+CG-0305,FH-CG-0305-02,sibling,heart disease,present,self-reported
+CG-0305,FH-CG-0305-03,father,kidney disease,absent,not asked this visit
+CG-0305,FH-CG-0305-04,mother,autoimmune disease,absent,self-reported
+CG-0306,FH-CG-0306-01,grandparent,diabetes,absent,unknown in intake
+CG-0306,FH-CG-0306-02,father,heart disease,absent,self-reported
+CG-0306,FH-CG-0306-03,father,kidney disease,absent,not asked this visit
+CG-0306,FH-CG-0306-04,unknown relative,autoimmune disease,unknown,not asked this visit
+CG-0307,FH-CG-0307-01,mother,diabetes,absent,
+CG-0307,FH-CG-0307-02,unknown relative,heart disease,present,not asked this visit
+CG-0307,FH-CG-0307-03,father,kidney disease,absent,unknown in intake
+CG-0307,FH-CG-0307-04,father,autoimmune disease,absent,self-reported
+CG-0308,FH-CG-0308-01,grandparent,diabetes,present,not asked this visit
+CG-0308,FH-CG-0308-02,father,heart disease,present,self-reported
+CG-0308,FH-CG-0308-03,sibling,kidney disease,absent,not asked this visit
+CG-0308,FH-CG-0308-04,mother,autoimmune disease,unknown,
+CG-0309,FH-CG-0309-01,father,diabetes,absent,
+CG-0309,FH-CG-0309-02,father,heart disease,absent,self-reported
+CG-0309,FH-CG-0309-03,mother,kidney disease,unknown,self-reported
+CG-0309,FH-CG-0309-04,grandparent,autoimmune disease,absent,self-reported
+CG-0310,FH-CG-0310-01,grandparent,diabetes,absent,not asked this visit
+CG-0310,FH-CG-0310-02,father,heart disease,present,not asked this visit
+CG-0310,FH-CG-0310-03,father,kidney disease,unknown,self-reported
+CG-0310,FH-CG-0310-04,father,autoimmune disease,absent,not asked this visit
+CG-0311,FH-CG-0311-01,mother,diabetes,absent,self-reported
+CG-0311,FH-CG-0311-02,unknown relative,heart disease,absent,not asked this visit
+CG-0311,FH-CG-0311-03,mother,kidney disease,absent,self-reported
+CG-0311,FH-CG-0311-04,sibling,autoimmune disease,present,
+CG-0312,FH-CG-0312-01,father,diabetes,absent,
+CG-0312,FH-CG-0312-02,father,heart disease,absent,self-reported
+CG-0312,FH-CG-0312-03,father,kidney disease,absent,unknown in intake
+CG-0312,FH-CG-0312-04,father,autoimmune disease,absent,unknown in intake
+CG-0313,FH-CG-0313-01,mother,diabetes,unknown,unknown in intake
+CG-0313,FH-CG-0313-02,sibling,heart disease,unknown,self-reported
+CG-0313,FH-CG-0313-03,unknown relative,kidney disease,unknown,self-reported
+CG-0313,FH-CG-0313-04,mother,autoimmune disease,present,unknown in intake
+CG-0314,FH-CG-0314-01,unknown relative,diabetes,present,self-reported
+CG-0314,FH-CG-0314-02,father,heart disease,absent,
+CG-0314,FH-CG-0314-03,mother,kidney disease,absent,unknown in intake
+CG-0314,FH-CG-0314-04,sibling,autoimmune disease,present,self-reported
+CG-0315,FH-CG-0315-01,mother,diabetes,absent,
+CG-0315,FH-CG-0315-02,grandparent,heart disease,absent,self-reported
+CG-0315,FH-CG-0315-03,mother,kidney disease,absent,self-reported
+CG-0315,FH-CG-0315-04,sibling,autoimmune disease,absent,unknown in intake
+CG-0316,FH-CG-0316-01,mother,diabetes,absent,not asked this visit
+CG-0316,FH-CG-0316-02,father,heart disease,absent,self-reported
+CG-0316,FH-CG-0316-03,sibling,kidney disease,unknown,self-reported
+CG-0316,FH-CG-0316-04,grandparent,autoimmune disease,absent,self-reported
+CG-0317,FH-CG-0317-01,,diabetes,absent,self-reported
+CG-0317,FH-CG-0317-02,grandparent,heart disease,absent,self-reported
+CG-0317,FH-CG-0317-03,grandparent,kidney disease,unknown,self-reported
+CG-0317,FH-CG-0317-04,grandparent,autoimmune disease,absent,self-reported
+CG-0318,FH-CG-0318-01,unknown relative,diabetes,absent,self-reported
+CG-0318,FH-CG-0318-02,father,heart disease,absent,self-reported
+CG-0318,FH-CG-0318-03,sibling,kidney disease,absent,unknown in intake
+CG-0318,FH-CG-0318-04,grandparent,autoimmune disease,present,unknown in intake
+CG-0319,FH-CG-0319-01,mother,diabetes,absent,unknown in intake
+CG-0319,FH-CG-0319-02,mother,heart disease,unknown,self-reported
+CG-0319,FH-CG-0319-03,sibling,kidney disease,absent,unknown in intake
+CG-0319,FH-CG-0319-04,unknown relative,autoimmune disease,unknown,not asked this visit
+CG-0320,FH-CG-0320-01,mother,diabetes,present,unknown in intake
+CG-0320,FH-CG-0320-02,grandparent,heart disease,absent,not asked this visit
+CG-0320,FH-CG-0320-03,father,kidney disease,absent,
+CG-0320,FH-CG-0320-04,grandparent,autoimmune disease,unknown,unknown in intake
+CG-0321,FH-CG-0321-01,,diabetes,absent,
+CG-0321,FH-CG-0321-02,unknown relative,heart disease,absent,self-reported
+CG-0321,FH-CG-0321-03,unknown relative,kidney disease,absent,self-reported
+CG-0321,FH-CG-0321-04,sibling,autoimmune disease,unknown,
+CG-0322,FH-CG-0322-01,father,diabetes,absent,
+CG-0322,FH-CG-0322-02,mother,heart disease,absent,not asked this visit
+CG-0322,FH-CG-0322-03,sibling,kidney disease,absent,not asked this visit
+CG-0322,FH-CG-0322-04,grandparent,autoimmune disease,absent,unknown in intake
+CG-0323,FH-CG-0323-01,grandparent,diabetes,absent,not asked this visit
+CG-0323,FH-CG-0323-02,grandparent,heart disease,present,self-reported
+CG-0323,FH-CG-0323-03,mother,kidney disease,absent,self-reported
+CG-0323,FH-CG-0323-04,grandparent,autoimmune disease,absent,
+CG-0324,FH-CG-0324-01,unknown relative,diabetes,present,
+CG-0324,FH-CG-0324-02,sibling,heart disease,absent,self-reported
+CG-0324,FH-CG-0324-03,grandparent,kidney disease,absent,self-reported
+CG-0324,FH-CG-0324-04,father,autoimmune disease,absent,
+CG-0325,FH-CG-0325-01,father,diabetes,absent,not asked this visit
+CG-0325,FH-CG-0325-02,father,heart disease,present,self-reported
+CG-0325,FH-CG-0325-03,mother,kidney disease,present,self-reported
+CG-0325,FH-CG-0325-04,sibling,autoimmune disease,absent,not asked this visit
+CG-0326,FH-CG-0326-01,unknown relative,diabetes,absent,self-reported
+CG-0326,FH-CG-0326-02,grandparent,heart disease,absent,self-reported
+CG-0326,FH-CG-0326-03,unknown relative,kidney disease,absent,self-reported
+CG-0326,FH-CG-0326-04,father,autoimmune disease,unknown,self-reported
+CG-0327,FH-CG-0327-01,mother,diabetes,present,
+CG-0327,FH-CG-0327-02,grandparent,heart disease,absent,unknown in intake
+CG-0327,FH-CG-0327-03,father,kidney disease,present,unknown in intake
+CG-0327,FH-CG-0327-04,None,autoimmune disease,absent,not asked this visit
+CG-0328,FH-CG-0328-01,unknown relative,diabetes,present,unknown in intake
+CG-0328,FH-CG-0328-02,unknown relative,heart disease,present,self-reported
+CG-0328,FH-CG-0328-03,grandparent,kidney disease,absent,self-reported
+CG-0328,FH-CG-0328-04,unknown relative,autoimmune disease,unknown,not asked this visit
+CG-0329,FH-CG-0329-01,father,diabetes,unknown,self-reported
+CG-0329,FH-CG-0329-02,unknown relative,heart disease,present,self-reported
+CG-0329,FH-CG-0329-03,father,kidney disease,absent,
+CG-0329,FH-CG-0329-04,father,autoimmune disease,absent,
+CG-0330,FH-CG-0330-01,mother,diabetes,present,
+CG-0330,FH-CG-0330-02,unknown relative,heart disease,absent,unknown in intake
+CG-0330,FH-CG-0330-03,father,kidney disease,absent,unknown in intake
+CG-0330,FH-CG-0330-04,unknown relative,autoimmune disease,absent,
+CG-0331,FH-CG-0331-01,father,diabetes,present,not asked this visit
+CG-0331,FH-CG-0331-02,mother,heart disease,unknown,
+CG-0331,FH-CG-0331-03,grandparent,kidney disease,absent,
+CG-0331,FH-CG-0331-04,unknown relative,autoimmune disease,absent,unknown in intake
+CG-0332,FH-CG-0332-01,unknown relative,diabetes,absent,self-reported
+CG-0332,FH-CG-0332-02,sibling,heart disease,absent,not asked this visit
+CG-0332,FH-CG-0332-03,unknown relative,kidney disease,absent,
+CG-0332,FH-CG-0332-04,grandparent,autoimmune disease,absent,self-reported
+CG-0333,FH-CG-0333-01,sibling,diabetes,absent,self-reported
+CG-0333,FH-CG-0333-02,father,heart disease,absent,self-reported
+CG-0333,FH-CG-0333-03,mother,kidney disease,absent,self-reported
+CG-0333,FH-CG-0333-04,father,autoimmune disease,absent,not asked this visit
+CG-0334,FH-CG-0334-01,mother,diabetes,absent,unknown in intake
+CG-0334,FH-CG-0334-02,grandparent,heart disease,absent,unknown in intake
+CG-0334,FH-CG-0334-03,sibling,kidney disease,absent,unknown in intake
+CG-0334,FH-CG-0334-04,mother,autoimmune disease,absent,
+CG-0335,FH-CG-0335-01,mother,diabetes,present,not asked this visit
+CG-0335,FH-CG-0335-02,father,heart disease,absent,self-reported
+CG-0335,FH-CG-0335-03,unknown relative,kidney disease,absent,self-reported
+CG-0335,FH-CG-0335-04,mother,autoimmune disease,unknown,self-reported
+CG-0336,FH-CG-0336-01,sibling,diabetes,present,unknown in intake
+CG-0336,FH-CG-0336-02,grandparent,heart disease,unknown,not asked this visit
+CG-0336,FH-CG-0336-03,mother,kidney disease,absent,not asked this visit
+CG-0336,FH-CG-0336-04,unknown relative,autoimmune disease,absent,self-reported
+CG-0337,FH-CG-0337-01,father,diabetes,absent,self-reported
+CG-0337,FH-CG-0337-02,father,heart disease,absent,self-reported
+CG-0337,FH-CG-0337-03,sibling,kidney disease,absent,self-reported
+CG-0337,FH-CG-0337-04,unknown relative,autoimmune disease,unknown,self-reported
+CG-0338,FH-CG-0338-01,mother,diabetes,absent,
+CG-0338,FH-CG-0338-02,father,heart disease,absent,
+CG-0338,FH-CG-0338-03,grandparent,kidney disease,absent,unknown in intake
+CG-0338,FH-CG-0338-04,None,autoimmune disease,unknown,not asked this visit
+CG-0339,FH-CG-0339-01,sibling,diabetes,absent,unknown in intake
+CG-0339,FH-CG-0339-02,mother,heart disease,absent,self-reported
+CG-0339,FH-CG-0339-03,unknown relative,kidney disease,absent,unknown in intake
+CG-0339,FH-CG-0339-04,grandparent,autoimmune disease,absent,
+CG-0340,FH-CG-0340-01,father,diabetes,absent,not asked this visit
+CG-0340,FH-CG-0340-02,unknown relative,heart disease,present,not asked this visit
+CG-0340,FH-CG-0340-03,sibling,kidney disease,absent,not asked this visit
+CG-0340,FH-CG-0340-04,unknown relative,autoimmune disease,unknown,not asked this visit
+CG-0341,FH-CG-0341-01,father,diabetes,present,self-reported
+CG-0341,FH-CG-0341-02,grandparent,heart disease,absent,self-reported
+CG-0341,FH-CG-0341-03,sibling,kidney disease,unknown,not asked this visit
+CG-0341,FH-CG-0341-04,grandparent,autoimmune disease,absent,self-reported
+CG-0342,FH-CG-0342-01,father,diabetes,present,not asked this visit
+CG-0342,FH-CG-0342-02,unknown relative,heart disease,absent,self-reported
+CG-0342,FH-CG-0342-03,father,kidney disease,absent,not asked this visit
+CG-0342,FH-CG-0342-04,mother,autoimmune disease,present,
+CG-0343,FH-CG-0343-01,grandparent,diabetes,absent,unknown in intake
+CG-0343,FH-CG-0343-02,mother,heart disease,present,not asked this visit
+CG-0343,FH-CG-0343-03,father,kidney disease,absent,not asked this visit
+CG-0343,FH-CG-0343-04,father,autoimmune disease,present,self-reported
+CG-0344,FH-CG-0344-01,mother,diabetes,absent,self-reported
+CG-0344,FH-CG-0344-02,missing,heart disease,absent,not asked this visit
+CG-0344,FH-CG-0344-03,mother,kidney disease,absent,not asked this visit
+CG-0344,FH-CG-0344-04,sibling,autoimmune disease,present,
+CG-0345,FH-CG-0345-01,sibling,diabetes,absent,self-reported
+CG-0345,FH-CG-0345-02,father,heart disease,present,self-reported
+CG-0345,FH-CG-0345-03,unknown relative,kidney disease,absent,
+CG-0345,FH-CG-0345-04,grandparent,autoimmune disease,absent,
+CG-0346,FH-CG-0346-01,grandparent,diabetes,present,self-reported
+CG-0346,FH-CG-0346-02,mother,heart disease,unknown,not asked this visit
+CG-0346,FH-CG-0346-03,mother,kidney disease,absent,unknown in intake
+CG-0346,FH-CG-0346-04,mother,autoimmune disease,absent,not asked this visit
+CG-0347,FH-CG-0347-01,sibling,diabetes,absent,self-reported
+CG-0347,FH-CG-0347-02,sibling,heart disease,absent,self-reported
+CG-0347,FH-CG-0347-03,unknown relative,kidney disease,absent,self-reported
+CG-0347,FH-CG-0347-04,mother,autoimmune disease,unknown,unknown in intake
+CG-0348,FH-CG-0348-01,father,diabetes,present,self-reported
+CG-0348,FH-CG-0348-02,mother,heart disease,absent,self-reported
+CG-0348,FH-CG-0348-03,grandparent,kidney disease,unknown,not asked this visit
+CG-0348,FH-CG-0348-04,father,autoimmune disease,absent,self-reported
+CG-0349,FH-CG-0349-01,father,diabetes,absent,not asked this visit
+CG-0349,FH-CG-0349-02,father,heart disease,absent,self-reported
+CG-0349,FH-CG-0349-03,None,kidney disease,absent,self-reported
+CG-0349,FH-CG-0349-04,mother,autoimmune disease,absent,self-reported
+CG-0350,FH-CG-0350-01,unknown relative,diabetes,absent,self-reported
+CG-0350,FH-CG-0350-02,mother,heart disease,present,not asked this visit
+CG-0350,FH-CG-0350-03,missing,kidney disease,absent,not asked this visit
+CG-0350,FH-CG-0350-04,mother,autoimmune disease,absent,self-reported
+CG-0351,FH-CG-0351-01,father,diabetes,present,self-reported
+CG-0351,FH-CG-0351-02,grandparent,heart disease,absent,unknown in intake
+CG-0351,FH-CG-0351-03,father,kidney disease,unknown,unknown in intake
+CG-0351,FH-CG-0351-04,grandparent,autoimmune disease,absent,not asked this visit
+CG-0352,FH-CG-0352-01,None,diabetes,absent,self-reported
+CG-0352,FH-CG-0352-02,father,heart disease,absent,unknown in intake
+CG-0352,FH-CG-0352-03,sibling,kidney disease,absent,not asked this visit
+CG-0352,FH-CG-0352-04,mother,autoimmune disease,unknown,
+CG-0353,FH-CG-0353-01,mother,diabetes,present,not asked this visit
+CG-0353,FH-CG-0353-02,mother,heart disease,absent,self-reported
+CG-0353,FH-CG-0353-03,grandparent,kidney disease,absent,self-reported
+CG-0353,FH-CG-0353-04,missing,autoimmune disease,absent,self-reported
+CG-0354,FH-CG-0354-01,unknown relative,diabetes,absent,self-reported
+CG-0354,FH-CG-0354-02,unknown relative,heart disease,absent,self-reported
+CG-0354,FH-CG-0354-03,,kidney disease,absent,self-reported
+CG-0354,FH-CG-0354-04,mother,autoimmune disease,present,self-reported
+CG-0355,FH-CG-0355-01,unknown relative,diabetes,absent,self-reported
+CG-0355,FH-CG-0355-02,mother,heart disease,present,
+CG-0355,FH-CG-0355-03,father,kidney disease,absent,not asked this visit
+CG-0355,FH-CG-0355-04,father,autoimmune disease,unknown,not asked this visit
+CG-0356,FH-CG-0356-01,mother,diabetes,absent,not asked this visit
+CG-0356,FH-CG-0356-02,unknown relative,heart disease,unknown,
+CG-0356,FH-CG-0356-03,father,kidney disease,absent,self-reported
+CG-0356,FH-CG-0356-04,mother,autoimmune disease,unknown,self-reported
+CG-0357,FH-CG-0357-01,sibling,diabetes,absent,not asked this visit
+CG-0357,FH-CG-0357-02,father,heart disease,unknown,unknown in intake
+CG-0357,FH-CG-0357-03,grandparent,kidney disease,unknown,not asked this visit
+CG-0357,FH-CG-0357-04,sibling,autoimmune disease,absent,unknown in intake
+CG-0358,FH-CG-0358-01,mother,diabetes,present,unknown in intake
+CG-0358,FH-CG-0358-02,mother,heart disease,unknown,unknown in intake
+CG-0358,FH-CG-0358-03,unknown relative,kidney disease,absent,self-reported
+CG-0358,FH-CG-0358-04,mother,autoimmune disease,absent,self-reported
+CG-0359,FH-CG-0359-01,sibling,diabetes,absent,self-reported
+CG-0359,FH-CG-0359-02,father,heart disease,present,self-reported
+CG-0359,FH-CG-0359-03,mother,kidney disease,unknown,self-reported
+CG-0359,FH-CG-0359-04,grandparent,autoimmune disease,absent,not asked this visit
+CG-0360,FH-CG-0360-01,grandparent,diabetes,absent,self-reported
+CG-0360,FH-CG-0360-02,unknown relative,heart disease,unknown,self-reported
+CG-0360,FH-CG-0360-03,father,kidney disease,absent,self-reported
+CG-0360,FH-CG-0360-04,mother,autoimmune disease,absent,
+CG-0361,FH-CG-0361-01,mother,diabetes,present,not asked this visit
+CG-0361,FH-CG-0361-02,unknown relative,heart disease,unknown,
+CG-0361,FH-CG-0361-03,unknown relative,kidney disease,absent,
+CG-0361,FH-CG-0361-04,father,autoimmune disease,unknown,
+CG-0362,FH-CG-0362-01,father,diabetes,present,not asked this visit
+CG-0362,FH-CG-0362-02,sibling,heart disease,absent,not asked this visit
+CG-0362,FH-CG-0362-03,unknown relative,kidney disease,absent,self-reported
+CG-0362,FH-CG-0362-04,mother,autoimmune disease,absent,not asked this visit
+CG-0363,FH-CG-0363-01,mother,diabetes,present,self-reported
+CG-0363,FH-CG-0363-02,grandparent,heart disease,absent,self-reported
+CG-0363,FH-CG-0363-03,father,kidney disease,absent,self-reported
+CG-0363,FH-CG-0363-04,father,autoimmune disease,absent,
+CG-0364,FH-CG-0364-01,unknown relative,diabetes,absent,
+CG-0364,FH-CG-0364-02,unknown relative,heart disease,present,not asked this visit
+CG-0364,FH-CG-0364-03,sibling,kidney disease,present,self-reported
+CG-0364,FH-CG-0364-04,father,autoimmune disease,present,unknown in intake
+CG-0365,FH-CG-0365-01,father,diabetes,unknown,unknown in intake
+CG-0365,FH-CG-0365-02,father,heart disease,unknown,unknown in intake
+CG-0365,FH-CG-0365-03,father,kidney disease,absent,self-reported
+CG-0365,FH-CG-0365-04,missing,autoimmune disease,present,self-reported
+CG-0366,FH-CG-0366-01,father,diabetes,present,
+CG-0366,FH-CG-0366-02,unknown relative,heart disease,absent,unknown in intake
+CG-0366,FH-CG-0366-03,father,kidney disease,absent,
+CG-0366,FH-CG-0366-04,mother,autoimmune disease,absent,self-reported
+CG-0367,FH-CG-0367-01,father,diabetes,absent,unknown in intake
+CG-0367,FH-CG-0367-02,grandparent,heart disease,present,not asked this visit
+CG-0367,FH-CG-0367-03,grandparent,kidney disease,absent,not asked this visit
+CG-0367,FH-CG-0367-04,sibling,autoimmune disease,absent,unknown in intake
+CG-0368,FH-CG-0368-01,sibling,diabetes,present,self-reported
+CG-0368,FH-CG-0368-02,unknown relative,heart disease,present,self-reported
+CG-0368,FH-CG-0368-03,mother,kidney disease,absent,unknown in intake
+CG-0368,FH-CG-0368-04,grandparent,autoimmune disease,absent,self-reported
+CG-0369,FH-CG-0369-01,grandparent,diabetes,unknown,unknown in intake
+CG-0369,FH-CG-0369-02,unknown relative,heart disease,absent,
+CG-0369,FH-CG-0369-03,sibling,kidney disease,absent,not asked this visit
+CG-0369,FH-CG-0369-04,sibling,autoimmune disease,absent,self-reported
+CG-0370,FH-CG-0370-01,unknown relative,diabetes,present,self-reported
+CG-0370,FH-CG-0370-02,father,heart disease,present,unknown in intake
+CG-0370,FH-CG-0370-03,mother,kidney disease,absent,self-reported
+CG-0370,FH-CG-0370-04,father,autoimmune disease,absent,self-reported
+CG-0371,FH-CG-0371-01,mother,diabetes,present,self-reported
+CG-0371,FH-CG-0371-02,grandparent,heart disease,present,not asked this visit
+CG-0371,FH-CG-0371-03,father,kidney disease,absent,self-reported
+CG-0371,FH-CG-0371-04,sibling,autoimmune disease,absent,
+CG-0372,FH-CG-0372-01,unknown relative,diabetes,absent,unknown in intake
+CG-0372,FH-CG-0372-02,grandparent,heart disease,absent,unknown in intake
+CG-0372,FH-CG-0372-03,mother,kidney disease,unknown,unknown in intake
+CG-0372,FH-CG-0372-04,mother,autoimmune disease,absent,not asked this visit
+CG-0373,FH-CG-0373-01,father,diabetes,unknown,self-reported
+CG-0373,FH-CG-0373-02,mother,heart disease,present,
+CG-0373,FH-CG-0373-03,grandparent,kidney disease,absent,not asked this visit
+CG-0373,FH-CG-0373-04,father,autoimmune disease,absent,self-reported
+CG-0374,FH-CG-0374-01,grandparent,diabetes,absent,self-reported
+CG-0374,FH-CG-0374-02,sibling,heart disease,present,unknown in intake
+CG-0374,FH-CG-0374-03,unknown relative,kidney disease,present,unknown in intake
+CG-0374,FH-CG-0374-04,father,autoimmune disease,unknown,
+CG-0375,FH-CG-0375-01,grandparent,diabetes,present,unknown in intake
+CG-0375,FH-CG-0375-02,father,heart disease,unknown,self-reported
+CG-0375,FH-CG-0375-03,mother,kidney disease,absent,
+CG-0375,FH-CG-0375-04,sibling,autoimmune disease,absent,not asked this visit
+CG-0376,FH-CG-0376-01,father,diabetes,absent,self-reported
+CG-0376,FH-CG-0376-02,father,heart disease,absent,not asked this visit
+CG-0376,FH-CG-0376-03,unknown relative,kidney disease,absent,
+CG-0376,FH-CG-0376-04,father,autoimmune disease,unknown,not asked this visit
+CG-0377,FH-CG-0377-01,mother,diabetes,present,self-reported
+CG-0377,FH-CG-0377-02,grandparent,heart disease,absent,self-reported
+CG-0377,FH-CG-0377-03,mother,kidney disease,absent,
+CG-0377,FH-CG-0377-04,mother,autoimmune disease,absent,unknown in intake
+CG-0378,FH-CG-0378-01,mother,diabetes,absent,not asked this visit
+CG-0378,FH-CG-0378-02,grandparent,heart disease,present,unknown in intake
+CG-0378,FH-CG-0378-03,father,kidney disease,absent,
+CG-0378,FH-CG-0378-04,father,autoimmune disease,absent,not asked this visit
+CG-0379,FH-CG-0379-01,sibling,diabetes,present,self-reported
+CG-0379,FH-CG-0379-02,grandparent,heart disease,absent,self-reported
+CG-0379,FH-CG-0379-03,grandparent,kidney disease,absent,not asked this visit
+CG-0379,FH-CG-0379-04,mother,autoimmune disease,absent,self-reported
+CG-0380,FH-CG-0380-01,grandparent,diabetes,unknown,not asked this visit
+CG-0380,FH-CG-0380-02,sibling,heart disease,unknown,
+CG-0380,FH-CG-0380-03,mother,kidney disease,unknown,unknown in intake
+CG-0380,FH-CG-0380-04,father,autoimmune disease,absent,
+CG-0381,FH-CG-0381-01,father,diabetes,absent,self-reported
+CG-0381,FH-CG-0381-02,father,heart disease,present,self-reported
+CG-0381,FH-CG-0381-03,grandparent,kidney disease,unknown,self-reported
+CG-0381,FH-CG-0381-04,father,autoimmune disease,unknown,self-reported
+CG-0382,FH-CG-0382-01,mother,diabetes,absent,self-reported
+CG-0382,FH-CG-0382-02,,heart disease,absent,not asked this visit
+CG-0382,FH-CG-0382-03,father,kidney disease,absent,unknown in intake
+CG-0382,FH-CG-0382-04,missing,autoimmune disease,absent,self-reported
+CG-0383,FH-CG-0383-01,unknown relative,diabetes,unknown,self-reported
+CG-0383,FH-CG-0383-02,unknown relative,heart disease,present,unknown in intake
+CG-0383,FH-CG-0383-03,grandparent,kidney disease,unknown,
+CG-0383,FH-CG-0383-04,sibling,autoimmune disease,absent,not asked this visit
+CG-0384,FH-CG-0384-01,unknown relative,diabetes,absent,self-reported
+CG-0384,FH-CG-0384-02,father,heart disease,present,not asked this visit
+CG-0384,FH-CG-0384-03,mother,kidney disease,unknown,not asked this visit
+CG-0384,FH-CG-0384-04,sibling,autoimmune disease,absent,unknown in intake
+CG-0385,FH-CG-0385-01,mother,diabetes,absent,unknown in intake
+CG-0385,FH-CG-0385-02,father,heart disease,present,self-reported
+CG-0385,FH-CG-0385-03,father,kidney disease,absent,
+CG-0385,FH-CG-0385-04,father,autoimmune disease,present,
+CG-0386,FH-CG-0386-01,mother,diabetes,absent,
+CG-0386,FH-CG-0386-02,sibling,heart disease,present,not asked this visit
+CG-0386,FH-CG-0386-03,unknown relative,kidney disease,absent,unknown in intake
+CG-0386,FH-CG-0386-04,father,autoimmune disease,absent,not asked this visit
+CG-0387,FH-CG-0387-01,mother,diabetes,absent,self-reported
+CG-0387,FH-CG-0387-02,mother,heart disease,unknown,not asked this visit
+CG-0387,FH-CG-0387-03,sibling,kidney disease,unknown,self-reported
+CG-0387,FH-CG-0387-04,mother,autoimmune disease,unknown,unknown in intake
+CG-0388,FH-CG-0388-01,father,diabetes,absent,self-reported
+CG-0388,FH-CG-0388-02,grandparent,heart disease,absent,not asked this visit
+CG-0388,FH-CG-0388-03,grandparent,kidney disease,absent,self-reported
+CG-0388,FH-CG-0388-04,unknown relative,autoimmune disease,present,self-reported
+CG-0389,FH-CG-0389-01,sibling,diabetes,unknown,unknown in intake
+CG-0389,FH-CG-0389-02,grandparent,heart disease,absent,self-reported
+CG-0389,FH-CG-0389-03,father,kidney disease,unknown,not asked this visit
+CG-0389,FH-CG-0389-04,unknown relative,autoimmune disease,absent,not asked this visit
+CG-0390,FH-CG-0390-01,sibling,diabetes,absent,
+CG-0390,FH-CG-0390-02,grandparent,heart disease,present,not asked this visit
+CG-0390,FH-CG-0390-03,missing,kidney disease,unknown,
+CG-0390,FH-CG-0390-04,unknown relative,autoimmune disease,unknown,
+CG-0391,FH-CG-0391-01,father,diabetes,present,unknown in intake
+CG-0391,FH-CG-0391-02,grandparent,heart disease,unknown,not asked this visit
+CG-0391,FH-CG-0391-03,grandparent,kidney disease,unknown,
+CG-0391,FH-CG-0391-04,mother,autoimmune disease,absent,
+CG-0392,FH-CG-0392-01,father,diabetes,present,
+CG-0392,FH-CG-0392-02,father,heart disease,absent,
+CG-0392,FH-CG-0392-03,unknown relative,kidney disease,absent,not asked this visit
+CG-0392,FH-CG-0392-04,father,autoimmune disease,absent,not asked this visit
+CG-0393,FH-CG-0393-01,mother,diabetes,present,self-reported
+CG-0393,FH-CG-0393-02,father,heart disease,absent,self-reported
+CG-0393,FH-CG-0393-03,missing,kidney disease,absent,unknown in intake
+CG-0393,FH-CG-0393-04,father,autoimmune disease,absent,
+CG-0394,FH-CG-0394-01,sibling,diabetes,absent,unknown in intake
+CG-0394,FH-CG-0394-02,grandparent,heart disease,unknown,self-reported
+CG-0394,FH-CG-0394-03,sibling,kidney disease,absent,self-reported
+CG-0394,FH-CG-0394-04,sibling,autoimmune disease,absent,self-reported
+CG-0395,FH-CG-0395-01,unknown relative,diabetes,present,not asked this visit
+CG-0395,FH-CG-0395-02,mother,heart disease,absent,self-reported
+CG-0395,FH-CG-0395-03,sibling,kidney disease,absent,not asked this visit
+CG-0395,FH-CG-0395-04,sibling,autoimmune disease,unknown,self-reported
+CG-0396,FH-CG-0396-01,mother,diabetes,absent,unknown in intake
+CG-0396,FH-CG-0396-02,father,heart disease,absent,unknown in intake
+CG-0396,FH-CG-0396-03,mother,kidney disease,absent,not asked this visit
+CG-0396,FH-CG-0396-04,father,autoimmune disease,absent,self-reported
+CG-0397,FH-CG-0397-01,father,diabetes,absent,self-reported
+CG-0397,FH-CG-0397-02,sibling,heart disease,absent,not asked this visit
+CG-0397,FH-CG-0397-03,father,kidney disease,absent,not asked this visit
+CG-0397,FH-CG-0397-04,father,autoimmune disease,absent,unknown in intake
+CG-0398,FH-CG-0398-01,unknown relative,diabetes,absent,not asked this visit
+CG-0398,FH-CG-0398-02,mother,heart disease,absent,self-reported
+CG-0398,FH-CG-0398-03,sibling,kidney disease,absent,not asked this visit
+CG-0398,FH-CG-0398-04,grandparent,autoimmune disease,absent,not asked this visit
+CG-0399,FH-CG-0399-01,father,diabetes,absent,unknown in intake
+CG-0399,FH-CG-0399-02,sibling,heart disease,unknown,not asked this visit
+CG-0399,FH-CG-0399-03,unknown relative,kidney disease,present,unknown in intake
+CG-0399,FH-CG-0399-04,father,autoimmune disease,present,unknown in intake
+CG-0400,FH-CG-0400-01,sibling,diabetes,present,unknown in intake
+CG-0400,FH-CG-0400-02,grandparent,heart disease,unknown,
+CG-0400,FH-CG-0400-03,sibling,kidney disease,absent,
+CG-0400,FH-CG-0400-04,missing,autoimmune disease,unknown,self-reported

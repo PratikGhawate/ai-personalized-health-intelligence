@@ -1,0 +1,426 @@
+{
+  "patient_id": "CG-0342",
+  "scenario_type": "medication_safety",
+  "health_summary": "The available record contains 12 laboratory measurements across 4 laboratory types. The record also includes vital signs, medication information, reported symptoms, lifestyle context, wearable information. 4 longitudinal trend results are available. 3 missing-context items were identified.",
+  "key_insights": [
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "ALT trend",
+      "summary": "ALT appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 57.0 U/L on 2025-04-07 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "AST trend",
+      "summary": "AST appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 27.0 U/L on 2025-03-31 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "Creatinine trend",
+      "summary": "Creatinine appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 1.38 mg/dL on 2025-03-30 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "eGFR trend",
+      "summary": "eGFR appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 98.0 mL/min/1.73m2 on 2025-04-03 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "important_missing_context",
+      "title": "Missing Allergy History",
+      "summary": "Allergy History may provide additional context for interpreting the available health information.",
+      "evidence": "Allergy history is important for medication safety review.",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "important_missing_context",
+      "title": "Missing Medication Dose",
+      "summary": "Medication dose is needed to understand the medication record accurately.",
+      "evidence": "Dose is required for safe medication context review.",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "symptom_context",
+      "title": "Reported symptoms",
+      "summary": "The available record includes: rash. These should be interpreted with timing, severity, medications, and other clinical information.",
+      "evidence": "1 unique symptom(s) recorded",
+      "confidence": "medium",
+      "requires_clinician_review": true
+    }
+  ],
+  "trend_explanations": [
+    {
+      "lab_name": "ALT",
+      "normalized_lab_name": "alt",
+      "trend": "increasing",
+      "summary": "ALT appears to increase across the available measurements.",
+      "what_it_means": "ALT is a liver-associated enzyme interpreted with other laboratory results, medications, symptoms, and medical history.",
+      "evidence": "3 available measurement(s); latest available value: 57.0 U/L on 2025-04-07 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "57.0 U/L",
+      "latest_date": "2025-04-07 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "AST",
+      "normalized_lab_name": "ast",
+      "trend": "increasing",
+      "summary": "AST appears to increase across the available measurements.",
+      "what_it_means": "AST is interpreted with other liver-associated tests, medications, symptoms, and medical history.",
+      "evidence": "3 available measurement(s); latest available value: 27.0 U/L on 2025-03-31 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "27.0 U/L",
+      "latest_date": "2025-03-31 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "Creatinine",
+      "normalized_lab_name": "creatinine",
+      "trend": "increasing",
+      "summary": "Creatinine appears to increase across the available measurements.",
+      "what_it_means": "Creatinine is commonly interpreted with age, medical history, hydration context, and kidney-function estimates.",
+      "evidence": "3 available measurement(s); latest available value: 1.38 mg/dL on 2025-03-30 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "1.38 mg/dL",
+      "latest_date": "2025-03-30 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "eGFR",
+      "normalized_lab_name": "egfr",
+      "trend": "increasing",
+      "summary": "eGFR appears to increase across the available measurements.",
+      "what_it_means": "eGFR is an estimate used to describe kidney filtration and is usually interpreted as a longitudinal pattern.",
+      "evidence": "3 available measurement(s); latest available value: 98.0 mL/min/1.73m2 on 2025-04-03 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "98.0 mL/min/1.73m2",
+      "latest_date": "2025-04-03 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    }
+  ],
+  "missing_context": [
+    {
+      "field": "allergy_history",
+      "display_name": "Allergy History",
+      "priority": "high",
+      "reason": "Allergy history is important for medication safety review.",
+      "why_it_matters": "Allergy History may provide additional context for interpreting the available health information.",
+      "suggested_action": "Add or confirm allergy history if it is available. A healthcare professional can help determine whether it is relevant."
+    },
+    {
+      "field": "medication_dose",
+      "display_name": "Medication Dose",
+      "priority": "high",
+      "reason": "Dose is required for safe medication context review.",
+      "why_it_matters": "Medication dose is needed to understand the medication record accurately.",
+      "suggested_action": "Add or confirm medication dose if it is available. A healthcare professional can help determine whether it is relevant."
+    },
+    {
+      "field": "medication_start_date",
+      "display_name": "Medication Start Date",
+      "priority": "medium",
+      "reason": "Start date helps connect medications with symptoms or lab changes.",
+      "why_it_matters": "Medication timing may help compare medication exposure with symptoms or laboratory changes.",
+      "suggested_action": "Add or confirm medication start date if it is available. A healthcare professional can help determine whether it is relevant."
+    }
+  ],
+  "personalized_recommendations": [
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm allergy history if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Allergy History may provide additional context for interpreting the available health information.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:allergy_history"
+    },
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm medication dose if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Medication dose is needed to understand the medication record accurately.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:medication_dose"
+    },
+    {
+      "category": "record_quality",
+      "recommendation": "Confirm the current medication list, including dose, frequency, and start date where available.",
+      "rationale": "Complete medication timing and dosage information can help compare medication exposure with symptoms and laboratory changes.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "incomplete_medication_records"
+    },
+    {
+      "category": "care_navigation",
+      "recommendation": "Consider reviewing the observed changes in ALT, AST, Creatinine, eGFR with a qualified healthcare professional, particularly if the pattern continues or is accompanied by symptoms.",
+      "rationale": "Changing laboratory patterns may require medical history, physical findings, medications, and other clinical context.",
+      "priority": "medium",
+      "risk_level": "moderate",
+      "requires_clinician_review": true,
+      "source": "changing_longitudinal_trends"
+    },
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm medication start date if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Medication timing may help compare medication exposure with symptoms or laboratory changes.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:medication_start_date"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated ALT results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:alt"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated AST results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:ast"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Creatinine results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:creatinine"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated eGFR results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:egfr"
+    }
+  ],
+  "monitoring_suggestions": [
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated ALT results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:alt"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated AST results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:ast"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Creatinine results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:creatinine"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated eGFR results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:egfr"
+    }
+  ],
+  "information_gathering": [
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm allergy history if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Allergy History may provide additional context for interpreting the available health information.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:allergy_history"
+    },
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm medication dose if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Medication dose is needed to understand the medication record accurately.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:medication_dose"
+    },
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm medication start date if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Medication timing may help compare medication exposure with symptoms or laboratory changes.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:medication_start_date"
+    }
+  ],
+  "care_navigation": [
+    {
+      "category": "care_navigation",
+      "recommendation": "Consider reviewing the observed changes in ALT, AST, Creatinine, eGFR with a qualified healthcare professional, particularly if the pattern continues or is accompanied by symptoms.",
+      "rationale": "Changing laboratory patterns may require medical history, physical findings, medications, and other clinical context.",
+      "priority": "medium",
+      "risk_level": "moderate",
+      "requires_clinician_review": true,
+      "source": "changing_longitudinal_trends"
+    }
+  ],
+  "record_quality_recommendations": [
+    {
+      "category": "record_quality",
+      "recommendation": "Confirm the current medication list, including dose, frequency, and start date where available.",
+      "rationale": "Complete medication timing and dosage information can help compare medication exposure with symptoms and laboratory changes.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "incomplete_medication_records"
+    }
+  ],
+  "clinician_review_items": [
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review ALT trend",
+      "detail": "ALT appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 57.0 U/L on 2025-04-07 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review AST trend",
+      "detail": "AST appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 27.0 U/L on 2025-03-31 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review Creatinine trend",
+      "detail": "Creatinine appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 1.38 mg/dL on 2025-03-30 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review eGFR trend",
+      "detail": "eGFR appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 98.0 mL/min/1.73m2 on 2025-04-03 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "missing_context",
+      "title": "Clarify Allergy History",
+      "detail": "Allergy History may provide additional context for interpreting the available health information.",
+      "evidence": "Allergy history is important for medication safety review.",
+      "priority": "high"
+    },
+    {
+      "review_type": "missing_context",
+      "title": "Clarify Medication Dose",
+      "detail": "Medication dose is needed to understand the medication record accurately.",
+      "evidence": "Dose is required for safe medication context review.",
+      "priority": "high"
+    }
+  ],
+  "doctor_questions": [
+    "Can we review the change in my ALT across the available measurements?",
+    "Can we review the change in my AST across the available measurements?",
+    "Can we review the change in my Creatinine across the available measurements?",
+    "Would adding allergy history help interpret the available information?",
+    "Would adding medication dose help interpret the available information?",
+    "Would adding medication start date help interpret the available information?",
+    "Could medication timing, dosage, or recent medication changes provide context for these laboratory patterns?",
+    "Could the timing of my reported symptoms be related to any laboratory, medication, lifestyle, or medical-history changes?"
+  ],
+  "confidence": {
+    "overall": "high",
+    "category_coverage": 1.0,
+    "available_data_categories": [
+      "labs",
+      "vitals",
+      "symptoms",
+      "medications",
+      "lifestyle",
+      "family_history",
+      "medical_history",
+      "wearables"
+    ],
+    "missing_data_categories": [],
+    "high_confidence_trends": 4,
+    "medium_confidence_trends": 0
+  },
+  "graph_evidence": {
+    "available": true,
+    "edge_count": 52,
+    "relationship_counts": {
+      "has_wearable_signal": 10,
+      "has_lifestyle_context": 8,
+      "has_medical_history": 8,
+      "has_lab": 4,
+      "has_trend": 4,
+      "has_detected_trend": 4,
+      "missing_context": 3,
+      "informs_question": 3,
+      "has_medication": 3,
+      "has_vital": 3,
+      "has_scenario": 1,
+      "has_symptom": 1
+    },
+    "evidence_examples": [
+      "ALT: 52.0 U/L",
+      "AST: 20.0 U/L",
+      "Creatinine: 1.18 mg/dL",
+      "eGFR: 79.0 mL/min/1.73m2",
+      "ALT trend detected as increasing",
+      "AST trend detected as increasing",
+      "Creatinine trend detected as increasing",
+      "eGFR trend detected as increasing",
+      "Dose is required for safe medication context review.",
+      "Missing context may require clinician discussion: medication_dose"
+    ]
+  },
+  "safety_notice": "This output organizes and explains the available records. It does not provide a diagnosis, prescribe treatment, or replace review by a qualified healthcare professional.",
+  "safety_review": {
+    "status": "ready_for_safety_review",
+    "violations": [],
+    "review_note": "A separate recommendation safety agent should review all user-facing output before release."
+  }
+}

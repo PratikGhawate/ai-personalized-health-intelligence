@@ -1,0 +1,489 @@
+{
+  "patient_id": "CG-0188",
+  "scenario_type": "liver_enzyme_trend",
+  "profile": {
+    "patient_id": "CG-0188",
+    "scenario_type": "liver_enzyme_trend",
+    "age": 39,
+    "sex": "male",
+    "race_ethnicity_synthetic": "Black",
+    "height_cm": 181.0,
+    "synthetic_context_summary": "39-year-old male in liver enzyme trend scenario with stable ALT over three synthetic years, missing or unknown supplement_history. reports abdominal discomfort for 1 month.",
+    "data_generation_note": "Completely synthetic record for CareGraph testing; not clinical advice."
+  },
+  "encounters": [
+    {
+      "encounter_id": "ENC-CG-0188-1",
+      "patient_id": "CG-0188",
+      "encounter_year": "Year 1",
+      "encounter_date": "2023-02-02 00:00:00",
+      "encounter_type": "telehealth",
+      "notes": "labs reviewed"
+    },
+    {
+      "encounter_id": "ENC-CG-0188-2",
+      "patient_id": "CG-0188",
+      "encounter_year": "Year 2",
+      "encounter_date": "2024-02-28 00:00:00",
+      "encounter_type": "annual visit",
+      "notes": "synthetic encounter"
+    },
+    {
+      "encounter_id": "ENC-CG-0188-3",
+      "patient_id": "CG-0188",
+      "encounter_year": "Year 3",
+      "encounter_date": "2025-02-04 00:00:00",
+      "encounter_type": "lab review",
+      "notes": "labs reviewed"
+    }
+  ],
+  "labs": [
+    {
+      "lab_id": "LAB-CG-0188-1-ALP",
+      "patient_id": "CG-0188",
+      "encounter_id": "ENC-CG-0188-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-01-23 00:00:00",
+      "lab_name": "ALP",
+      "canonical_lab_name": "ALP",
+      "lab_value": "59.0",
+      "unit": "U/L",
+      "reference_range_low": 44.0,
+      "reference_range_high": 147.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0188-2-ALP",
+      "patient_id": "CG-0188",
+      "encounter_id": "ENC-CG-0188-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-02-20 00:00:00",
+      "lab_name": "Alkaline phosphatase",
+      "canonical_lab_name": "ALP",
+      "lab_value": "66.0",
+      "unit": "U/L",
+      "reference_range_low": 44.0,
+      "reference_range_high": 147.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0188-3-ALP",
+      "patient_id": "CG-0188",
+      "encounter_id": "ENC-CG-0188-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-01-26 00:00:00",
+      "lab_name": "ALP",
+      "canonical_lab_name": "ALP",
+      "lab_value": "79.0",
+      "unit": "U/L",
+      "reference_range_low": 44.0,
+      "reference_range_high": 147.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0188-1-ALT",
+      "patient_id": "CG-0188",
+      "encounter_id": "ENC-CG-0188-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-02-05 00:00:00",
+      "lab_name": "Alanine aminotransferase",
+      "canonical_lab_name": "ALT",
+      "lab_value": "62.0",
+      "unit": "U/L",
+      "reference_range_low": 7.0,
+      "reference_range_high": 56.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0188-2-ALT",
+      "patient_id": "CG-0188",
+      "encounter_id": "ENC-CG-0188-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-03-08 00:00:00",
+      "lab_name": "SGPT",
+      "canonical_lab_name": "ALT",
+      "lab_value": "56.0",
+      "unit": "U/L",
+      "reference_range_low": 7.0,
+      "reference_range_high": 56.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0188-3-ALT",
+      "patient_id": "CG-0188",
+      "encounter_id": "ENC-CG-0188-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-02-13 00:00:00",
+      "lab_name": "ALT",
+      "canonical_lab_name": "ALT",
+      "lab_value": "60.0",
+      "unit": "U/L",
+      "reference_range_low": 7.0,
+      "reference_range_high": 56.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0188-1-AST",
+      "patient_id": "CG-0188",
+      "encounter_id": "ENC-CG-0188-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-02-06 00:00:00",
+      "lab_name": "SGOT",
+      "canonical_lab_name": "AST",
+      "lab_value": "46.0",
+      "unit": "U/L",
+      "reference_range_low": 10.0,
+      "reference_range_high": 40.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0188-2-AST",
+      "patient_id": "CG-0188",
+      "encounter_id": "ENC-CG-0188-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-02-20 00:00:00",
+      "lab_name": "Aspartate aminotransferase",
+      "canonical_lab_name": "AST",
+      "lab_value": "44.0",
+      "unit": "U/L",
+      "reference_range_low": 10.0,
+      "reference_range_high": 40.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0188-3-AST",
+      "patient_id": "CG-0188",
+      "encounter_id": "ENC-CG-0188-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-02-03 00:00:00",
+      "lab_name": "Aspartate aminotransferase",
+      "canonical_lab_name": "AST",
+      "lab_value": "56.0",
+      "unit": "U/L",
+      "reference_range_low": 10.0,
+      "reference_range_high": 40.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0188-1-Bilirubin",
+      "patient_id": "CG-0188",
+      "encounter_id": "ENC-CG-0188-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-02-01 00:00:00",
+      "lab_name": "Bili total",
+      "canonical_lab_name": "Bilirubin",
+      "lab_value": "0.8",
+      "unit": "mg/dL",
+      "reference_range_low": 0.1,
+      "reference_range_high": 1.2,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0188-2-Bilirubin",
+      "patient_id": "CG-0188",
+      "encounter_id": "ENC-CG-0188-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-03-02 00:00:00",
+      "lab_name": "Bili total",
+      "canonical_lab_name": "Bilirubin",
+      "lab_value": "0.9",
+      "unit": "mg/dL",
+      "reference_range_low": 0.1,
+      "reference_range_high": 1.2,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0188-3-Bilirubin",
+      "patient_id": "CG-0188",
+      "encounter_id": "ENC-CG-0188-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-01-29 00:00:00",
+      "lab_name": "Total bilirubin",
+      "canonical_lab_name": "Bilirubin",
+      "lab_value": "1.1",
+      "unit": "mg/dL",
+      "reference_range_low": 0.1,
+      "reference_range_high": 1.2,
+      "source": "synthetic lab interface"
+    }
+  ],
+  "trends": [
+    {
+      "patient_id": "CG-0188",
+      "lab_name": "ALP",
+      "predicted_trend": "increasing"
+    },
+    {
+      "patient_id": "CG-0188",
+      "lab_name": "ALT",
+      "predicted_trend": "stable"
+    },
+    {
+      "patient_id": "CG-0188",
+      "lab_name": "AST",
+      "predicted_trend": "increasing"
+    },
+    {
+      "patient_id": "CG-0188",
+      "lab_name": "Bilirubin",
+      "predicted_trend": "increasing"
+    }
+  ],
+  "missing_context": [
+    {
+      "patient_id": "CG-0188",
+      "scenario_type": "liver_enzyme_trend",
+      "missing_field": "supplement_history",
+      "reason": "Supplement history may affect liver enzyme interpretation.",
+      "priority": "medium"
+    }
+  ],
+  "symptoms": [
+    {
+      "patient_id": "CG-0188",
+      "symptom_id": "SYM-CG-0188-02",
+      "symptom_name": "abdominal discomfort",
+      "present": "yes",
+      "severity_0_to_10": 4,
+      "onset_date": "2022-12-06 00:00:00",
+      "duration_text": "1 month",
+      "notes": "nonspecific"
+    },
+    {
+      "patient_id": "CG-0188",
+      "symptom_id": "SYM-CG-0188-01",
+      "symptom_name": "none reported",
+      "present": "no",
+      "severity_0_to_10": 0,
+      "onset_date": "NaT",
+      "duration_text": "several weeks",
+      "notes": "worse with poor sleep"
+    }
+  ],
+  "medications": [
+    {
+      "patient_id": "CG-0188",
+      "medication_id": "MED-CG-0188-01",
+      "medication_name": "atorvastatin",
+      "dose": "20mg",
+      "frequency": "daily",
+      "start_date": "2023-01-15 00:00:00",
+      "stop_date": null,
+      "source": "synthetic med list",
+      "temporal_relationship_to_symptom": "started_before_or_near_symptom_onset"
+    }
+  ],
+  "vitals": [
+    {
+      "patient_id": "CG-0188",
+      "encounter_id": "ENC-CG-0188-1",
+      "encounter_year": "Year 1",
+      "systolic_bp": "126",
+      "diastolic_bp": "95",
+      "blood_pressure": "126/95",
+      "weight_kg": "92.1",
+      "bmi": "28.1",
+      "height_cm": 181.0,
+      "resting_heart_rate": "75",
+      "vital_data_quality_note": "missing BP"
+    },
+    {
+      "patient_id": "CG-0188",
+      "encounter_id": "ENC-CG-0188-2",
+      "encounter_year": "Year 2",
+      "systolic_bp": "118",
+      "diastolic_bp": "95",
+      "blood_pressure": "118/95",
+      "weight_kg": "94.8",
+      "bmi": "28.9",
+      "height_cm": 181.0,
+      "resting_heart_rate": "55",
+      "vital_data_quality_note": "missing BP"
+    },
+    {
+      "patient_id": "CG-0188",
+      "encounter_id": "ENC-CG-0188-3",
+      "encounter_year": "Year 3",
+      "systolic_bp": "123",
+      "diastolic_bp": "95",
+      "blood_pressure": "123/95",
+      "weight_kg": "93.7",
+      "bmi": "28.6",
+      "height_cm": 181.0,
+      "resting_heart_rate": "63",
+      "vital_data_quality_note": "complete"
+    }
+  ],
+  "lifestyle": [
+    {
+      "patient_id": "CG-0188",
+      "encounter_year": "Year 1",
+      "activity_level": "moderate",
+      "smoking_status": "never",
+      "alcohol_use": "none",
+      "supplement_history": "missing",
+      "sleep_hours_reported": "7.1",
+      "stress_level": "moderate",
+      "recent_illness_or_infection_history": "none reported",
+      "diet_context": "high refined carbs"
+    },
+    {
+      "patient_id": "CG-0188",
+      "encounter_year": "Year 2",
+      "activity_level": "low",
+      "smoking_status": null,
+      "alcohol_use": "heavy",
+      "supplement_history": "missing",
+      "sleep_hours_reported": "7.0",
+      "stress_level": "moderate",
+      "recent_illness_or_infection_history": "none reported",
+      "diet_context": "balanced"
+    },
+    {
+      "patient_id": "CG-0188",
+      "encounter_year": "Year 3",
+      "activity_level": "moderate",
+      "smoking_status": "current",
+      "alcohol_use": "none",
+      "supplement_history": "missing",
+      "sleep_hours_reported": "8.1",
+      "stress_level": "moderate",
+      "recent_illness_or_infection_history": "none reported",
+      "diet_context": "variable"
+    }
+  ],
+  "family_history": [
+    {
+      "patient_id": "CG-0188",
+      "family_history_id": "FH-CG-0188-01",
+      "relative": "mother",
+      "condition": "diabetes",
+      "status": "absent",
+      "notes": "self-reported"
+    },
+    {
+      "patient_id": "CG-0188",
+      "family_history_id": "FH-CG-0188-02",
+      "relative": "grandparent",
+      "condition": "heart disease",
+      "status": "absent",
+      "notes": "not asked this visit"
+    },
+    {
+      "patient_id": "CG-0188",
+      "family_history_id": "FH-CG-0188-03",
+      "relative": "mother",
+      "condition": "kidney disease",
+      "status": "absent",
+      "notes": "self-reported"
+    },
+    {
+      "patient_id": "CG-0188",
+      "family_history_id": "FH-CG-0188-04",
+      "relative": "mother",
+      "condition": "autoimmune disease",
+      "status": "unknown",
+      "notes": null
+    }
+  ],
+  "medical_history": [
+    {
+      "patient_id": "CG-0188",
+      "condition_name": "diabetes history",
+      "status": "reported",
+      "source": "patient-reported",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0188",
+      "condition_name": "hypertension history",
+      "status": "not_reported",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0188",
+      "condition_name": "kidney condition history",
+      "status": "unknown",
+      "source": "patient-reported",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0188",
+      "condition_name": "liver condition history",
+      "status": "reported",
+      "source": "unknown",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0188",
+      "condition_name": "thyroid condition history",
+      "status": "not_reported",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0188",
+      "condition_name": "anemia history",
+      "status": "unknown",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0188",
+      "condition_name": "autoimmune condition history",
+      "status": "not_reported",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0188",
+      "condition_name": "allergies",
+      "status": "none reported",
+      "source": "intake form",
+      "notes": null
+    }
+  ],
+  "wearables": [
+    {
+      "patient_id": "CG-0188",
+      "encounter_year": "Year 1",
+      "resting_heart_rate": "70",
+      "hrv_ms": "42",
+      "sleep_hours": "5.1",
+      "steps": "8041",
+      "activity_minutes": "16",
+      "wearable_data_quality": "complete"
+    },
+    {
+      "patient_id": "CG-0188",
+      "encounter_year": "Year 2",
+      "resting_heart_rate": "70",
+      "hrv_ms": "33",
+      "sleep_hours": "5.4",
+      "steps": "5657",
+      "activity_minutes": null,
+      "wearable_data_quality": "complete"
+    },
+    {
+      "patient_id": "CG-0188",
+      "encounter_year": "Year 3",
+      "resting_heart_rate": "71",
+      "hrv_ms": "33",
+      "sleep_hours": "5.7",
+      "steps": "5785",
+      "activity_minutes": "22",
+      "wearable_data_quality": "complete"
+    }
+  ],
+  "record_summary": {
+    "num_encounters": 3,
+    "num_labs": 12,
+    "num_trends": 4,
+    "num_missing_context_flags": 1,
+    "num_symptoms": 2,
+    "num_medications": 1,
+    "num_vitals": 3,
+    "num_wearable_rows": 3
+  }
+}

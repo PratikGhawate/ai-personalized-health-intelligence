@@ -1,0 +1,444 @@
+{
+  "patient_id": "CG-0230",
+  "scenario_type": "anemia_fatigue",
+  "health_summary": "The available record contains 21 laboratory measurements across 7 laboratory types. The record also includes vital signs, medication information, reported symptoms, lifestyle context, wearable information. 7 longitudinal trend results are available. 1 missing-context items were identified.",
+  "key_insights": [
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "B12 trend",
+      "summary": "B12 appears to decrease across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 407.0 pg/mL on 2025-04-25 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "insufficient_longitudinal_data",
+      "title": "Limited history for Ferritin",
+      "summary": "Ferritin does not have enough measurements for a reliable trend.",
+      "evidence": "3 available measurement(s)",
+      "confidence": "low",
+      "requires_clinician_review": false
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "Folate trend",
+      "summary": "Folate appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 11.7 ng/mL on 2025-04-30 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "Hematocrit trend",
+      "summary": "Hematocrit appears relatively stable across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 40.6 % on 2025-04-29 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": false
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "Hemoglobin trend",
+      "summary": "Hemoglobin appears relatively stable across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 15.2 g/dL on 2025-05-06 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": false
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "Iron trend",
+      "summary": "Iron appears to decrease across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 97.0 ug/dL on 2025-04-26 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "MCV trend",
+      "summary": "MCV appears to decrease across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 78.0 fL on 2025-04-21 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "symptom_context",
+      "title": "Reported symptoms",
+      "summary": "The available record includes: shortness of breath on exertion. These should be interpreted with timing, severity, medications, and other clinical information.",
+      "evidence": "1 unique symptom(s) recorded",
+      "confidence": "medium",
+      "requires_clinician_review": true
+    }
+  ],
+  "trend_explanations": [
+    {
+      "lab_name": "B12",
+      "normalized_lab_name": "b12",
+      "trend": "decreasing",
+      "summary": "B12 appears to decrease across the available measurements.",
+      "what_it_means": "B12 should be interpreted with its measurement dates, reference information, symptoms, medications, and medical history.",
+      "evidence": "3 available measurement(s); latest available value: 407.0 pg/mL on 2025-04-25 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "407.0 pg/mL",
+      "latest_date": "2025-04-25 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "Ferritin",
+      "normalized_lab_name": "ferritin",
+      "trend": "insufficient_data",
+      "summary": "Ferritin does not have enough measurements for a reliable trend.",
+      "what_it_means": "Ferritin provides information about stored iron but can be affected by several clinical factors.",
+      "evidence": "3 available measurement(s)",
+      "measurement_count": 3,
+      "latest_value": "",
+      "latest_date": "2025-04-22 00:00:00",
+      "confidence": "low",
+      "requires_clinician_review": false,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "Folate",
+      "normalized_lab_name": "folate",
+      "trend": "increasing",
+      "summary": "Folate appears to increase across the available measurements.",
+      "what_it_means": "Folate should be interpreted with its measurement dates, reference information, symptoms, medications, and medical history.",
+      "evidence": "3 available measurement(s); latest available value: 11.7 ng/mL on 2025-04-30 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "11.7 ng/mL",
+      "latest_date": "2025-04-30 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "Hematocrit",
+      "normalized_lab_name": "hematocrit",
+      "trend": "stable",
+      "summary": "Hematocrit appears relatively stable across the available measurements.",
+      "what_it_means": "Hematocrit should be interpreted with its measurement dates, reference information, symptoms, medications, and medical history.",
+      "evidence": "3 available measurement(s); latest available value: 40.6 % on 2025-04-29 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "40.6 %",
+      "latest_date": "2025-04-29 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": false,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "Hemoglobin",
+      "normalized_lab_name": "hemoglobin",
+      "trend": "stable",
+      "summary": "Hemoglobin appears relatively stable across the available measurements.",
+      "what_it_means": "Hemoglobin reflects the oxygen-carrying component of red blood cells.",
+      "evidence": "3 available measurement(s); latest available value: 15.2 g/dL on 2025-05-06 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "15.2 g/dL",
+      "latest_date": "2025-05-06 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": false,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "Iron",
+      "normalized_lab_name": "iron",
+      "trend": "decreasing",
+      "summary": "Iron appears to decrease across the available measurements.",
+      "what_it_means": "Iron should be interpreted with its measurement dates, reference information, symptoms, medications, and medical history.",
+      "evidence": "3 available measurement(s); latest available value: 97.0 ug/dL on 2025-04-26 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "97.0 ug/dL",
+      "latest_date": "2025-04-26 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "MCV",
+      "normalized_lab_name": "mcv",
+      "trend": "decreasing",
+      "summary": "MCV appears to decrease across the available measurements.",
+      "what_it_means": "MCV should be interpreted with its measurement dates, reference information, symptoms, medications, and medical history.",
+      "evidence": "3 available measurement(s); latest available value: 78.0 fL on 2025-04-21 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "78.0 fL",
+      "latest_date": "2025-04-21 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    }
+  ],
+  "missing_context": [
+    {
+      "field": "symptom_duration",
+      "display_name": "Symptom Duration",
+      "priority": "medium",
+      "reason": "Symptom duration helps determine whether fatigue is persistent or recent.",
+      "why_it_matters": "Symptom Duration may provide additional context for interpreting the available health information.",
+      "suggested_action": "Add or confirm symptom duration if it is available. A healthcare professional can help determine whether it is relevant."
+    }
+  ],
+  "personalized_recommendations": [
+    {
+      "category": "care_navigation",
+      "recommendation": "Consider reviewing the observed changes in B12, Folate, Iron, MCV with a qualified healthcare professional, particularly if the pattern continues or is accompanied by symptoms.",
+      "rationale": "Changing laboratory patterns may require medical history, physical findings, medications, and other clinical context.",
+      "priority": "medium",
+      "risk_level": "moderate",
+      "requires_clinician_review": true,
+      "source": "changing_longitudinal_trends"
+    },
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm symptom duration if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Symptom Duration may provide additional context for interpreting the available health information.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:symptom_duration"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated B12 results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:b12"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Folate results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:folate"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Iron results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:iron"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated MCV results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:mcv"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "If future Ferritin results become available, retain the measurement values, units, and dates so a longitudinal pattern can be assessed.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:ferritin"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Hematocrit results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:hematocrit"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Hemoglobin results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:hemoglobin"
+    }
+  ],
+  "monitoring_suggestions": [
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated B12 results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:b12"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Folate results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:folate"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Iron results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:iron"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated MCV results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:mcv"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "If future Ferritin results become available, retain the measurement values, units, and dates so a longitudinal pattern can be assessed.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:ferritin"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Hematocrit results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:hematocrit"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Hemoglobin results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "low",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:hemoglobin"
+    }
+  ],
+  "information_gathering": [
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm symptom duration if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Symptom Duration may provide additional context for interpreting the available health information.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:symptom_duration"
+    }
+  ],
+  "care_navigation": [
+    {
+      "category": "care_navigation",
+      "recommendation": "Consider reviewing the observed changes in B12, Folate, Iron, MCV with a qualified healthcare professional, particularly if the pattern continues or is accompanied by symptoms.",
+      "rationale": "Changing laboratory patterns may require medical history, physical findings, medications, and other clinical context.",
+      "priority": "medium",
+      "risk_level": "moderate",
+      "requires_clinician_review": true,
+      "source": "changing_longitudinal_trends"
+    }
+  ],
+  "record_quality_recommendations": [],
+  "clinician_review_items": [
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review B12 trend",
+      "detail": "B12 appears to decrease across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 407.0 pg/mL on 2025-04-25 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review Folate trend",
+      "detail": "Folate appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 11.7 ng/mL on 2025-04-30 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review Iron trend",
+      "detail": "Iron appears to decrease across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 97.0 ug/dL on 2025-04-26 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review MCV trend",
+      "detail": "MCV appears to decrease across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 78.0 fL on 2025-04-21 00:00:00",
+      "priority": "high"
+    }
+  ],
+  "doctor_questions": [
+    "Can we review the change in my B12 across the available measurements?",
+    "Can we review the change in my Folate across the available measurements?",
+    "Can we review the change in my Iron across the available measurements?",
+    "Would adding symptom duration help interpret the available information?",
+    "Could medication timing, dosage, or recent medication changes provide context for these laboratory patterns?",
+    "Could the timing of my reported symptoms be related to any laboratory, medication, lifestyle, or medical-history changes?",
+    "What additional information would be most useful before drawing conclusions from these records?"
+  ],
+  "confidence": {
+    "overall": "high",
+    "category_coverage": 1.0,
+    "available_data_categories": [
+      "labs",
+      "vitals",
+      "symptoms",
+      "medications",
+      "lifestyle",
+      "family_history",
+      "medical_history",
+      "wearables"
+    ],
+    "missing_data_categories": [],
+    "high_confidence_trends": 6,
+    "medium_confidence_trends": 0
+  },
+  "graph_evidence": {
+    "available": true,
+    "edge_count": 57,
+    "relationship_counts": {
+      "has_wearable_signal": 11,
+      "has_lifestyle_context": 8,
+      "has_medical_history": 8,
+      "has_lab": 7,
+      "has_trend": 7,
+      "has_detected_trend": 7,
+      "has_vital": 3,
+      "has_medication": 2,
+      "has_scenario": 1,
+      "missing_context": 1,
+      "informs_question": 1,
+      "has_symptom": 1
+    },
+    "evidence_examples": [
+      "B12: 511.0 pg/mL",
+      "Ferritin: missing ng/mL",
+      "Folate: 10.2 ng/mL",
+      "Hematocrit: 38.8 %",
+      "Hemoglobin: 15.2 g/dL",
+      "Iron: 112.0 ug/dL",
+      "MCV: 86.0 fL",
+      "B12 trend detected as decreasing",
+      "Ferritin trend detected as insufficient_data",
+      "Folate trend detected as increasing"
+    ]
+  },
+  "safety_notice": "This output organizes and explains the available records. It does not provide a diagnosis, prescribe treatment, or replace review by a qualified healthcare professional.",
+  "safety_review": {
+    "status": "ready_for_safety_review",
+    "violations": [],
+    "review_note": "A separate recommendation safety agent should review all user-facing output before release."
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "patient_id": "CG-0079",
+  "scenario_type": "cardiovascular_risk",
+  "profile": {
+    "patient_id": "CG-0079",
+    "scenario_type": "cardiovascular_risk",
+    "age": 44,
+    "sex": "nonbinary",
+    "race_ethnicity_synthetic": "White",
+    "height_cm": 165.8,
+    "synthetic_context_summary": "44-year-old nonbinary in cardiovascular risk scenario with stable LDL over three synthetic years, no major planned missing fields. reports fatigue for 1 month.",
+    "data_generation_note": "Completely synthetic record for CareGraph testing; not clinical advice."
+  },
+  "encounters": [
+    {
+      "encounter_id": "ENC-CG-0079-1",
+      "patient_id": "CG-0079",
+      "encounter_year": "Year 1",
+      "encounter_date": "2023-04-05 00:00:00",
+      "encounter_type": "annual visit",
+      "notes": "synthetic encounter"
+    },
+    {
+      "encounter_id": "ENC-CG-0079-2",
+      "patient_id": "CG-0079",
+      "encounter_year": "Year 2",
+      "encounter_date": "2024-04-05 00:00:00",
+      "encounter_type": "lab review",
+      "notes": "labs reviewed"
+    },
+    {
+      "encounter_id": "ENC-CG-0079-3",
+      "patient_id": "CG-0079",
+      "encounter_year": "Year 3",
+      "encounter_date": "2025-03-27 00:00:00",
+      "encounter_type": "annual visit",
+      "notes": "labs reviewed"
+    }
+  ],
+  "labs": [
+    {
+      "lab_id": "LAB-CG-0079-1-HDL",
+      "patient_id": "CG-0079",
+      "encounter_id": "ENC-CG-0079-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-04-15 00:00:00",
+      "lab_name": "High density lipoprotein",
+      "canonical_lab_name": "HDL",
+      "lab_value": "50.0",
+      "unit": "mg/dL",
+      "reference_range_low": 40.0,
+      "reference_range_high": NaN,
+      "source": "manual entry"
+    },
+    {
+      "lab_id": "LAB-CG-0079-2-HDL",
+      "patient_id": "CG-0079",
+      "encounter_id": "ENC-CG-0079-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-04-04 00:00:00",
+      "lab_name": "High density lipoprotein",
+      "canonical_lab_name": "HDL",
+      "lab_value": "52.0",
+      "unit": "mg/dL",
+      "reference_range_low": 40.0,
+      "reference_range_high": NaN,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0079-3-HDL",
+      "patient_id": "CG-0079",
+      "encounter_id": "ENC-CG-0079-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-04-06 00:00:00",
+      "lab_name": "HDL-C",
+      "canonical_lab_name": "HDL",
+      "lab_value": "49.0",
+      "unit": "mg/dL",
+      "reference_range_low": 40.0,
+      "reference_range_high": NaN,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0079-1-LDL",
+      "patient_id": "CG-0079",
+      "encounter_id": "ENC-CG-0079-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-04-04 00:00:00",
+      "lab_name": "Low density lipoprotein",
+      "canonical_lab_name": "LDL",
+      "lab_value": "134.0",
+      "unit": "mg/dL",
+      "reference_range_low": NaN,
+      "reference_range_high": 100.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0079-2-LDL",
+      "patient_id": "CG-0079",
+      "encounter_id": "ENC-CG-0079-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-04-06 00:00:00",
+      "lab_name": "LDL-C",
+      "canonical_lab_name": "LDL",
+      "lab_value": "134.0",
+      "unit": "mg/dL",
+      "reference_range_low": NaN,
+      "reference_range_high": 100.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0079-3-LDL",
+      "patient_id": "CG-0079",
+      "encounter_id": "ENC-CG-0079-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-04-05 00:00:00",
+      "lab_name": "Low density lipoprotein",
+      "canonical_lab_name": "LDL",
+      "lab_value": "151.0",
+      "unit": "mg/dL",
+      "reference_range_low": NaN,
+      "reference_range_high": 100.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0079-1-Total_cholesterol",
+      "patient_id": "CG-0079",
+      "encounter_id": "ENC-CG-0079-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-04-08 00:00:00",
+      "lab_name": "Cholesterol total",
+      "canonical_lab_name": "Total cholesterol",
+      "lab_value": "172.0",
+      "unit": "mg/dL",
+      "reference_range_low": NaN,
+      "reference_range_high": 200.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0079-2-Total_cholesterol",
+      "patient_id": "CG-0079",
+      "encounter_id": "ENC-CG-0079-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-03-31 00:00:00",
+      "lab_name": "Total cholesterol",
+      "canonical_lab_name": "Total cholesterol",
+      "lab_value": "142.0",
+      "unit": "mg/dL",
+      "reference_range_low": NaN,
+      "reference_range_high": 200.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0079-3-Total_cholesterol",
+      "patient_id": "CG-0079",
+      "encounter_id": "ENC-CG-0079-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-03-30 00:00:00",
+      "lab_name": "Total cholesterol",
+      "canonical_lab_name": "Total cholesterol",
+      "lab_value": "121.0",
+      "unit": "mg/dL",
+      "reference_range_low": NaN,
+      "reference_range_high": 200.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0079-1-Triglycerides",
+      "patient_id": "CG-0079",
+      "encounter_id": "ENC-CG-0079-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-04-03 00:00:00",
+      "lab_name": "Triglycerides",
+      "canonical_lab_name": "Triglycerides",
+      "lab_value": "79.0",
+      "unit": "mg/dL",
+      "reference_range_low": NaN,
+      "reference_range_high": 150.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0079-2-Triglycerides",
+      "patient_id": "CG-0079",
+      "encounter_id": "ENC-CG-0079-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-03-28 00:00:00",
+      "lab_name": "Triglyceride",
+      "canonical_lab_name": "Triglycerides",
+      "lab_value": "104.0",
+      "unit": "mg/dL",
+      "reference_range_low": NaN,
+      "reference_range_high": 150.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0079-3-Triglycerides",
+      "patient_id": "CG-0079",
+      "encounter_id": "ENC-CG-0079-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-03-17 00:00:00",
+      "lab_name": "Triglyceride",
+      "canonical_lab_name": "Triglycerides",
+      "lab_value": "135.0",
+      "unit": "mg/dL",
+      "reference_range_low": NaN,
+      "reference_range_high": 150.0,
+      "source": "manual entry"
+    }
+  ],
+  "trends": [
+    {
+      "patient_id": "CG-0079",
+      "lab_name": "HDL",
+      "predicted_trend": "stable"
+    },
+    {
+      "patient_id": "CG-0079",
+      "lab_name": "LDL",
+      "predicted_trend": "increasing"
+    },
+    {
+      "patient_id": "CG-0079",
+      "lab_name": "Total cholesterol",
+      "predicted_trend": "decreasing"
+    },
+    {
+      "patient_id": "CG-0079",
+      "lab_name": "Triglycerides",
+      "predicted_trend": "increasing"
+    }
+  ],
+  "missing_context": [
+    {
+      "patient_id": "CG-0079",
+      "scenario_type": "cardiovascular_risk",
+      "missing_field": "family_history_heart_disease",
+      "reason": "Family history helps interpret inherited cardiovascular risk.",
+      "priority": "high"
+    },
+    {
+      "patient_id": "CG-0079",
+      "scenario_type": "cardiovascular_risk",
+      "missing_field": "apob",
+      "reason": "ApoB may provide additional cardiovascular risk context when available.",
+      "priority": "low"
+    },
+    {
+      "patient_id": "CG-0079",
+      "scenario_type": "cardiovascular_risk",
+      "missing_field": "lpa",
+      "reason": "Lp(a) may provide additional inherited cardiovascular risk context when available.",
+      "priority": "low"
+    }
+  ],
+  "symptoms": [
+    {
+      "patient_id": "CG-0079",
+      "symptom_id": "SYM-CG-0079-02",
+      "symptom_name": "fatigue",
+      "present": "yes",
+      "severity_0_to_10": 3,
+      "onset_date": "2022-12-12 00:00:00",
+      "duration_text": "1 month",
+      "notes": "not linked to clear trigger"
+    },
+    {
+      "patient_id": "CG-0079",
+      "symptom_id": "SYM-CG-0079-01",
+      "symptom_name": "none reported",
+      "present": "no",
+      "severity_0_to_10": 0,
+      "onset_date": "2022-12-16 00:00:00",
+      "duration_text": "2 weeks",
+      "notes": "worse with poor sleep"
+    }
+  ],
+  "medications": [
+    {
+      "patient_id": "CG-0079",
+      "medication_id": "MED-CG-0079-01",
+      "medication_name": "lisinopril",
+      "dose": "10-mg",
+      "frequency": "daily",
+      "start_date": "2023-08-08 00:00:00",
+      "stop_date": "2024-10-03",
+      "source": "patient-reported",
+      "temporal_relationship_to_symptom": "started_before_or_near_symptom_onset"
+    }
+  ],
+  "vitals": [
+    {
+      "patient_id": "CG-0079",
+      "encounter_id": "ENC-CG-0079-1",
+      "encounter_year": "Year 1",
+      "systolic_bp": "134",
+      "diastolic_bp": "74",
+      "blood_pressure": "BP 134 over 74",
+      "weight_kg": "92.0",
+      "bmi": "33.5",
+      "height_cm": 165.8,
+      "resting_heart_rate": "77",
+      "vital_data_quality_note": "complete"
+    },
+    {
+      "patient_id": "CG-0079",
+      "encounter_id": "ENC-CG-0079-2",
+      "encounter_year": "Year 2",
+      "systolic_bp": "133",
+      "diastolic_bp": "75",
+      "blood_pressure": "133/75",
+      "weight_kg": "91.8",
+      "bmi": "33.4",
+      "height_cm": 165.8,
+      "resting_heart_rate": null,
+      "vital_data_quality_note": "complete"
+    },
+    {
+      "patient_id": "CG-0079",
+      "encounter_id": "ENC-CG-0079-3",
+      "encounter_year": "Year 3",
+      "systolic_bp": "129",
+      "diastolic_bp": "69",
+      "blood_pressure": "BP 129 over 69",
+      "weight_kg": "92.9",
+      "bmi": "33.8",
+      "height_cm": 165.8,
+      "resting_heart_rate": "64",
+      "vital_data_quality_note": "device sync gap"
+    }
+  ],
+  "lifestyle": [
+    {
+      "patient_id": "CG-0079",
+      "encounter_year": "Year 1",
+      "activity_level": "low",
+      "smoking_status": "never",
+      "alcohol_use": "heavy",
+      "supplement_history": "none",
+      "sleep_hours_reported": "6.1",
+      "stress_level": "low",
+      "recent_illness_or_infection_history": null,
+      "diet_context": "variable"
+    },
+    {
+      "patient_id": "CG-0079",
+      "encounter_year": "Year 2",
+      "activity_level": "moderate",
+      "smoking_status": null,
+      "alcohol_use": "none",
+      "supplement_history": "herbal supplement",
+      "sleep_hours_reported": "8.4",
+      "stress_level": "unknown",
+      "recent_illness_or_infection_history": "none reported",
+      "diet_context": "variable"
+    },
+    {
+      "patient_id": "CG-0079",
+      "encounter_year": "Year 3",
+      "activity_level": "moderate",
+      "smoking_status": "unknown",
+      "alcohol_use": "moderate",
+      "supplement_history": "none",
+      "sleep_hours_reported": "5.3",
+      "stress_level": "low",
+      "recent_illness_or_infection_history": null,
+      "diet_context": "high refined carbs"
+    }
+  ],
+  "family_history": [
+    {
+      "patient_id": "CG-0079",
+      "family_history_id": "FH-CG-0079-01",
+      "relative": "mother",
+      "condition": "diabetes",
+      "status": "absent",
+      "notes": "self-reported"
+    },
+    {
+      "patient_id": "CG-0079",
+      "family_history_id": "FH-CG-0079-02",
+      "relative": "unknown relative",
+      "condition": "heart disease",
+      "status": "absent",
+      "notes": null
+    },
+    {
+      "patient_id": "CG-0079",
+      "family_history_id": "FH-CG-0079-03",
+      "relative": "mother",
+      "condition": "kidney disease",
+      "status": "present",
+      "notes": "not asked this visit"
+    },
+    {
+      "patient_id": "CG-0079",
+      "family_history_id": "FH-CG-0079-04",
+      "relative": "grandparent",
+      "condition": "autoimmune disease",
+      "status": "absent",
+      "notes": "unknown in intake"
+    }
+  ],
+  "medical_history": [
+    {
+      "patient_id": "CG-0079",
+      "condition_name": "diabetes history",
+      "status": "unknown",
+      "source": "patient-reported",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0079",
+      "condition_name": "hypertension history",
+      "status": "not_reported",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0079",
+      "condition_name": "kidney condition history",
+      "status": "not_reported",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0079",
+      "condition_name": "liver condition history",
+      "status": "not_reported",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0079",
+      "condition_name": "thyroid condition history",
+      "status": "not_reported",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0079",
+      "condition_name": "anemia history",
+      "status": "unknown",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0079",
+      "condition_name": "autoimmune condition history",
+      "status": "reported",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0079",
+      "condition_name": "allergies",
+      "status": "none reported",
+      "source": "patient-reported",
+      "notes": null
+    }
+  ],
+  "wearables": [
+    {
+      "patient_id": "CG-0079",
+      "encounter_year": "Year 1",
+      "resting_heart_rate": "69",
+      "hrv_ms": "16",
+      "sleep_hours": "7.0",
+      "steps": "3553",
+      "activity_minutes": "35",
+      "wearable_data_quality": "complete"
+    },
+    {
+      "patient_id": "CG-0079",
+      "encounter_year": "Year 2",
+      "resting_heart_rate": "70",
+      "hrv_ms": null,
+      "sleep_hours": "7.6",
+      "steps": "4417",
+      "activity_minutes": "35",
+      "wearable_data_quality": "complete"
+    },
+    {
+      "patient_id": "CG-0079",
+      "encounter_year": "Year 3",
+      "resting_heart_rate": "74",
+      "hrv_ms": "28",
+      "sleep_hours": "6.9",
+      "steps": "4786",
+      "activity_minutes": "9",
+      "wearable_data_quality": "device not worn"
+    }
+  ],
+  "record_summary": {
+    "num_encounters": 3,
+    "num_labs": 12,
+    "num_trends": 4,
+    "num_missing_context_flags": 3,
+    "num_symptoms": 2,
+    "num_medications": 1,
+    "num_vitals": 3,
+    "num_wearable_rows": 3
+  }
+}

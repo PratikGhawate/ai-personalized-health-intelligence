@@ -1,0 +1,365 @@
+{
+  "patient_id": "CG-0165",
+  "scenario_type": "liver_enzyme_trend",
+  "health_summary": "The available record contains 12 laboratory measurements across 4 laboratory types. The record also includes vital signs, reported symptoms, lifestyle context, wearable information. 4 longitudinal trend results are available. 2 missing-context items were identified.",
+  "key_insights": [
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "ALP trend",
+      "summary": "ALP appears to decrease across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 55.0 U/L on 2025-01-15 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "ALT trend",
+      "summary": "ALT appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 66.0 U/L on 2025-01-29 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "AST trend",
+      "summary": "AST appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 50.0 U/L on 2025-01-16 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "longitudinal_trend",
+      "title": "Bilirubin trend",
+      "summary": "Bilirubin appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 1.5 mg/dL on 2025-01-14 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "important_missing_context",
+      "title": "Missing Medication List",
+      "summary": "Medication List may provide additional context for interpreting the available health information.",
+      "evidence": "Medication history helps interpret liver enzyme changes.",
+      "confidence": "high",
+      "requires_clinician_review": true
+    },
+    {
+      "insight_type": "symptom_context",
+      "title": "Reported symptoms",
+      "summary": "The available record includes: none reported. These should be interpreted with timing, severity, medications, and other clinical information.",
+      "evidence": "1 unique symptom(s) recorded",
+      "confidence": "medium",
+      "requires_clinician_review": true
+    }
+  ],
+  "trend_explanations": [
+    {
+      "lab_name": "ALP",
+      "normalized_lab_name": "alp",
+      "trend": "decreasing",
+      "summary": "ALP appears to decrease across the available measurements.",
+      "what_it_means": "ALP should be interpreted with its measurement dates, reference information, symptoms, medications, and medical history.",
+      "evidence": "3 available measurement(s); latest available value: 55.0 U/L on 2025-01-15 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "55.0 U/L",
+      "latest_date": "2025-01-15 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "ALT",
+      "normalized_lab_name": "alt",
+      "trend": "increasing",
+      "summary": "ALT appears to increase across the available measurements.",
+      "what_it_means": "ALT is a liver-associated enzyme interpreted with other laboratory results, medications, symptoms, and medical history.",
+      "evidence": "3 available measurement(s); latest available value: 66.0 U/L on 2025-01-29 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "66.0 U/L",
+      "latest_date": "2025-01-29 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "AST",
+      "normalized_lab_name": "ast",
+      "trend": "increasing",
+      "summary": "AST appears to increase across the available measurements.",
+      "what_it_means": "AST is interpreted with other liver-associated tests, medications, symptoms, and medical history.",
+      "evidence": "3 available measurement(s); latest available value: 50.0 U/L on 2025-01-16 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "50.0 U/L",
+      "latest_date": "2025-01-16 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    },
+    {
+      "lab_name": "Bilirubin",
+      "normalized_lab_name": "bilirubin",
+      "trend": "increasing",
+      "summary": "Bilirubin appears to increase across the available measurements.",
+      "what_it_means": "Bilirubin should be interpreted with its measurement dates, reference information, symptoms, medications, and medical history.",
+      "evidence": "3 available measurement(s); latest available value: 1.5 mg/dL on 2025-01-14 00:00:00",
+      "measurement_count": 3,
+      "latest_value": "1.5 mg/dL",
+      "latest_date": "2025-01-14 00:00:00",
+      "confidence": "high",
+      "requires_clinician_review": true,
+      "safety_note": "This describes a pattern in the available data and does not establish a diagnosis."
+    }
+  ],
+  "missing_context": [
+    {
+      "field": "medication_list",
+      "display_name": "Medication List",
+      "priority": "high",
+      "reason": "Medication history helps interpret liver enzyme changes.",
+      "why_it_matters": "Medication List may provide additional context for interpreting the available health information.",
+      "suggested_action": "Add or confirm medication list if it is available. A healthcare professional can help determine whether it is relevant."
+    },
+    {
+      "field": "supplement_history",
+      "display_name": "Supplement History",
+      "priority": "medium",
+      "reason": "Supplement history may affect liver enzyme interpretation.",
+      "why_it_matters": "Supplement History may provide additional context for interpreting the available health information.",
+      "suggested_action": "Add or confirm supplement history if it is available. A healthcare professional can help determine whether it is relevant."
+    }
+  ],
+  "personalized_recommendations": [
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm medication list if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Medication List may provide additional context for interpreting the available health information.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:medication_list"
+    },
+    {
+      "category": "care_navigation",
+      "recommendation": "Consider reviewing the observed changes in ALP, ALT, AST, Bilirubin with a qualified healthcare professional, particularly if the pattern continues or is accompanied by symptoms.",
+      "rationale": "Changing laboratory patterns may require medical history, physical findings, medications, and other clinical context.",
+      "priority": "medium",
+      "risk_level": "moderate",
+      "requires_clinician_review": true,
+      "source": "changing_longitudinal_trends"
+    },
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm supplement history if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Supplement History may provide additional context for interpreting the available health information.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:supplement_history"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated ALP results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:alp"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated ALT results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:alt"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated AST results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:ast"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Bilirubin results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:bilirubin"
+    }
+  ],
+  "monitoring_suggestions": [
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated ALP results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:alp"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated ALT results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:alt"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated AST results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:ast"
+    },
+    {
+      "category": "monitoring",
+      "recommendation": "Continue preserving dated Bilirubin results using consistent units when possible so the pattern can be reviewed over time.",
+      "rationale": "Longitudinal interpretation depends on comparable measurements collected over time.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "trend:bilirubin"
+    }
+  ],
+  "information_gathering": [
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm medication list if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Medication List may provide additional context for interpreting the available health information.",
+      "priority": "high",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:medication_list"
+    },
+    {
+      "category": "information_gathering",
+      "recommendation": "Add or confirm supplement history if it is available. A healthcare professional can help determine whether it is relevant.",
+      "rationale": "Supplement History may provide additional context for interpreting the available health information.",
+      "priority": "medium",
+      "risk_level": "low",
+      "requires_clinician_review": false,
+      "source": "missing_context:supplement_history"
+    }
+  ],
+  "care_navigation": [
+    {
+      "category": "care_navigation",
+      "recommendation": "Consider reviewing the observed changes in ALP, ALT, AST, Bilirubin with a qualified healthcare professional, particularly if the pattern continues or is accompanied by symptoms.",
+      "rationale": "Changing laboratory patterns may require medical history, physical findings, medications, and other clinical context.",
+      "priority": "medium",
+      "risk_level": "moderate",
+      "requires_clinician_review": true,
+      "source": "changing_longitudinal_trends"
+    }
+  ],
+  "record_quality_recommendations": [],
+  "clinician_review_items": [
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review ALP trend",
+      "detail": "ALP appears to decrease across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 55.0 U/L on 2025-01-15 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review ALT trend",
+      "detail": "ALT appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 66.0 U/L on 2025-01-29 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review AST trend",
+      "detail": "AST appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 50.0 U/L on 2025-01-16 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "longitudinal_trend",
+      "title": "Review Bilirubin trend",
+      "detail": "Bilirubin appears to increase across the available measurements.",
+      "evidence": "3 available measurement(s); latest available value: 1.5 mg/dL on 2025-01-14 00:00:00",
+      "priority": "high"
+    },
+    {
+      "review_type": "missing_context",
+      "title": "Clarify Medication List",
+      "detail": "Medication List may provide additional context for interpreting the available health information.",
+      "evidence": "Medication history helps interpret liver enzyme changes.",
+      "priority": "high"
+    }
+  ],
+  "doctor_questions": [
+    "Can we review the change in my ALP across the available measurements?",
+    "Can we review the change in my ALT across the available measurements?",
+    "Can we review the change in my AST across the available measurements?",
+    "Would adding medication list help interpret the available information?",
+    "Would adding supplement history help interpret the available information?",
+    "Could the timing of my reported symptoms be related to any laboratory, medication, lifestyle, or medical-history changes?",
+    "What additional information would be most useful before drawing conclusions from these records?"
+  ],
+  "confidence": {
+    "overall": "high",
+    "category_coverage": 0.875,
+    "available_data_categories": [
+      "labs",
+      "vitals",
+      "symptoms",
+      "lifestyle",
+      "family_history",
+      "medical_history",
+      "wearables"
+    ],
+    "missing_data_categories": [
+      "medications"
+    ],
+    "high_confidence_trends": 4,
+    "medium_confidence_trends": 0
+  },
+  "graph_evidence": {
+    "available": true,
+    "edge_count": 50,
+    "relationship_counts": {
+      "has_wearable_signal": 11,
+      "has_lifestyle_context": 10,
+      "has_medical_history": 8,
+      "has_lab": 4,
+      "has_trend": 4,
+      "has_detected_trend": 4,
+      "has_vital": 3,
+      "missing_context": 2,
+      "informs_question": 2,
+      "has_scenario": 1,
+      "has_symptom": 1
+    },
+    "evidence_examples": [
+      "ALP: 67.0 U/L",
+      "ALT: 42.0 U/L",
+      "AST: 43.0 U/L",
+      "Bilirubin: 1.1 mg/dL",
+      "ALP trend detected as decreasing",
+      "ALT trend detected as increasing",
+      "AST trend detected as increasing",
+      "Bilirubin trend detected as increasing",
+      "Supplement history may affect liver enzyme interpretation.",
+      "Missing context may require clinician discussion: supplement_history"
+    ]
+  },
+  "safety_notice": "This output organizes and explains the available records. It does not provide a diagnosis, prescribe treatment, or replace review by a qualified healthcare professional.",
+  "safety_review": {
+    "status": "ready_for_safety_review",
+    "violations": [],
+    "review_note": "A separate recommendation safety agent should review all user-facing output before release."
+  }
+}

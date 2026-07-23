@@ -1,0 +1,520 @@
+patient_id,scenario_type,missing_field,reason,priority
+CG-0001,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0002,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0003,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0004,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0004,metabolic_risk,activity_level,Activity level helps interpret glucose and A1c trends.,medium
+CG-0005,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0006,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0007,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0008,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0009,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0010,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0011,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0012,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0013,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0014,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0015,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0016,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0017,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0017,metabolic_risk,longitudinal_fasting_glucose_value,Longitudinal fasting glucose values provide additional metabolic trend context.,medium
+CG-0018,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0019,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0020,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0021,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0022,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0023,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0024,metabolic_risk,blood_pressure,Blood pressure helps interpret metabolic and cardiovascular risk context.,high
+CG-0024,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0025,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0026,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0026,metabolic_risk,longitudinal_fasting_glucose_value,Longitudinal fasting glucose values provide additional metabolic trend context.,medium
+CG-0027,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0028,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0029,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0030,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0031,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0032,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0033,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0034,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0035,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0036,metabolic_risk,blood_pressure,Blood pressure helps interpret metabolic and cardiovascular risk context.,high
+CG-0036,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0037,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0038,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0039,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0040,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0040,metabolic_risk,longitudinal_a1c_value,Longitudinal A1c values are needed to evaluate blood sugar trend over time.,high
+CG-0041,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0042,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0043,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0044,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0045,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0046,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0047,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0048,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0049,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0050,metabolic_risk,family_history_diabetes,Family history helps interpret inherited metabolic risk.,high
+CG-0051,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0051,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0052,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0052,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0053,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0053,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0053,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0054,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0054,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0055,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0056,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0057,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0058,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0058,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0058,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0059,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0059,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0060,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0060,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0061,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0061,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0062,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0062,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0062,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0063,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0063,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0063,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0064,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0065,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0066,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0066,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0067,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0067,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0068,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0068,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0069,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0069,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0069,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0070,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0071,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0071,cardiovascular_risk,smoking_status,Smoking status is a major cardiovascular risk factor.,high
+CG-0071,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0072,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0072,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0072,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0073,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0073,cardiovascular_risk,smoking_status,Smoking status is a major cardiovascular risk factor.,high
+CG-0073,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0073,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0074,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0075,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0075,cardiovascular_risk,smoking_status,Smoking status is a major cardiovascular risk factor.,high
+CG-0075,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0075,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0076,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0076,cardiovascular_risk,smoking_status,Smoking status is a major cardiovascular risk factor.,high
+CG-0077,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0077,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0078,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0078,cardiovascular_risk,smoking_status,Smoking status is a major cardiovascular risk factor.,high
+CG-0078,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0079,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0079,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0079,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0080,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0080,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0080,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0081,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0081,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0082,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0083,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0083,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0083,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0084,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0084,cardiovascular_risk,smoking_status,Smoking status is a major cardiovascular risk factor.,high
+CG-0084,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0084,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0085,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0085,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0085,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0086,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0086,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0087,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0087,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0088,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0089,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0089,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0089,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0090,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0090,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0090,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0091,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0091,cardiovascular_risk,smoking_status,Smoking status is a major cardiovascular risk factor.,high
+CG-0091,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0092,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0092,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0093,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0093,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0094,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0095,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0095,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0095,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0096,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0096,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0097,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0097,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0098,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0098,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0098,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0099,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0099,cardiovascular_risk,smoking_status,Smoking status is a major cardiovascular risk factor.,high
+CG-0100,cardiovascular_risk,family_history_heart_disease,Family history helps interpret inherited cardiovascular risk.,high
+CG-0100,cardiovascular_risk,apob,ApoB may provide additional cardiovascular risk context when available.,low
+CG-0100,cardiovascular_risk,lpa,Lp(a) may provide additional inherited cardiovascular risk context when available.,low
+CG-0101,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0102,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0104,kidney_safety,diabetes_history,Diabetes history affects kidney risk interpretation.,high
+CG-0105,kidney_safety,diabetes_history,Diabetes history affects kidney risk interpretation.,high
+CG-0105,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0107,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0108,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0109,kidney_safety,blood_pressure,Blood pressure is important for kidney health interpretation.,high
+CG-0111,kidney_safety,diabetes_history,Diabetes history affects kidney risk interpretation.,high
+CG-0112,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0117,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0121,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0122,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0125,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0128,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0129,kidney_safety,diabetes_history,Diabetes history affects kidney risk interpretation.,high
+CG-0129,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0135,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0137,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0138,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0141,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0146,kidney_safety,diabetes_history,Diabetes history affects kidney risk interpretation.,high
+CG-0146,kidney_safety,medication_list,Medication list is needed because some medications require kidney function review.,high
+CG-0147,kidney_safety,diabetes_history,Diabetes history affects kidney risk interpretation.,high
+CG-0150,kidney_safety,diabetes_history,Diabetes history affects kidney risk interpretation.,high
+CG-0151,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0152,liver_enzyme_trend,alcohol_use,Alcohol use helps interpret liver enzyme abnormalities.,high
+CG-0153,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0154,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0156,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0159,liver_enzyme_trend,alcohol_use,Alcohol use helps interpret liver enzyme abnormalities.,high
+CG-0160,liver_enzyme_trend,alcohol_use,Alcohol use helps interpret liver enzyme abnormalities.,high
+CG-0160,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0161,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0162,liver_enzyme_trend,alcohol_use,Alcohol use helps interpret liver enzyme abnormalities.,high
+CG-0162,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0163,liver_enzyme_trend,alcohol_use,Alcohol use helps interpret liver enzyme abnormalities.,high
+CG-0165,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0165,liver_enzyme_trend,medication_list,Medication history helps interpret liver enzyme changes.,high
+CG-0166,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0167,liver_enzyme_trend,medication_list,Medication history helps interpret liver enzyme changes.,high
+CG-0168,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0168,liver_enzyme_trend,medication_list,Medication history helps interpret liver enzyme changes.,high
+CG-0169,liver_enzyme_trend,alcohol_use,Alcohol use helps interpret liver enzyme abnormalities.,high
+CG-0169,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0170,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0171,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0172,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0174,liver_enzyme_trend,alcohol_use,Alcohol use helps interpret liver enzyme abnormalities.,high
+CG-0175,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0176,liver_enzyme_trend,alcohol_use,Alcohol use helps interpret liver enzyme abnormalities.,high
+CG-0177,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0178,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0180,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0181,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0182,liver_enzyme_trend,alcohol_use,Alcohol use helps interpret liver enzyme abnormalities.,high
+CG-0182,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0183,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0184,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0185,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0186,liver_enzyme_trend,medication_list,Medication history helps interpret liver enzyme changes.,high
+CG-0187,liver_enzyme_trend,alcohol_use,Alcohol use helps interpret liver enzyme abnormalities.,high
+CG-0187,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0188,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0189,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0191,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0192,liver_enzyme_trend,alcohol_use,Alcohol use helps interpret liver enzyme abnormalities.,high
+CG-0193,liver_enzyme_trend,alcohol_use,Alcohol use helps interpret liver enzyme abnormalities.,high
+CG-0194,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0195,liver_enzyme_trend,alcohol_use,Alcohol use helps interpret liver enzyme abnormalities.,high
+CG-0195,liver_enzyme_trend,supplement_history,Supplement history may affect liver enzyme interpretation.,medium
+CG-0198,liver_enzyme_trend,alcohol_use,Alcohol use helps interpret liver enzyme abnormalities.,high
+CG-0200,liver_enzyme_trend,alcohol_use,Alcohol use helps interpret liver enzyme abnormalities.,high
+CG-0201,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0202,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0203,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0204,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0205,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0206,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0207,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0207,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0208,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0209,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0210,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0210,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0211,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0212,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0213,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0213,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0214,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0214,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0215,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0216,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0217,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0217,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0218,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0218,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0219,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0220,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0220,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0221,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0221,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0222,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0223,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0224,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0225,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0226,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0227,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0227,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0228,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0229,anemia_fatigue,b12,"B12 helps interpret fatigue, anemia, and neurologic symptoms.",medium
+CG-0229,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0230,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0231,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0232,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0232,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0233,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0233,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0234,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0234,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0235,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0235,anemia_fatigue,b12,"B12 helps interpret fatigue, anemia, and neurologic symptoms.",medium
+CG-0235,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0236,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0237,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0237,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0238,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0239,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0240,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0240,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0241,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0242,anemia_fatigue,b12,"B12 helps interpret fatigue, anemia, and neurologic symptoms.",medium
+CG-0242,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0243,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0244,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0245,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0245,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0246,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0246,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0247,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0247,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0248,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0249,anemia_fatigue,b12,"B12 helps interpret fatigue, anemia, and neurologic symptoms.",medium
+CG-0249,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0250,anemia_fatigue,ferritin,Ferritin helps interpret iron stores in fatigue or anemia context.,high
+CG-0250,anemia_fatigue,symptom_duration,Symptom duration helps determine whether fatigue is persistent or recent.,medium
+CG-0256,thyroid_endocrine_pattern,free_t4,Free T4 helps interpret abnormal or changing TSH.,high
+CG-0261,thyroid_endocrine_pattern,free_t4,Free T4 helps interpret abnormal or changing TSH.,high
+CG-0267,thyroid_endocrine_pattern,free_t4,Free T4 helps interpret abnormal or changing TSH.,high
+CG-0271,thyroid_endocrine_pattern,free_t4,Free T4 helps interpret abnormal or changing TSH.,high
+CG-0273,thyroid_endocrine_pattern,free_t4,Free T4 helps interpret abnormal or changing TSH.,high
+CG-0276,thyroid_endocrine_pattern,free_t4,Free T4 helps interpret abnormal or changing TSH.,high
+CG-0277,thyroid_endocrine_pattern,free_t4,Free T4 helps interpret abnormal or changing TSH.,high
+CG-0280,thyroid_endocrine_pattern,free_t4,Free T4 helps interpret abnormal or changing TSH.,high
+CG-0291,thyroid_endocrine_pattern,symptom_timeline,"Symptom timeline helps connect thyroid labs with fatigue, weight change, or palpitations.",medium
+CG-0292,thyroid_endocrine_pattern,free_t4,Free T4 helps interpret abnormal or changing TSH.,high
+CG-0299,thyroid_endocrine_pattern,free_t4,Free T4 helps interpret abnormal or changing TSH.,high
+CG-0301,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0301,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0302,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0303,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0303,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0304,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0304,medication_safety,medication_start_date,Start date helps connect medications with symptoms or lab changes.,medium
+CG-0304,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0305,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0305,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0306,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0306,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0307,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0307,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0307,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0308,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0308,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0308,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0309,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0310,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0310,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0310,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0311,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0311,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0312,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0312,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0312,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0313,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0314,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0314,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0315,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0315,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0315,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0316,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0316,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0317,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0317,medication_safety,medication_start_date,Start date helps connect medications with symptoms or lab changes.,medium
+CG-0317,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0318,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0318,medication_safety,medication_start_date,Start date helps connect medications with symptoms or lab changes.,medium
+CG-0318,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0319,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0319,medication_safety,medication_start_date,Start date helps connect medications with symptoms or lab changes.,medium
+CG-0319,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0320,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0320,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0320,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0321,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0321,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0322,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0323,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0324,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0324,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0325,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0325,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0326,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0326,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0326,medication_safety,medication_start_date,Start date helps connect medications with symptoms or lab changes.,medium
+CG-0326,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0327,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0327,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0327,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0328,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0328,medication_safety,medication_start_date,Start date helps connect medications with symptoms or lab changes.,medium
+CG-0328,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0329,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0329,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0329,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0330,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0331,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0331,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0332,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0332,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0333,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0334,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0334,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0334,medication_safety,medication_start_date,Start date helps connect medications with symptoms or lab changes.,medium
+CG-0334,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0335,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0335,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0336,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0336,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0337,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0337,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0337,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0338,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0338,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0338,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0339,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0339,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0340,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0340,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0341,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0341,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0341,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0342,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0342,medication_safety,medication_start_date,Start date helps connect medications with symptoms or lab changes.,medium
+CG-0342,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0343,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0344,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0345,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0345,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0345,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0346,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0346,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0346,medication_safety,medication_start_date,Start date helps connect medications with symptoms or lab changes.,medium
+CG-0346,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0347,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0347,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0348,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0348,medication_safety,medication_start_date,Start date helps connect medications with symptoms or lab changes.,medium
+CG-0348,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0349,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0349,medication_safety,medication_frequency,Frequency is required for safe medication context review.,high
+CG-0349,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0350,medication_safety,medication_dose,Dose is required for safe medication context review.,high
+CG-0350,medication_safety,allergy_history,Allergy history is important for medication safety review.,high
+CG-0351,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0351,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0352,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0353,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0354,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0354,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0355,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0355,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0356,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0357,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0358,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0358,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0359,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0360,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0361,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0362,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0363,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0363,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0364,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0365,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0366,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0367,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0367,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0368,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0368,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0369,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0370,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0371,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0371,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0372,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0372,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0373,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0373,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0374,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0374,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0375,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0376,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0376,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0377,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0378,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0378,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0379,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0379,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0380,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0380,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0381,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0382,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0382,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0383,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0383,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0384,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0385,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0386,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0387,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0388,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0389,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0389,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0390,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0391,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0392,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0392,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0393,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0393,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0394,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0395,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0396,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0396,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0397,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0397,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0398,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0398,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0399,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0399,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high
+CG-0400,inflammation_autoimmune_signal,symptom_duration,Symptom duration helps interpret inflammatory symptoms.,medium
+CG-0400,inflammation_autoimmune_signal,infection_history,Infection history helps avoid overinterpreting inflammatory markers.,high

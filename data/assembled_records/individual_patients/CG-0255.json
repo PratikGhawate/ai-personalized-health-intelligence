@@ -1,0 +1,365 @@
+{
+  "patient_id": "CG-0255",
+  "scenario_type": "thyroid_endocrine_pattern",
+  "profile": {
+    "patient_id": "CG-0255",
+    "scenario_type": "thyroid_endocrine_pattern",
+    "age": 69,
+    "sex": "male",
+    "race_ethnicity_synthetic": "not collected",
+    "height_cm": 182.2,
+    "synthetic_context_summary": "69-year-old male in thyroid / endocrine pattern scenario with stable TSH over three synthetic years, missing or unknown medication_supplement_context. reports weight change for 2 months.",
+    "data_generation_note": "Completely synthetic record for CareGraph testing; not clinical advice."
+  },
+  "encounters": [
+    {
+      "encounter_id": "ENC-CG-0255-1",
+      "patient_id": "CG-0255",
+      "encounter_year": "Year 1",
+      "encounter_date": "2023-04-15 00:00:00",
+      "encounter_type": "annual visit",
+      "notes": "synthetic encounter"
+    },
+    {
+      "encounter_id": "ENC-CG-0255-2",
+      "patient_id": "CG-0255",
+      "encounter_year": "Year 2",
+      "encounter_date": "2024-02-04 00:00:00",
+      "encounter_type": "follow-up",
+      "notes": "context incomplete"
+    },
+    {
+      "encounter_id": "ENC-CG-0255-3",
+      "patient_id": "CG-0255",
+      "encounter_year": "Year 3",
+      "encounter_date": "2025-01-26 00:00:00",
+      "encounter_type": "annual visit",
+      "notes": "synthetic encounter"
+    }
+  ],
+  "labs": [
+    {
+      "lab_id": "LAB-CG-0255-1-Free_T4",
+      "patient_id": "CG-0255",
+      "encounter_id": "ENC-CG-0255-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-04-13 00:00:00",
+      "lab_name": "Free T4",
+      "canonical_lab_name": "Free T4",
+      "lab_value": "0.92",
+      "unit": "ng/dL",
+      "reference_range_low": 0.8,
+      "reference_range_high": 1.8,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0255-2-Free_T4",
+      "patient_id": "CG-0255",
+      "encounter_id": "ENC-CG-0255-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-01-31 00:00:00",
+      "lab_name": "Free thyroxine",
+      "canonical_lab_name": "Free T4",
+      "lab_value": "1.17",
+      "unit": "ng/dL",
+      "reference_range_low": 0.8,
+      "reference_range_high": 1.8,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0255-3-Free_T4",
+      "patient_id": "CG-0255",
+      "encounter_id": "ENC-CG-0255-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-01-25 00:00:00",
+      "lab_name": "Free thyroxine",
+      "canonical_lab_name": "Free T4",
+      "lab_value": "1.22",
+      "unit": "ng/dL",
+      "reference_range_low": 0.8,
+      "reference_range_high": 1.8,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0255-1-TSH",
+      "patient_id": "CG-0255",
+      "encounter_id": "ENC-CG-0255-1",
+      "encounter_year": "Year 1",
+      "lab_date": "2023-04-08 00:00:00",
+      "lab_name": "Thyrotropin",
+      "canonical_lab_name": "TSH",
+      "lab_value": "3.69",
+      "unit": "mIU/L",
+      "reference_range_low": 0.4,
+      "reference_range_high": 4.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0255-2-TSH",
+      "patient_id": "CG-0255",
+      "encounter_id": "ENC-CG-0255-2",
+      "encounter_year": "Year 2",
+      "lab_date": "2024-01-29 00:00:00",
+      "lab_name": "TSH",
+      "canonical_lab_name": "TSH",
+      "lab_value": "3.31",
+      "unit": "mIU/L",
+      "reference_range_low": 0.4,
+      "reference_range_high": 4.0,
+      "source": "synthetic lab interface"
+    },
+    {
+      "lab_id": "LAB-CG-0255-3-TSH",
+      "patient_id": "CG-0255",
+      "encounter_id": "ENC-CG-0255-3",
+      "encounter_year": "Year 3",
+      "lab_date": "2025-01-18 00:00:00",
+      "lab_name": "TSH",
+      "canonical_lab_name": "TSH",
+      "lab_value": "3.61",
+      "unit": "mIU/L",
+      "reference_range_low": 0.4,
+      "reference_range_high": 4.0,
+      "source": "synthetic lab interface"
+    }
+  ],
+  "trends": [
+    {
+      "patient_id": "CG-0255",
+      "lab_name": "Free T4",
+      "predicted_trend": "increasing"
+    },
+    {
+      "patient_id": "CG-0255",
+      "lab_name": "TSH",
+      "predicted_trend": "stable"
+    }
+  ],
+  "missing_context": [],
+  "symptoms": [
+    {
+      "patient_id": "CG-0255",
+      "symptom_id": "SYM-CG-0255-01",
+      "symptom_name": "weight change",
+      "present": "yes",
+      "severity_0_to_10": 7,
+      "onset_date": "2023-01-18 00:00:00",
+      "duration_text": "2 months",
+      "notes": "nonspecific"
+    }
+  ],
+  "medications": [],
+  "vitals": [
+    {
+      "patient_id": "CG-0255",
+      "encounter_id": "ENC-CG-0255-1",
+      "encounter_year": "Year 1",
+      "systolic_bp": "123",
+      "diastolic_bp": "64",
+      "blood_pressure": "123/64",
+      "weight_kg": "101.7",
+      "bmi": "30.6",
+      "height_cm": 182.2,
+      "resting_heart_rate": "71",
+      "vital_data_quality_note": "missing BP"
+    },
+    {
+      "patient_id": "CG-0255",
+      "encounter_id": "ENC-CG-0255-2",
+      "encounter_year": "Year 2",
+      "systolic_bp": "124",
+      "diastolic_bp": "68",
+      "blood_pressure": "124/68",
+      "weight_kg": "101.1",
+      "bmi": "30.5",
+      "height_cm": 182.2,
+      "resting_heart_rate": "71",
+      "vital_data_quality_note": "complete"
+    },
+    {
+      "patient_id": "CG-0255",
+      "encounter_id": "ENC-CG-0255-3",
+      "encounter_year": "Year 3",
+      "systolic_bp": "120",
+      "diastolic_bp": "72",
+      "blood_pressure": "120/72",
+      "weight_kg": "102.7",
+      "bmi": "30.9",
+      "height_cm": 182.2,
+      "resting_heart_rate": "81",
+      "vital_data_quality_note": "self-reported weight"
+    }
+  ],
+  "lifestyle": [
+    {
+      "patient_id": "CG-0255",
+      "encounter_year": "Year 1",
+      "activity_level": "low",
+      "smoking_status": null,
+      "alcohol_use": "none",
+      "supplement_history": "multivitamin",
+      "sleep_hours_reported": "8.0",
+      "stress_level": "unknown",
+      "recent_illness_or_infection_history": "recent GI illness",
+      "diet_context": "variable"
+    },
+    {
+      "patient_id": "CG-0255",
+      "encounter_year": "Year 2",
+      "activity_level": "moderate",
+      "smoking_status": "former",
+      "alcohol_use": "light",
+      "supplement_history": "none",
+      "sleep_hours_reported": "5.5",
+      "stress_level": "low",
+      "recent_illness_or_infection_history": "recent cold",
+      "diet_context": "variable"
+    },
+    {
+      "patient_id": "CG-0255",
+      "encounter_year": "Year 3",
+      "activity_level": "low",
+      "smoking_status": "never",
+      "alcohol_use": "unknown",
+      "supplement_history": "multivitamin",
+      "sleep_hours_reported": "7.5",
+      "stress_level": "low",
+      "recent_illness_or_infection_history": "none reported",
+      "diet_context": "high refined carbs"
+    }
+  ],
+  "family_history": [
+    {
+      "patient_id": "CG-0255",
+      "family_history_id": "FH-CG-0255-01",
+      "relative": "unknown relative",
+      "condition": "diabetes",
+      "status": "unknown",
+      "notes": null
+    },
+    {
+      "patient_id": "CG-0255",
+      "family_history_id": "FH-CG-0255-02",
+      "relative": "father",
+      "condition": "heart disease",
+      "status": "absent",
+      "notes": "self-reported"
+    },
+    {
+      "patient_id": "CG-0255",
+      "family_history_id": "FH-CG-0255-03",
+      "relative": "grandparent",
+      "condition": "kidney disease",
+      "status": "absent",
+      "notes": "self-reported"
+    },
+    {
+      "patient_id": "CG-0255",
+      "family_history_id": "FH-CG-0255-04",
+      "relative": "sibling",
+      "condition": "autoimmune disease",
+      "status": "unknown",
+      "notes": "self-reported"
+    }
+  ],
+  "medical_history": [
+    {
+      "patient_id": "CG-0255",
+      "condition_name": "diabetes history",
+      "status": "unknown",
+      "source": "unknown",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0255",
+      "condition_name": "hypertension history",
+      "status": "not_reported",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0255",
+      "condition_name": "kidney condition history",
+      "status": "unknown",
+      "source": "patient-reported",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0255",
+      "condition_name": "liver condition history",
+      "status": "not_reported",
+      "source": "patient-reported",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0255",
+      "condition_name": "thyroid condition history",
+      "status": "not_reported",
+      "source": "encounter note",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0255",
+      "condition_name": "anemia history",
+      "status": "not_reported",
+      "source": "patient-reported",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0255",
+      "condition_name": "autoimmune condition history",
+      "status": "not_reported",
+      "source": "intake form",
+      "notes": "synthetic history field only"
+    },
+    {
+      "patient_id": "CG-0255",
+      "condition_name": "allergies",
+      "status": "reported",
+      "source": "unknown",
+      "notes": null
+    }
+  ],
+  "wearables": [
+    {
+      "patient_id": "CG-0255",
+      "encounter_year": "Year 1",
+      "resting_heart_rate": "87",
+      "hrv_ms": "32",
+      "sleep_hours": "5.9",
+      "steps": "3620",
+      "activity_minutes": "38",
+      "wearable_data_quality": "partial sync"
+    },
+    {
+      "patient_id": "CG-0255",
+      "encounter_year": "Year 2",
+      "resting_heart_rate": "87",
+      "hrv_ms": "30",
+      "sleep_hours": "6.3",
+      "steps": "7063",
+      "activity_minutes": "46",
+      "wearable_data_quality": "manual import"
+    },
+    {
+      "patient_id": "CG-0255",
+      "encounter_year": "Year 3",
+      "resting_heart_rate": "88",
+      "hrv_ms": "22",
+      "sleep_hours": "6.1",
+      "steps": "5250",
+      "activity_minutes": "49",
+      "wearable_data_quality": "complete"
+    }
+  ],
+  "record_summary": {
+    "num_encounters": 3,
+    "num_labs": 6,
+    "num_trends": 2,
+    "num_missing_context_flags": 0,
+    "num_symptoms": 1,
+    "num_medications": 0,
+    "num_vitals": 3,
+    "num_wearable_rows": 3
+  }
+}
