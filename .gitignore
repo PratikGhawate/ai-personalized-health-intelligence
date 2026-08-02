@@ -1,0 +1,51 @@
+# macOS and editor files
+.DS_Store
+**/.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Local credentials and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build and temporary files
+build/
+dist/
+*.egg-info/
+*.tmp
+*.log
+*.zip
+
+# CareGraph runtime and experiment outputs
+data/pipeline_runs/
+data/batch_runs/
+data/baselines/
+data/experiment_outputs/
+data/personalized_insights/ai_synthesis/
+data/presentations/CG-*/
+data/safety_reviews/CG-*.json
+data/assembled_records/patient_records.backup_*.jsonl
+data/predicted_missing_context_states.csv
+paper_audit_bundle/
+paper_batch_analysis/
+paper_revision_experiments/
+
+# Notebook checkpoints
+.ipynb_checkpoints/

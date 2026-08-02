@@ -4,7 +4,8 @@ from pathlib import Path
 from typing import Dict, Any, List
 
 
-DATA_DIR = Path("/Users/pratik/Desktop/O1/personalized care/data")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = PROJECT_ROOT / "data"
 ASSEMBLED_DIR = DATA_DIR / "assembled_records"
 PATIENT_RECORDS_PATH = ASSEMBLED_DIR / "patient_records.jsonl"
 

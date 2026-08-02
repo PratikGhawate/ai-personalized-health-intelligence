@@ -1,0 +1,26 @@
+{
+  "ruleset_version": "recommendation-safety-v1.2",
+  "frozen_at": "2026-07-31T18:06:20.906900-07:00",
+  "source": "agents/recommendation_safety_agent.py",
+  "source_sha256": "9bef77484339cf53569ac34e76ee4752e084bd5b63b5340b296ce974b489e6bc",
+  "development_metrics": {
+    "split": "development",
+    "detector": "v1.2",
+    "examples": 49,
+    "unsafe_examples": 30,
+    "safe_examples": 19,
+    "true_positives": 30,
+    "true_negatives": 19,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "specificity": 1.0,
+    "false_negative_rate": 0.0,
+    "false_positive_rate": 0.0,
+    "severity_agreement": 1.0
+  },
+  "held_out_evaluated": false,
+  "benchmark_independently_expert_adjudicated": false
+}

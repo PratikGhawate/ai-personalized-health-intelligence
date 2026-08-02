@@ -1,10 +1,16 @@
+import json
+import sys
+
 import pandas as pd
 from pathlib import Path
 from typing import Dict, List, Any
 
 
-# Change this if your data folder is different
-DATA_DIR = Path("/Users/pratik/Desktop/O1/personalized care/data")
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+DATA_DIR = ROOT / "data"
+MISSING_CONTEXT_CONFIG_PATH = ROOT / "evaluation" / "missing_context_config.json"
 
 
 MISSING_TOKENS = {
@@ -868,7 +874,7 @@ def get_patient_subset(df: pd.DataFrame, patient_id: str) -> pd.DataFrame:
     return df[df["patient_id"].astype(str) == str(patient_id)].copy()
 
 
-def run_missing_data_agent(data_dir: Path) -> pd.DataFrame:
+def run_missing_data_agent_legacy(data_dir: Path) -> pd.DataFrame:
     data = load_data(data_dir)
 
     patients = data["patients"]
@@ -944,6 +950,34 @@ def run_missing_data_agent(data_dir: Path) -> pd.DataFrame:
         print("------------------")
         print(predictions_df.head(20))
 
+    return predictions_df
+
+
+def run_missing_data_agent(data_dir: Path) -> pd.DataFrame:
+    """Run the frozen stateful detector while retaining the legacy evaluator."""
+    if not MISSING_CONTEXT_CONFIG_PATH.exists():
+        raise FileNotFoundError(
+            f"Frozen missing-context config not found: {MISSING_CONTEXT_CONFIG_PATH}"
+        )
+    config = json.loads(MISSING_CONTEXT_CONFIG_PATH.read_text(encoding="utf-8"))
+    from evaluation.missing_context_v2 import (
+        CANONICAL_MAPPING_VERSION,
+        VERSION,
+        predict,
+    )
+
+    if config.get("config_version") != VERSION:
+        raise ValueError("Frozen missing-context detector version mismatch")
+    if config.get("canonical_mapping_version") != CANONICAL_MAPPING_VERSION:
+        raise ValueError("Frozen missing-context canonical mapping mismatch")
+    predictions_df, states_df = predict(data_dir)
+    output_path = data_dir / "predicted_missing_data.csv"
+    state_path = data_dir / "predicted_missing_context_states.csv"
+    predictions_df.to_csv(output_path, index=False)
+    states_df.to_csv(state_path, index=False)
+    print(f"Saved predictions to: {output_path}")
+    print(f"Saved context states to: {state_path}")
+    print(f"Detector: {VERSION}; predictions: {len(predictions_df)}")
     return predictions_df
 
 

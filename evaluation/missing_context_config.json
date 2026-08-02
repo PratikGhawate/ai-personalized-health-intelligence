@@ -1,0 +1,158 @@
+{
+  "config_version": "missing-context-state-v2.0",
+  "frozen_at": "2026-07-31T18:01:14.760719-07:00",
+  "implementation_sha256": {
+    "evaluation/missing_context_v2.py": "fdb439ee76908a53c696e4370f9e4ce504e9efef49ef86db41713dad3cd21717",
+    "agents/missing_data_agent.py": "3617888537ff4992320cc32b7f3a2e1cbd7aadf88e83adc9613c12136d3b948b"
+  },
+  "canonical_mapping_version": "missing-context-canonical-v1.0",
+  "canonical_map": {
+    "hba1c": "a1c",
+    "hemoglobin_a1c": "a1c",
+    "free_t4": "free_t4",
+    "ft4": "free_t4",
+    "ana": "ana",
+    "apob_or_lp_a": "apob_or_lpa",
+    "apob_or_lpa": "apob_or_lpa",
+    "b12_or_folate": "b12_or_folate",
+    "allergy": "allergies",
+    "allergy_history": "allergies",
+    "allergies": "allergies"
+  },
+  "scenario_rules": {
+    "Metabolic risk": [
+      [
+        "blood_pressure",
+        "required"
+      ],
+      [
+        "family_history_diabetes",
+        "recommended"
+      ],
+      [
+        "sleep_context",
+        "optional"
+      ]
+    ],
+    "Cardiovascular risk": [
+      [
+        "smoking_status",
+        "required"
+      ],
+      [
+        "family_history_heart_disease",
+        "recommended"
+      ],
+      [
+        "ApoB_or_Lp(a)",
+        "optional"
+      ]
+    ],
+    "Kidney safety": [
+      [
+        "urine_albumin",
+        "required"
+      ],
+      [
+        "blood_pressure",
+        "required"
+      ],
+      [
+        "medication_list",
+        "recommended"
+      ]
+    ],
+    "Liver enzyme trend": [
+      [
+        "alcohol_use",
+        "required"
+      ],
+      [
+        "supplement_history",
+        "recommended"
+      ],
+      [
+        "medication_history",
+        "recommended"
+      ]
+    ],
+    "Anemia / fatigue": [
+      [
+        "ferritin",
+        "required"
+      ],
+      [
+        "symptom_duration",
+        "recommended"
+      ],
+      [
+        "B12_or_folate",
+        "recommended"
+      ]
+    ],
+    "Thyroid / endocrine pattern": [
+      [
+        "Free T4",
+        "required"
+      ],
+      [
+        "sleep_issues_context",
+        "recommended"
+      ],
+      [
+        "medication_supplement_context",
+        "recommended"
+      ]
+    ],
+    "Medication safety / side-effect context": [
+      [
+        "medication_dose",
+        "required"
+      ],
+      [
+        "medication_frequency",
+        "required"
+      ],
+      [
+        "medication_start_date",
+        "recommended"
+      ],
+      [
+        "allergies",
+        "recommended"
+      ]
+    ],
+    "Inflammation / autoimmune signal": [
+      [
+        "infection_history",
+        "required"
+      ],
+      [
+        "ANA",
+        "recommended"
+      ],
+      [
+        "symptom_duration",
+        "recommended"
+      ]
+    ]
+  },
+  "fuzzy_matching": false,
+  "scenario_conditioned": true,
+  "validation_metrics": {
+    "truth_labels": 587,
+    "predicted_labels": 761,
+    "true_positives": 554,
+    "false_positives": 207,
+    "false_negatives": 33,
+    "micro_precision": 0.7279894875164258,
+    "micro_recall": 0.9437819420783645,
+    "micro_f1": 0.8219584569732938,
+    "macro_precision": 0.8454669539267061,
+    "macro_recall": 0.9487179487179488,
+    "macro_f1": 0.8831257221388427,
+    "field_count": 52
+  },
+  "development_metrics_sha256": "b48ee1f7eed2e2cf829a246efca3a6336a9d008728100a2b628dbc10bf9b1bdd",
+  "held_out_evaluated": false
+}

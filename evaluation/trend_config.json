@@ -1,0 +1,36 @@
+{
+  "config_version": "trend-runtime-v2.0",
+  "frozen_at": "2026-07-31T17:54:46.207036-07:00",
+  "amended_before_held_out_at": "2026-07-31T17:56:00-07:00",
+  "amendment": "Runtime inventory now derives from scenario plus a declared expected-lab schema, not benchmark truth. Method and threshold were unchanged; validation equivalence is checked before held-out evaluation.",
+  "implementation_sha256": {
+    "evaluation/trend_core.py": "820bf8b39ae8919c9726ec067c5d6f7bb92c3392ebe7aae3cc07e12b192f1342",
+    "agents/trend_agent.py": "27b2f0c737d5a565984f67a0d75a0fc29edd479629d1462b9d9e79bcdb7381a2"
+  },
+  "method": "ols",
+  "threshold": 0.08,
+  "gate": {
+    "minimum_valid_measurements": 3,
+    "minimum_temporal_span_days": 365,
+    "maximum_missing_proportion": 0.0
+  },
+  "inventory_source": {
+    "version": "scenario-expected-labs-v1.0",
+    "inputs": ["patients.csv:scenario_type", "evaluation.trend_core.EXPECTED_LABS_BY_SCENARIO"],
+    "ground_truth_used_for_runtime_inventory": false
+  },
+  "selection": {
+    "development_primary_metric": "macro_f1",
+    "validation_macro_f1": 0.8463783627680727,
+    "validation_insufficient_data_f1": 0.9805013927576601,
+    "validation_stable_f1": 0.7192622950819673,
+    "development_metrics_sha256": "43b03626bb454c1517d9dca6ec2c55a665d0e3f8693714f59a41a5dc172d98ac",
+    "validation_metrics_sha256": "76a5979ed6ab2d157e6410c848b937d464968eea38b0749922782c218fad2ba3"
+  },
+  "dataset": {
+    "development_seed": 20260731,
+    "validation_seed": 20260801,
+    "held_out_seed": 20261802,
+    "version": "caregraph-synthetic-reviewer-response-v1.0"
+  }
+}
