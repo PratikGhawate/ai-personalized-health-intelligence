@@ -1,8 +1,19 @@
-import pandas as pd
+import argparse
+import json
+import sys
 from pathlib import Path
 
+import pandas as pd
 
-DATA_DIR = Path("/Users/pratik/Desktop/O1/personalized care/data")
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from evaluation.trend_core import predict_inventory
+
+
+DATA_DIR = ROOT / "data"
+DEFAULT_CONFIG_PATH = ROOT / "evaluation" / "trend_config.json"
 
 
 def normalize_lab_name(value):
@@ -111,48 +122,43 @@ def detect_trend(values, tolerance=0.08):
     else:
         return "stable"
 
-def run_trend_agent():
-    labs_path = DATA_DIR / "labs.csv"
-    labs = pd.read_csv(labs_path)
+def load_trend_config(config_path: Path = DEFAULT_CONFIG_PATH) -> dict:
+    if not config_path.exists():
+        raise FileNotFoundError(
+            f"Frozen trend configuration not found: {config_path}. "
+            "Run the reviewer-response development/validation protocol first."
+        )
+    return json.loads(config_path.read_text(encoding="utf-8"))
 
-    required_cols = {
-        "patient_id",
-        "lab_date",
-        "canonical_lab_name",
-        "lab_value",
-    }
 
-    missing_cols = required_cols - set(labs.columns)
-    if missing_cols:
-        raise ValueError(f"labs.csv is missing columns: {missing_cols}")
-
-    labs["patient_id"] = labs["patient_id"].astype(str)
-    labs["lab_date"] = pd.to_datetime(labs["lab_date"], errors="coerce")
-
-    # Use canonical lab name first because your CSV has it
-    labs["lab_name"] = labs["canonical_lab_name"].apply(normalize_lab_name)
-
-    # Convert lab values safely
-    labs["lab_value"] = pd.to_numeric(labs["lab_value"], errors="coerce")
-
-    # Sort before trend detection
-    labs = labs.sort_values(["patient_id", "lab_name", "lab_date"])
-
-    trend_results = (
-        labs.groupby(["patient_id", "lab_name"])["lab_value"]
-        .apply(lambda x: detect_trend(x, tolerance=0.08))
-        .reset_index(name="predicted_trend")
+def run_trend_agent(
+    data_dir: Path = DATA_DIR,
+    output_path: Path | None = None,
+    config_path: Path = DEFAULT_CONFIG_PATH,
+):
+    config = load_trend_config(config_path)
+    trend_results = predict_inventory(
+        data_dir,
+        method=str(config["method"]),
+        threshold=float(config["threshold"]),
+        gate_config=dict(config["gate"]),
     )
-
-    output_path = DATA_DIR / "predicted_trends.csv"
+    output_path = output_path or data_dir / "predicted_trends.csv"
     trend_results.to_csv(output_path, index=False)
 
     print(f"Saved: {output_path}")
     print(f"Rows: {len(trend_results)}")
+    print(f"Config: {config_path}")
+    print(f"Method: {config['method']}; threshold: {config['threshold']}")
     print(trend_results.head(20))
 
     return trend_results
 
 
 if __name__ == "__main__":
-    run_trend_agent()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--data-dir", type=Path, default=DATA_DIR)
+    parser.add_argument("--output", type=Path)
+    parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG_PATH)
+    args = parser.parse_args()
+    run_trend_agent(args.data_dir, args.output, args.config)

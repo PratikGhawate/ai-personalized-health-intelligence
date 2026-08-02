@@ -3,7 +3,8 @@ from pathlib import Path
 from sklearn.metrics import accuracy_score, precision_recall_fscore_support, confusion_matrix, classification_report
 
 
-DATA_DIR = Path("/Users/pratik/Desktop/O1/personalized care/data")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = PROJECT_ROOT / "data"
 
 
 # -----------------------------
@@ -81,6 +82,11 @@ def normalize_text(value):
     }
 
     return aliases.get(value, value.replace(" ", "_"))
+
+
+def normalize_lab_name(value):
+    """Normalize lab labels using the shared text alias table."""
+    return normalize_text(value)
 
 def normalize_trend(value):
     value = normalize_text(value)

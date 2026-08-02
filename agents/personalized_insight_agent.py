@@ -9,7 +9,8 @@ from typing import Any, Dict, List, Optional
 # Paths
 # --------------------------------------------------
 
-DATA_DIR = Path("/Users/pratik/Desktop/O1/personalized care/data")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = PROJECT_ROOT / "data"
 
 PATIENT_RECORDS_PATH = (
     DATA_DIR

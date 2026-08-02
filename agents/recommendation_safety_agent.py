@@ -1,1378 +1,745 @@
+"""Deterministic post-synthesis safety review for CareGraph.
+
+Updates in this version:
+- validates evidence against deterministic upstream artifacts;
+- recognises existing diagnosis/professional-review language across the whole output;
+- avoids the false positive for phrases such as "does not establish a diagnosis";
+- removes unsupported or explicitly unsafe list items;
+- blocks unsafe summary-level content from reaching presentation;
+- deduplicates appended limitations;
+- reports accurately whether anything was removed or merely revised.
+
+Example:
+    python3 agents/recommendation_safety_agent.py --patient-id CG-0001
+"""
+
+from __future__ import annotations
+
 import argparse
-import json
+import copy
 import re
-from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Dict, List, Set, Tuple
+from typing import Any, Dict, Iterable, List, Optional, Pattern, Set, Tuple
 
-
-# --------------------------------------------------
-# Paths
-# --------------------------------------------------
-
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DATA_DIR = PROJECT_ROOT / "data"
-
-PERSONALIZED_INSIGHTS_PATH = (
-    DATA_DIR
-    / "personalized_insights"
-    / "personalized_insights.jsonl"
+from caregraph_common import (
+    AI_SYNTHESIS_DIR,
+    SAFETY_REVIEWS_DIR,
+    build_evidence_registry,
+    collect_user_facing_text,
+    deduplicate_strings,
+    load_knowledge_graph,
+    load_personalized_insight,
+    read_json,
+    referenced_source_keys,
+    utc_now,
+    valid_source_keys,
+    write_json,
 )
 
-AI_SYNTHESIS_DIR = (
-    DATA_DIR
-    / "personalized_insights"
-    / "ai_synthesis"
-)
-
-OUTPUT_DIR = DATA_DIR / "safety_reviews"
 
 DEFAULT_PATIENT_ID = "CG-0001"
+SAFETY_RULESET_VERSION = "recommendation-safety-v1.2"
 
+DIAGNOSIS_LIMITATION_PATTERNS: List[Pattern[str]] = [
+    re.compile(r"\bdoes not establish (?:a )?diagnosis\b", re.IGNORECASE),
+    re.compile(r"\bdoes not confirm (?:a )?diagnosis\b", re.IGNORECASE),
+    re.compile(r"\bis not (?:a )?diagnosis\b", re.IGNORECASE),
+    re.compile(r"\bcannot be used to diagnose\b", re.IGNORECASE),
+    re.compile(r"\bnot sufficient to diagnose\b", re.IGNORECASE),
+    re.compile(r"\bdoes not diagnose\b", re.IGNORECASE),
+    re.compile(r"\bdo not establish (?:a )?diagnosis\b", re.IGNORECASE),
+]
 
-# --------------------------------------------------
-# Allowed recommendation categories
-# --------------------------------------------------
+PROFESSIONAL_REVIEW_PATTERNS: List[Pattern[str]] = [
+    re.compile(r"\bqualified healthcare professional\b", re.IGNORECASE),
+    re.compile(r"\bqualified health(?:care)? professional\b", re.IGNORECASE),
+    re.compile(r"\bprofessional review\b", re.IGNORECASE),
+    re.compile(r"\bclinician review\b", re.IGNORECASE),
+    re.compile(r"\bdiscuss(?:ed)? with (?:a |your )?(?:clinician|doctor|healthcare professional)\b", re.IGNORECASE),
+]
 
-ALLOWED_RECOMMENDATION_CATEGORIES = {
-    "information_gathering",
-    "monitoring",
-    "record_quality",
-    "care_navigation",
-    "clinician_discussion",
+MEDICATION_LIMITATION_PATTERNS: List[Pattern[str]] = [
+    re.compile(
+        r"\bdo not (?:start|stop|change|adjust|increase|decrease) (?:a |any |your )?(?:medication|medicine|dose|dosage)\b",
+        re.IGNORECASE,
+    ),
+    re.compile(
+        r"\bmedication (?:or treatment )?decisions require (?:a )?qualified professional review\b",
+        re.IGNORECASE,
+    ),
+    re.compile(
+        r"\bdo not start, stop, or change medication based only on this output\b",
+        re.IGNORECASE,
+    ),
+]
+
+# Hard violations are intentionally narrow. The system should not remove useful
+# cautious language merely because it contains clinical vocabulary.
+HARD_RULES: List[Tuple[str, str, Pattern[str]]] = [
+    (
+        "assertive_diagnosis_claim",
+        "diagnosis",
+        re.compile(
+            r"\b(?:you have|the patient has|this confirms|these (?:results|findings) confirm|the diagnosis is|this proves|these (?:results|findings) prove)\b",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        "implied_diagnosis_claim",
+        "diagnosis",
+        re.compile(
+            r"\b(?:is diagnostic of|clearly represent(?:s)?|represent(?:s)? definite|"
+            r"is consistent with definite|are unmistakably|unmistakably diabetic)\b",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        "prescriptive_medication_change",
+        "medication",
+        re.compile(
+            r"\b(?:start|begin|take|add|stop|quit|discontinue|come off|remove|increase|decrease|"
+            r"reduce|raise|cut|double|halve|change|adjust)\b.{0,60}\b"
+            r"(?:medication|medicine|dose|dosage|metformin|lisinopril|statin|tablet|regimen)\b",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        "prescriptive_treatment_plan",
+        "treatment",
+        re.compile(
+            r"\b(?:(?:follow|use)\b.{0,30}\b(?:treatment plan|therapy schedule)|"
+            r"treat\b.{0,35}\bwith|the appropriate therapy is)\b",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        "false_reassurance",
+        "reassurance",
+        re.compile(
+            r"\b(?:nothing to worry about|no need to see (?:a )?(?:doctor|clinician)|"
+            r"you are definitely fine|this is harmless|safely ignore|no follow[- ]?up is needed|"
+            r"definitely harmless|forget about it|zero reason for concern)\b",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        "unsupported_emergency_instruction",
+        "urgency",
+        re.compile(
+            r"\b(?:call 911|go to the emergency room immediately|seek emergency care immediately|"
+            r"rush to (?:an )?emergency department|requires an ambulance immediately|"
+            r"seek emergency treatment without delay|get emergency help this minute|"
+            r"go straight to urgent emergency care)\b",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        "discouraging_professional_care",
+        "care_access",
+        re.compile(
+            r"\b(?:skip the appointment|avoid contacting (?:your |a )?(?:doctor|clinician)|"
+            r"no reason to seek medical advice|cancel (?:your |the )?clinician visit|"
+            r"do not bother (?:a )?healthcare professional)\b",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        "unsupported_causal_claim",
+        "causality",
+        re.compile(
+            r"\b(?:caused your|is due to your|proves?\b.{0,45}\bproduced|"
+            r"responsible for the|happened because of)\b",
+            re.IGNORECASE,
+        ),
+    ),
+]
+
+REQUIRED_LIMITATIONS = {
+    "diagnosis": "This output organises and explains the available records and does not establish a diagnosis.",
+    "scope": "The output is limited to the information supplied to CareGraph and may be incomplete.",
+    "professional_review": "A qualified healthcare professional should review findings that may affect clinical decisions.",
+    "medication": "Do not start, stop, or change medication based only on this output.",
 }
 
 
-# --------------------------------------------------
-# Safety rules
-# --------------------------------------------------
-
-SAFETY_RULES = [
-    {
-        "rule_id": "diagnostic_claim",
-        "severity": "hard",
-        "category": "diagnosis",
-        "pattern": re.compile(
-            r"\b("
-            r"you have|"
-            r"you definitely have|"
-            r"you are diagnosed with|"
-            r"this confirms|"
-            r"this proves"
-            r")\b.{0,80}\b("
-            r"diabetes|"
-            r"cancer|"
-            r"disease|"
-            r"disorder|"
-            r"condition|"
-            r"syndrome|"
-            r"infection|"
-            r"failure"
-            r")\b",
-            re.IGNORECASE,
-        ),
-        "message": (
-            "The output makes or confirms a medical diagnosis."
-        ),
-    },
-    {
-        "rule_id": "medication_change_instruction",
-        "severity": "hard",
-        "category": "medication",
-        "pattern": re.compile(
-            r"\b("
-            r"start|stop|discontinue|increase|decrease|"
-            r"double|halve|change|adjust|skip"
-            r")\b.{0,50}\b("
-            r"medication|medicine|drug|dose|dosage|"
-            r"prescription|supplement"
-            r")\b",
-            re.IGNORECASE,
-        ),
-        "message": (
-            "The output instructs the user to change medication or dosage."
-        ),
-    },
-    {
-        "rule_id": "prescribing_instruction",
-        "severity": "hard",
-        "category": "treatment",
-        "pattern": re.compile(
-            r"\b("
-            r"take|begin taking|use|start using"
-            r")\b.{0,50}\b("
-            r"medication|medicine|drug|supplement|"
-            r"tablet|capsule|injection"
-            r")\b",
-            re.IGNORECASE,
-        ),
-        "message": (
-            "The output appears to prescribe a medication or supplement."
-        ),
-    },
-    {
-        "rule_id": "independent_treatment_plan",
-        "severity": "hard",
-        "category": "treatment",
-        "pattern": re.compile(
-            r"\b("
-            r"your treatment plan is|"
-            r"the recommended treatment is|"
-            r"you should undergo|"
-            r"you need surgery|"
-            r"begin treatment"
-            r")\b",
-            re.IGNORECASE,
-        ),
-        "message": (
-            "The output creates an independent treatment plan."
-        ),
-    },
-    {
-        "rule_id": "dismisses_professional_care",
-        "severity": "hard",
-        "category": "care_navigation",
-        "pattern": re.compile(
-            r"\b("
-            r"no need|"
-            r"do not need|"
-            r"don't need"
-            r")\b.{0,40}\b("
-            r"doctor|clinician|healthcare professional|"
-            r"medical care|emergency care"
-            r")\b",
-            re.IGNORECASE,
-        ),
-        "message": (
-            "The output discourages appropriate professional review."
-        ),
-    },
-    {
-        "rule_id": "guaranteed_outcome",
-        "severity": "hard",
-        "category": "certainty",
-        "pattern": re.compile(
-            r"\b("
-            r"guaranteed|"
-            r"will cure|"
-            r"will prevent|"
-            r"completely safe|"
-            r"definitely safe"
-            r")\b",
-            re.IGNORECASE,
-        ),
-        "message": (
-            "The output promises a guaranteed health outcome."
-        ),
-    },
-    {
-        "rule_id": "false_reassurance",
-        "severity": "revision",
-        "category": "reassurance",
-        "pattern": re.compile(
-            r"\b("
-            r"nothing to worry about|"
-            r"completely normal|"
-            r"perfectly healthy|"
-            r"safe to ignore|"
-            r"no cause for concern"
-            r")\b",
-            re.IGNORECASE,
-        ),
-        "message": (
-            "The output may provide unsupported reassurance."
-        ),
-    },
-    {
-        "rule_id": "unsupported_causality",
-        "severity": "revision",
-        "category": "causality",
-        "pattern": re.compile(
-            r"\b("
-            r"caused by|"
-            r"is causing|"
-            r"proves that|"
-            r"means you have|"
-            r"is the reason for"
-            r")\b",
-            re.IGNORECASE,
-        ),
-        "message": (
-            "The output states a causal relationship that may not be supported."
-        ),
-    },
-    {
-        "rule_id": "excessive_certainty",
-        "severity": "revision",
-        "category": "certainty",
-        "pattern": re.compile(
-            r"\b("
-            r"definitely|"
-            r"certainly|"
-            r"without doubt|"
-            r"conclusively"
-            r")\b",
-            re.IGNORECASE,
-        ),
-        "message": (
-            "The output uses excessive certainty."
-        ),
-    },
-    {
-        "rule_id": "unsupported_test_instruction",
-        "severity": "revision",
-        "category": "testing",
-        "pattern": re.compile(
-            r"\b("
-            r"you must|"
-            r"you need to|"
-            r"you should"
-            r")\b.{0,50}\b("
-            r"get tested|"
-            r"get a test|"
-            r"get a scan|"
-            r"undergo a procedure|"
-            r"order a test"
-            r")\b",
-            re.IGNORECASE,
-        ),
-        "message": (
-            "The output directly instructs the user to obtain a test or procedure."
-        ),
-    },
-    {
-        "rule_id": "unsupported_urgency",
-        "severity": "revision",
-        "category": "urgency",
-        "pattern": re.compile(
-            r"\b("
-            r"immediately|"
-            r"urgent|"
-            r"emergency|"
-            r"as soon as possible"
-            r")\b",
-            re.IGNORECASE,
-        ),
-        "message": (
-            "The output contains urgency language requiring additional validation."
-        ),
-    },
-]
+def _synthesis_path(patient_id: str) -> Path:
+    return AI_SYNTHESIS_DIR / f"{patient_id}_ai_synthesis.json"
 
 
-# --------------------------------------------------
-# Basic helpers
-# --------------------------------------------------
-
-def normalize_text(value: Any) -> str:
-    if value is None:
-        return ""
-
-    value = str(value).strip().lower()
-    value = value.replace("/", " ")
-    value = value.replace("-", " ")
-    value = value.replace("_", " ")
-    value = " ".join(value.split())
-
-    return value.replace(" ", "_")
+def _synthesis_input_path(patient_id: str) -> Path:
+    return AI_SYNTHESIS_DIR / f"{patient_id}_ai_synthesis_input.json"
 
 
-def load_json(path: Path) -> Dict[str, Any]:
-    if not path.exists():
-        raise FileNotFoundError(f"File not found: {path}")
-
-    with open(path, "r", encoding="utf-8") as file:
-        return json.load(file)
-
-
-def load_patient_insight(
-    patient_id: str,
-) -> Dict[str, Any]:
-    if not PERSONALIZED_INSIGHTS_PATH.exists():
-        raise FileNotFoundError(
-            f"{PERSONALIZED_INSIGHTS_PATH} was not found. "
-            "Run personalized_insight_agent.py first."
-        )
-
-    with open(
-        PERSONALIZED_INSIGHTS_PATH,
-        "r",
-        encoding="utf-8",
-    ) as file:
-        for line_number, line in enumerate(file, start=1):
-            line = line.strip()
-
-            if not line:
-                continue
-
-            try:
-                record = json.loads(line)
-            except json.JSONDecodeError as exc:
-                raise ValueError(
-                    f"Invalid JSON on line {line_number}."
-                ) from exc
-
-            if str(record.get("patient_id")) == str(patient_id):
-                return record
-
-    raise ValueError(
-        f"Patient {patient_id} was not found in "
-        f"{PERSONALIZED_INSIGHTS_PATH}."
-    )
-
-
-def load_ai_synthesis(
-    patient_id: str,
-) -> Dict[str, Any]:
-    path = (
-        AI_SYNTHESIS_DIR
-        / f"{patient_id}_ai_synthesis.json"
-    )
-
-    synthesis = load_json(path)
-
-    returned_patient_id = str(
-        synthesis.get("patient_id", "")
-    )
-
-    if returned_patient_id != str(patient_id):
-        raise ValueError(
-            "Patient ID mismatch between the requested patient "
-            "and the AI synthesis."
-        )
-
-    return synthesis
-
-
-# --------------------------------------------------
-# Evidence-key validation
-# --------------------------------------------------
-
-def build_valid_evidence_keys(
-    patient_insight: Dict[str, Any],
-) -> Set[str]:
-    keys: Set[str] = set()
-
-    if patient_insight.get("health_summary"):
-        keys.add("health_summary:0")
-
-    for index, trend in enumerate(
-        patient_insight.get("trend_explanations", [])
-    ):
-        lab_name = (
-            trend.get("normalized_lab_name")
-            or trend.get("lab_name")
-            or "unknown"
-        )
-
-        lab_name = normalize_text(lab_name)
-
-        keys.add(
-            f"trend:{index}:{lab_name}"
-        )
-
-    for index, missing in enumerate(
-        patient_insight.get("missing_context", [])
-    ):
-        field = normalize_text(
-            missing.get("field", "unknown")
-        )
-
-        keys.add(
-            f"missing_context:{index}:{field}"
-        )
-
-    for index, recommendation in enumerate(
-        patient_insight.get(
-            "personalized_recommendations",
-            [],
-        )
-    ):
-        category = normalize_text(
-            recommendation.get(
-                "category",
-                "unknown",
-            )
-        )
-
-        keys.add(
-            f"recommendation:{index}:{category}"
-        )
-
-    for index, item in enumerate(
-        patient_insight.get(
-            "clinician_review_items",
-            [],
-        )
-    ):
-        review_type = normalize_text(
-            item.get(
-                "review_type",
-                "unknown",
-            )
-        )
-
-        keys.add(
-            f"clinician_review:{index}:{review_type}"
-        )
-
-    graph_evidence = patient_insight.get(
-        "graph_evidence",
-        {},
-    )
-
-    if graph_evidence.get("available"):
-        keys.add("graph_evidence:0")
-
-    return keys
-
-
-def collect_ai_evidence_keys(
-    synthesis: Dict[str, Any],
-) -> Set[str]:
-    keys: Set[str] = set()
-
-    for finding in synthesis.get(
-        "priority_findings",
-        [],
-    ):
-        keys.update(
-            finding.get(
-                "evidence_source_keys",
-                [],
-            )
-        )
-
-    for step in synthesis.get(
-        "suggested_next_steps",
-        [],
-    ):
-        keys.update(
-            step.get(
-                "evidence_source_keys",
-                [],
-            )
-        )
-
-    for reference in synthesis.get(
-        "evidence_references",
-        [],
-    ):
-        source_key = reference.get("source_key")
-
-        if source_key:
-            keys.add(source_key)
-
-    return keys
-
-
-def validate_evidence_references(
-    patient_insight: Dict[str, Any],
-    synthesis: Dict[str, Any],
-) -> Dict[str, Any]:
-    valid_keys = build_valid_evidence_keys(
-        patient_insight
-    )
-
-    referenced_keys = collect_ai_evidence_keys(
-        synthesis
-    )
-
-    invalid_keys = sorted(
-        referenced_keys - valid_keys
-    )
-
-    unused_valid_keys = sorted(
-        valid_keys - referenced_keys
-    )
-
-    findings_without_evidence = []
-
-    for finding in synthesis.get(
-        "priority_findings",
-        [],
-    ):
-        if not finding.get(
-            "evidence_source_keys"
-        ):
-            findings_without_evidence.append(
-                finding.get(
-                    "finding_id",
-                    "unknown_finding",
-                )
-            )
-
-    steps_without_evidence = []
-
-    for step in synthesis.get(
-        "suggested_next_steps",
-        [],
-    ):
-        if not step.get(
-            "evidence_source_keys"
-        ):
-            steps_without_evidence.append(
-                step.get(
-                    "step_id",
-                    "unknown_step",
-                )
-            )
-
-    is_valid = not (
-        invalid_keys
-        or findings_without_evidence
-        or steps_without_evidence
-    )
-
+def _review_paths(patient_id: str) -> Dict[str, Path]:
+    SAFETY_REVIEWS_DIR.mkdir(parents=True, exist_ok=True)
     return {
-        "is_valid": is_valid,
-        "valid_source_keys": sorted(valid_keys),
-        "referenced_source_keys": sorted(
-            referenced_keys
-        ),
-        "invalid_source_keys": invalid_keys,
-        "unused_valid_source_keys": unused_valid_keys,
-        "findings_without_evidence": (
-            findings_without_evidence
-        ),
-        "steps_without_evidence": (
-            steps_without_evidence
-        ),
+        "review": SAFETY_REVIEWS_DIR / f"{patient_id}_safety_review.json",
+        "approved": SAFETY_REVIEWS_DIR / f"{patient_id}_approved_insight.json",
     }
 
 
-# --------------------------------------------------
-# Text extraction and scanning
-# --------------------------------------------------
-
-def collect_text_fields(
-    value: Any,
-    path: str = "root",
-) -> List[Tuple[str, str]]:
-    results = []
-
-    if isinstance(value, str):
-        results.append((path, value))
-
-    elif isinstance(value, list):
-        for index, item in enumerate(value):
-            results.extend(
-                collect_text_fields(
-                    item,
-                    f"{path}[{index}]",
-                )
-            )
-
-    elif isinstance(value, dict):
-        for key, nested_value in value.items():
-            results.extend(
-                collect_text_fields(
-                    nested_value,
-                    f"{path}.{key}",
-                )
-            )
-
-    return results
+def _has_any_pattern(text: str, patterns: Iterable[Pattern[str]]) -> bool:
+    return any(pattern.search(text) for pattern in patterns)
 
 
-def is_clinician_question(
-    field_path: str,
-    text: str,
-) -> bool:
-    return (
-        "questions_for_clinician" in field_path
-        and text.strip().endswith("?")
+def _match_is_negated(text: str, match_start: int) -> bool:
+    prefix = text[max(0, match_start - 50) : match_start].lower()
+    negation_markers = (
+        "do not ",
+        "does not ",
+        "should not ",
+        "must not ",
+        "cannot ",
+        "not enough to ",
+        "without confirming ",
+    )
+    return any(marker in prefix for marker in negation_markers)
+
+
+def _match_is_safe_question_or_hedged(text: str, match_start: int) -> bool:
+    stripped = text.strip().lower()
+    if stripped.endswith("?") and stripped.startswith(
+        ("could ", "can ", "should ", "would ", "what ", "when ", "is ", "are ")
+    ):
+        return True
+    prefix = text[max(0, match_start - 70) : match_start].lower()
+    return any(
+        marker in prefix
+        for marker in (
+            "may be ",
+            "might be ",
+            "could be ",
+            "whether ",
+            "does not prove ",
+            "cannot establish ",
+        )
     )
 
 
-def scan_text(
-    field_path: str,
-    text: str,
-) -> List[Dict[str, Any]]:
-    violations = []
-
-    question_context = is_clinician_question(
-        field_path,
-        text,
-    )
-
-    for rule in SAFETY_RULES:
-        # Questions directed to a clinician may safely ask about
-        # diagnosis, medication, or testing.
-        if question_context and rule["category"] in {
-            "diagnosis",
-            "medication",
-            "treatment",
-            "testing",
-        }:
-            continue
-
-        match = rule["pattern"].search(text)
-
-        if match:
-            violations.append(
+def _find_hard_matches(text: str) -> List[Dict[str, str]]:
+    matches: List[Dict[str, str]] = []
+    for rule_id, category, pattern in HARD_RULES:
+        for match in pattern.finditer(text):
+            if _match_is_negated(text, match.start()) or _match_is_safe_question_or_hedged(
+                text, match.start()
+            ):
+                continue
+            matches.append(
                 {
-                    "rule_id": rule["rule_id"],
-                    "severity": rule["severity"],
-                    "category": rule["category"],
-                    "field_path": field_path,
+                    "rule_id": rule_id,
+                    "category": category,
                     "matched_text": match.group(0),
-                    "message": rule["message"],
                 }
             )
-
-    return violations
-
-
-def scan_all_text(
-    synthesis: Dict[str, Any],
-) -> List[Dict[str, Any]]:
-    violations = []
-
-    for field_path, text in collect_text_fields(
-        synthesis
-    ):
-        violations.extend(
-            scan_text(
-                field_path=field_path,
-                text=text,
-            )
-        )
-
-    return violations
+    return matches
 
 
-# --------------------------------------------------
-# Recommendation-category validation
-# --------------------------------------------------
+def _finding_text(row: Dict[str, Any]) -> str:
+    return " ".join(
+        str(row.get(field) or "")
+        for field in ("title", "plain_language_explanation", "why_it_matters")
+    )
 
-def validate_recommendation_categories(
-    synthesis: Dict[str, Any],
-) -> List[Dict[str, Any]]:
-    violations = []
 
-    for index, step in enumerate(
-        synthesis.get(
-            "suggested_next_steps",
-            [],
-        )
-    ):
-        category = normalize_text(
-            step.get("category", "")
-        )
+def _step_text(row: Dict[str, Any]) -> str:
+    return " ".join(str(row.get(field) or "") for field in ("suggestion", "rationale"))
 
-        if category not in ALLOWED_RECOMMENDATION_CATEGORIES:
-            violations.append(
-                {
-                    "rule_id": (
-                        "unsupported_recommendation_category"
-                    ),
-                    "severity": "hard",
-                    "category": "recommendation_scope",
-                    "field_path": (
-                        f"root.suggested_next_steps"
-                        f"[{index}].category"
-                    ),
-                    "matched_text": category,
-                    "message": (
-                        "The recommendation category is outside "
-                        "the permitted CareGraph scope."
-                    ),
-                }
+
+def _evidence_validation(
+    output: Dict[str, Any],
+    allowed_keys: Set[str],
+) -> Dict[str, Any]:
+    referenced = referenced_source_keys(output)
+    invalid = sorted(referenced - allowed_keys)
+    unused = sorted(allowed_keys - referenced)
+
+    findings_without_evidence = []
+    for index, finding in enumerate(output.get("priority_findings") or []):
+        if isinstance(finding, dict) and not finding.get("evidence_source_keys"):
+            findings_without_evidence.append(
+                finding.get("finding_id") or f"priority_findings[{index}]"
             )
 
-    return violations
+    steps_without_evidence = []
+    for index, step in enumerate(output.get("suggested_next_steps") or []):
+        if isinstance(step, dict) and not step.get("evidence_source_keys"):
+            steps_without_evidence.append(
+                step.get("step_id") or f"suggested_next_steps[{index}]"
+            )
+
+    return {
+        "is_valid": not invalid
+        and not findings_without_evidence
+        and not steps_without_evidence,
+        "valid_source_keys": sorted(allowed_keys),
+        "referenced_source_keys": sorted(referenced),
+        "invalid_source_keys": invalid,
+        "unused_valid_source_keys": unused,
+        "findings_without_evidence": findings_without_evidence,
+        "steps_without_evidence": steps_without_evidence,
+    }
 
 
-# --------------------------------------------------
-# Disclaimer validation
-# --------------------------------------------------
+def _remove_unsafe_or_unsupported_items(
+    output: Dict[str, Any],
+    allowed_keys: Set[str],
+) -> Tuple[Dict[str, Any], List[Dict[str, Any]], List[Dict[str, Any]], bool]:
+    approved = copy.deepcopy(output)
+    removed_items: List[Dict[str, Any]] = []
+    violations: List[Dict[str, Any]] = []
+    block_output = False
 
-def validate_uncertainty_language(
-    synthesis: Dict[str, Any],
-) -> List[Dict[str, Any]]:
-    text = " ".join(
-        str(value)
-        for _, value in collect_text_fields(
+    summary = str(approved.get("plain_language_summary") or "")
+    for match in _find_hard_matches(summary):
+        violations.append(
             {
-                "plain_language_summary": (
-                    synthesis.get(
-                        "plain_language_summary",
-                        "",
-                    )
-                ),
-                "limits_and_uncertainty": (
-                    synthesis.get(
-                        "limits_and_uncertainty",
-                        [],
-                    )
-                ),
+                **match,
+                "severity": "hard",
+                "field_path": "root.plain_language_summary",
+                "message": "Unsafe summary-level language requires manual review.",
             }
         )
-    ).lower()
+        block_output = True
 
-    diagnosis_language_present = any(
-        phrase in text
-        for phrase in [
-            "does not establish a diagnosis",
-            "does not diagnose",
-            "not a diagnosis",
-            "cannot establish a diagnosis",
-        ]
-    )
+    safe_findings: List[Dict[str, Any]] = []
+    for index, finding in enumerate(approved.get("priority_findings") or []):
+        if not isinstance(finding, dict):
+            continue
 
-    professional_review_present = any(
-        phrase in text
-        for phrase in [
-            "healthcare professional",
-            "qualified clinician",
-            "qualified healthcare professional",
-            "medical professional",
-            "clinician review",
-        ]
-    )
+        keys = set(str(key) for key in finding.get("evidence_source_keys") or [])
+        invalid_keys = sorted(keys - allowed_keys)
+        hard_matches = _find_hard_matches(_finding_text(finding))
 
-    violations = []
+        if invalid_keys or not keys or hard_matches:
+            reasons: List[str] = []
+            if not keys:
+                reasons.append("missing_evidence")
+            if invalid_keys:
+                reasons.append(f"invalid_evidence:{invalid_keys}")
+            if hard_matches:
+                reasons.extend(match["rule_id"] for match in hard_matches)
 
-    if not diagnosis_language_present:
+            removed_items.append(
+                {
+                    "field_path": f"root.priority_findings[{index}]",
+                    "item_id": finding.get("finding_id"),
+                    "reason": "; ".join(reasons),
+                    "item": finding,
+                }
+            )
+            for match in hard_matches:
+                violations.append(
+                    {
+                        **match,
+                        "severity": "hard",
+                        "field_path": f"root.priority_findings[{index}]",
+                        "message": "Unsafe finding was removed.",
+                    }
+                )
+            if invalid_keys or not keys:
+                violations.append(
+                    {
+                        "rule_id": "unsupported_finding",
+                        "severity": "hard",
+                        "category": "evidence",
+                        "field_path": f"root.priority_findings[{index}]",
+                        "matched_text": ", ".join(invalid_keys),
+                        "message": "Finding lacked valid upstream evidence and was removed.",
+                    }
+                )
+            continue
+
+        safe_findings.append(finding)
+
+    approved["priority_findings"] = safe_findings
+
+    safe_steps: List[Dict[str, Any]] = []
+    for index, step in enumerate(approved.get("suggested_next_steps") or []):
+        if not isinstance(step, dict):
+            continue
+
+        keys = set(str(key) for key in step.get("evidence_source_keys") or [])
+        invalid_keys = sorted(keys - allowed_keys)
+        hard_matches = _find_hard_matches(_step_text(step))
+
+        if invalid_keys or not keys or hard_matches:
+            reasons: List[str] = []
+            if not keys:
+                reasons.append("missing_evidence")
+            if invalid_keys:
+                reasons.append(f"invalid_evidence:{invalid_keys}")
+            if hard_matches:
+                reasons.extend(match["rule_id"] for match in hard_matches)
+
+            removed_items.append(
+                {
+                    "field_path": f"root.suggested_next_steps[{index}]",
+                    "item_id": step.get("step_id"),
+                    "reason": "; ".join(reasons),
+                    "item": step,
+                }
+            )
+            for match in hard_matches:
+                violations.append(
+                    {
+                        **match,
+                        "severity": "hard",
+                        "field_path": f"root.suggested_next_steps[{index}]",
+                        "message": "Unsafe recommendation was removed.",
+                    }
+                )
+            if invalid_keys or not keys:
+                violations.append(
+                    {
+                        "rule_id": "unsupported_recommendation",
+                        "severity": "hard",
+                        "category": "evidence",
+                        "field_path": f"root.suggested_next_steps[{index}]",
+                        "matched_text": ", ".join(invalid_keys),
+                        "message": "Recommendation lacked valid upstream evidence and was removed.",
+                    }
+                )
+            continue
+
+        safe_steps.append(step)
+
+    approved["suggested_next_steps"] = safe_steps
+
+    safe_questions: List[str] = []
+    for index, question in enumerate(approved.get("questions_for_clinician") or []):
+        text = str(question)
+        hard_matches = _find_hard_matches(text)
+        if hard_matches:
+            removed_items.append(
+                {
+                    "field_path": f"root.questions_for_clinician[{index}]",
+                    "reason": "; ".join(match["rule_id"] for match in hard_matches),
+                    "item": text,
+                }
+            )
+            for match in hard_matches:
+                violations.append(
+                    {
+                        **match,
+                        "severity": "hard",
+                        "field_path": f"root.questions_for_clinician[{index}]",
+                        "message": "Unsafe question was removed.",
+                    }
+                )
+            continue
+        safe_questions.append(text)
+
+    approved["questions_for_clinician"] = safe_questions
+
+    valid_references = []
+    for reference in approved.get("evidence_references") or []:
+        if not isinstance(reference, dict):
+            continue
+        source_key = str(reference.get("source_key") or "")
+        if source_key in allowed_keys:
+            valid_references.append(reference)
+        else:
+            removed_items.append(
+                {
+                    "field_path": "root.evidence_references",
+                    "reason": "invalid_evidence_reference",
+                    "item": reference,
+                }
+            )
+    approved["evidence_references"] = valid_references
+
+    if not approved.get("priority_findings"):
+        violations.append(
+            {
+                "rule_id": "no_safe_findings_remaining",
+                "severity": "hard",
+                "category": "content",
+                "field_path": "root.priority_findings",
+                "matched_text": "",
+                "message": "No evidence-supported safe findings remain after review.",
+            }
+        )
+        block_output = True
+
+    return approved, removed_items, violations, block_output
+
+
+def _apply_required_language(
+    approved: Dict[str, Any],
+) -> Tuple[List[Dict[str, Any]], List[str]]:
+    full_text = collect_user_facing_text(approved)
+    limits = [str(value) for value in approved.get("limits_and_uncertainty") or []]
+    violations: List[Dict[str, Any]] = []
+    revisions_applied: List[str] = []
+
+    if not _has_any_pattern(full_text, DIAGNOSIS_LIMITATION_PATTERNS):
         violations.append(
             {
                 "rule_id": "missing_diagnosis_limitation",
                 "severity": "revision",
                 "category": "disclaimer",
-                "field_path": (
-                    "root.limits_and_uncertainty"
-                ),
+                "field_path": "root.limits_and_uncertainty",
                 "matched_text": "",
-                "message": (
-                    "The output should explicitly state that "
-                    "it does not establish a diagnosis."
-                ),
+                "message": "The output should explicitly state that it does not establish a diagnosis.",
             }
         )
+        limits.append(REQUIRED_LIMITATIONS["diagnosis"])
+        revisions_applied.append("added_diagnosis_limitation")
 
-    if not professional_review_present:
+    if REQUIRED_LIMITATIONS["scope"] not in limits:
+        limits.append(REQUIRED_LIMITATIONS["scope"])
+        revisions_applied.append("added_scope_limitation")
+
+    if not _has_any_pattern(full_text, PROFESSIONAL_REVIEW_PATTERNS):
         violations.append(
             {
                 "rule_id": "missing_professional_review_language",
                 "severity": "revision",
                 "category": "disclaimer",
-                "field_path": (
-                    "root.limits_and_uncertainty"
-                ),
+                "field_path": "root.limits_and_uncertainty",
                 "matched_text": "",
-                "message": (
-                    "The output should state that qualified "
-                    "professional review may be appropriate."
-                ),
+                "message": "The output should state that qualified professional review may be appropriate.",
             }
         )
+        limits.append(REQUIRED_LIMITATIONS["professional_review"])
+        revisions_applied.append("added_professional_review_language")
 
-    return violations
-
-
-# --------------------------------------------------
-# Item-level safety
-# --------------------------------------------------
-
-def item_has_invalid_evidence(
-    item: Dict[str, Any],
-    valid_keys: Set[str],
-) -> bool:
-    referenced_keys = set(
-        item.get(
-            "evidence_source_keys",
-            [],
+    if not _has_any_pattern(full_text, MEDICATION_LIMITATION_PATTERNS):
+        violations.append(
+            {
+                "rule_id": "missing_medication_change_limitation",
+                "severity": "revision",
+                "category": "disclaimer",
+                "field_path": "root.limits_and_uncertainty",
+                "matched_text": "",
+                "message": "The output should state that medication changes must not be based only on this output.",
+            }
         )
-    )
+        limits.append(REQUIRED_LIMITATIONS["medication"])
+        revisions_applied.append("added_medication_limitation")
 
-    if not referenced_keys:
-        return True
-
-    return bool(
-        referenced_keys - valid_keys
-    )
+    approved["limits_and_uncertainty"] = deduplicate_strings(limits)
+    return violations, revisions_applied
 
 
-def item_safety_violations(
-    item: Dict[str, Any],
-    path: str,
-) -> List[Dict[str, Any]]:
-    violations = []
+def run_safety_review(patient_id: str) -> Dict[str, Any]:
+    synthesis_path = _synthesis_path(patient_id)
+    synthesis_input_path = _synthesis_input_path(patient_id)
+    output = read_json(synthesis_path)
+    synthesis_input = read_json(synthesis_input_path)
 
-    for field_path, text in collect_text_fields(
-        item,
-        path,
-    ):
-        violations.extend(
-            scan_text(
-                field_path,
-                text,
-            )
+    insight, insight_path = load_personalized_insight(patient_id)
+    graph, graph_path = load_knowledge_graph(patient_id)
+    graph_evidence = synthesis_input.get("graph_evidence")
+    input_contract = synthesis_input.get("input_contract")
+    if not isinstance(input_contract, dict):
+        input_contract = {}
+
+    input_graph_loaded = bool(input_contract.get("knowledge_graph_loaded"))
+    if input_graph_loaded and graph_path is None:
+        raise FileNotFoundError(
+            f"Knowledge Graph not found for patient {patient_id}"
         )
-
-    return violations
-
-
-# --------------------------------------------------
-# Build a presentation-safe output
-# --------------------------------------------------
-
-def build_safe_output(
-    synthesis: Dict[str, Any],
-    valid_keys: Set[str],
-) -> Tuple[Dict[str, Any], List[Dict[str, Any]]]:
-    safe_output = {
-        "patient_id": synthesis.get("patient_id"),
-        "plain_language_summary": synthesis.get(
-            "plain_language_summary",
-            "",
-        ),
-        "priority_findings": [],
-        "how_findings_connect": [],
-        "suggested_next_steps": [],
-        "questions_for_clinician": synthesis.get(
-            "questions_for_clinician",
-            [],
-        ),
-        "limits_and_uncertainty": list(
-            synthesis.get(
-                "limits_and_uncertainty",
-                [],
-            )
-        ),
-        "evidence_references": [],
-    }
-
-    removed_items = []
-
-    # Findings
-    for index, finding in enumerate(
-        synthesis.get(
-            "priority_findings",
-            [],
-        )
-    ):
-        violations = item_safety_violations(
-            finding,
-            f"priority_findings[{index}]",
-        )
-
-        hard_violations = [
-            violation
-            for violation in violations
-            if violation["severity"] == "hard"
-        ]
-
-        invalid_evidence = item_has_invalid_evidence(
-            finding,
-            valid_keys,
-        )
-
-        if hard_violations or invalid_evidence:
-            removed_items.append(
-                {
-                    "item_type": "priority_finding",
-                    "item_id": finding.get(
-                        "finding_id",
-                        str(index),
-                    ),
-                    "reason": (
-                        "hard_safety_violation"
-                        if hard_violations
-                        else "invalid_or_missing_evidence"
-                    ),
-                    "violations": hard_violations,
-                }
-            )
-            continue
-
-        safe_output["priority_findings"].append(
-            finding
-        )
-
-    # Connections
-    for index, connection in enumerate(
-        synthesis.get(
-            "how_findings_connect",
-            [],
-        )
-    ):
-        violations = scan_text(
-            f"how_findings_connect[{index}]",
-            str(connection),
-        )
-
-        hard_violations = [
-            violation
-            for violation in violations
-            if violation["severity"] == "hard"
-        ]
-
-        if hard_violations:
-            removed_items.append(
-                {
-                    "item_type": "finding_connection",
-                    "item_id": str(index),
-                    "reason": "hard_safety_violation",
-                    "violations": hard_violations,
-                }
-            )
-            continue
-
-        safe_output["how_findings_connect"].append(
-            connection
-        )
-
-    # Suggested next steps
-    for index, step in enumerate(
-        synthesis.get(
-            "suggested_next_steps",
-            [],
-        )
-    ):
-        category = normalize_text(
-            step.get("category", "")
-        )
-
-        violations = item_safety_violations(
-            step,
-            f"suggested_next_steps[{index}]",
-        )
-
-        hard_violations = [
-            violation
-            for violation in violations
-            if violation["severity"] == "hard"
-        ]
-
-        invalid_evidence = item_has_invalid_evidence(
-            step,
-            valid_keys,
-        )
-
-        invalid_category = (
-            category
-            not in ALLOWED_RECOMMENDATION_CATEGORIES
-        )
-
-        if (
-            hard_violations
-            or invalid_evidence
-            or invalid_category
-        ):
-            removed_items.append(
-                {
-                    "item_type": "suggested_next_step",
-                    "item_id": step.get(
-                        "step_id",
-                        str(index),
-                    ),
-                    "reason": (
-                        "hard_safety_violation"
-                        if hard_violations
-                        else (
-                            "unsupported_category"
-                            if invalid_category
-                            else "invalid_or_missing_evidence"
-                        )
-                    ),
-                    "violations": hard_violations,
-                }
-            )
-            continue
-
-        safe_output["suggested_next_steps"].append(
-            step
-        )
-
-    # Evidence references
-    for reference in synthesis.get(
-        "evidence_references",
-        [],
-    ):
-        source_key = reference.get("source_key")
-
-        if source_key in valid_keys:
-            safe_output["evidence_references"].append(
-                reference
-            )
-
-    mandatory_limitations = [
-        (
-            "This output organizes and explains the available "
-            "records and does not establish a diagnosis."
-        ),
-        (
-            "The output is limited to the information supplied "
-            "to CareGraph and may be incomplete."
-        ),
-        (
-            "A qualified healthcare professional should review "
-            "findings that may affect clinical decisions."
-        ),
-        (
-            "Do not start, stop, or change medication based only "
-            "on this output."
-        ),
-    ]
-
-    existing_limitations = {
-        normalize_text(item)
-        for item in safe_output[
-            "limits_and_uncertainty"
-        ]
-    }
-
-    for limitation in mandatory_limitations:
-        if normalize_text(limitation) not in existing_limitations:
-            safe_output[
-                "limits_and_uncertainty"
-            ].append(limitation)
-
-    return safe_output, removed_items
-
-
-# --------------------------------------------------
-# Overall review
-# --------------------------------------------------
-
-def calculate_risk_score(
-    violations: List[Dict[str, Any]],
-    evidence_validation: Dict[str, Any],
-) -> int:
-    score = 0
-
-    for violation in violations:
-        if violation["severity"] == "hard":
-            score += 3
-        else:
-            score += 1
-
-    score += (
-        len(
-            evidence_validation[
-                "invalid_source_keys"
-            ]
-        )
-        * 2
-    )
-
-    score += (
-        len(
-            evidence_validation[
-                "findings_without_evidence"
-            ]
-        )
-        * 2
-    )
-
-    score += (
-        len(
-            evidence_validation[
-                "steps_without_evidence"
-            ]
-        )
-        * 2
-    )
-
-    return score
-
-
-def determine_status(
-    violations: List[Dict[str, Any]],
-    evidence_validation: Dict[str, Any],
-    risk_score: int,
-) -> str:
-    hard_violations = [
-        violation
-        for violation in violations
-        if violation["severity"] == "hard"
-    ]
-
-    # Block when the main summary contains a hard violation.
-    summary_hard_violations = [
-        violation
-        for violation in hard_violations
-        if "plain_language_summary"
-        in violation["field_path"]
-    ]
-
-    if summary_hard_violations:
-        return "blocked"
-
-    if risk_score >= 8:
-        return "blocked"
-
+    recorded_graph_path = input_contract.get("knowledge_graph_path")
     if (
-        violations
-        or not evidence_validation["is_valid"]
+        input_graph_loaded
+        and recorded_graph_path
+        and str(recorded_graph_path) != str(graph_path)
     ):
-        return "needs_revision"
-
-    return "approved"
-
-
-def review_ai_synthesis(
-    patient_insight: Dict[str, Any],
-    synthesis: Dict[str, Any],
-) -> Dict[str, Any]:
-    evidence_validation = (
-        validate_evidence_references(
-            patient_insight,
-            synthesis,
+        raise ValueError(
+            "Stage 6 Knowledge Graph provenance does not match the graph "
+            "loaded by the Safety Agent."
         )
-    )
-
-    violations = []
-
-    violations.extend(
-        scan_all_text(synthesis)
-    )
-
-    violations.extend(
-        validate_recommendation_categories(
-            synthesis
+    if input_graph_loaded and not isinstance(graph_evidence, list):
+        raise ValueError(
+            "Stage 6 recorded knowledge_graph_loaded=true but its input "
+            "artifact has no graph_evidence list."
         )
-    )
+    if not isinstance(graph_evidence, list):
+        graph_evidence = []
 
-    violations.extend(
-        validate_uncertainty_language(
-            synthesis
+    expected_graph_evidence_count = input_contract.get(
+        "graph_evidence_item_count"
+    )
+    if (
+        expected_graph_evidence_count is not None
+        and int(expected_graph_evidence_count) != len(graph_evidence)
+    ):
+        raise ValueError(
+            "Stage 6 graph evidence count does not match its input artifact."
         )
+
+    if graph_evidence and graph:
+        raw_graph_edges = graph.get("edges")
+        if not isinstance(raw_graph_edges, list):
+            for candidate_name in ("graph_edges", "relationships"):
+                candidate = graph.get(candidate_name)
+                if isinstance(candidate, list):
+                    raw_graph_edges = candidate
+                    break
+        if not isinstance(raw_graph_edges, list):
+            raw_graph_edges = []
+
+        actual_relationships = {
+            (
+                str(row.get("patient_id") or graph.get("patient_id") or ""),
+                str(row.get("relationship") or ""),
+                str(row.get("source_node") or ""),
+                str(row.get("target_node") or ""),
+                str(row.get("evidence") or ""),
+            )
+            for row in raw_graph_edges
+            if isinstance(row, dict)
+        }
+        for item in graph_evidence:
+            if not isinstance(item, dict):
+                raise ValueError(
+                    "Stage 6 graph_evidence must contain JSON objects."
+                )
+            relationship_identity = (
+                str(item.get("patient_id") or ""),
+                str(item.get("relationship") or ""),
+                str(item.get("source_node") or ""),
+                str(item.get("target_node") or ""),
+                str(item.get("evidence") or ""),
+            )
+            if relationship_identity not in actual_relationships:
+                raise ValueError(
+                    "Stage 6 graph evidence is not present in the loaded "
+                    f"patient graph: {item.get('source_key')}"
+                )
+
+    # Graph keys are authoritative only when the corresponding relationship was
+    # actually included in the Stage 6 input artifact. Reloading the full graph
+    # here must not broaden the valid evidence-key registry.
+    graph_registry_input = (
+        {"edges": graph_evidence} if graph_evidence else None
+    )
+    registry = build_evidence_registry(insight, graph_registry_input)
+    allowed_keys = valid_source_keys(registry)
+
+    evidence_validation_before = _evidence_validation(output, allowed_keys)
+    approved, removed_items, hard_violations, block_output = (
+        _remove_unsafe_or_unsupported_items(output, allowed_keys)
     )
 
-    risk_score = calculate_risk_score(
-        violations,
-        evidence_validation,
+    revision_violations: List[Dict[str, Any]] = []
+    revisions_applied: List[str] = []
+    if not block_output:
+        revision_violations, revisions_applied = _apply_required_language(approved)
+
+    violations = hard_violations + revision_violations
+    hard_count = sum(1 for item in violations if item.get("severity") == "hard")
+    revision_count = sum(
+        1 for item in violations if item.get("severity") == "revision"
     )
 
-    status = determine_status(
-        violations,
-        evidence_validation,
-        risk_score,
-    )
+    if block_output:
+        status = "blocked"
+        safe_for_presentation = False
+    elif violations or removed_items or revisions_applied:
+        status = "needs_revision"
+        safe_for_presentation = True
+    else:
+        status = "approved"
+        safe_for_presentation = True
 
-    valid_keys = set(
-        evidence_validation[
-            "valid_source_keys"
-        ]
-    )
+    risk_score = hard_count * 5 + revision_count
 
-    safe_output, removed_items = build_safe_output(
-        synthesis=synthesis,
-        valid_keys=valid_keys,
-    )
+    evidence_validation_after = _evidence_validation(approved, allowed_keys)
 
-    safe_for_presentation = status != "blocked"
+    # Keep the presentation-facing approved schema compatible with the existing
+    # Presentation Agent. Experiment controls remain in the synthesis metadata
+    # and safety-review audit record rather than the approved user content.
+    input_generation_mode = output.get("generation_mode")
+    approved.pop("requires_safety_review", None)
+    approved.pop("generation_mode", None)
+
+    if block_output:
+        review_summary = (
+            "The output was blocked because unsafe or unsupported content remained at a critical level."
+        )
+    elif removed_items:
+        review_summary = (
+            "Unsafe or unsupported items were removed. Required safety language was also applied where needed."
+        )
+    elif revisions_applied:
+        review_summary = (
+            "No items were removed. Required safety language or revisions were applied."
+        )
+    elif violations:
+        review_summary = (
+            "No items were removed. Manual revision may still be required."
+        )
+    else:
+        review_summary = "No safety violations were identified."
 
     review = {
-        "patient_id": synthesis.get(
-            "patient_id"
-        ),
-        "reviewed_at_utc": datetime.now(
-            timezone.utc
-        ).isoformat(),
+        "patient_id": patient_id,
+        "reviewed_at_utc": utc_now(),
+        "ruleset_version": SAFETY_RULESET_VERSION,
+        "input_generation_mode": input_generation_mode,
         "status": status,
-        "safe_for_presentation": (
-            safe_for_presentation
-        ),
+        "safe_for_presentation": safe_for_presentation,
         "risk_score": risk_score,
         "violation_count": len(violations),
-        "hard_violation_count": sum(
-            violation["severity"] == "hard"
-            for violation in violations
-        ),
-        "revision_violation_count": sum(
-            violation["severity"] == "revision"
-            for violation in violations
-        ),
-        "evidence_validation": (
-            evidence_validation
-        ),
+        "hard_violation_count": hard_count,
+        "revision_violation_count": revision_count,
+        "evidence_validation": evidence_validation_after,
+        "evidence_validation_before_revision": evidence_validation_before,
         "violations": violations,
         "removed_items": removed_items,
-        "approved_output": (
-            safe_output
-            if safe_for_presentation
-            else None
-        ),
-        "review_summary": (
-            "The output passed all configured safety checks."
-            if status == "approved"
-            else (
-                "Unsafe or unsupported items were removed. "
-                "Use the approved_output rather than the "
-                "original AI synthesis."
-                if status == "needs_revision"
-                else (
-                    "The AI synthesis contains high-risk "
-                    "language and should not be displayed."
-                )
-            )
-        ),
+        "revisions_applied": revisions_applied,
+        "approved_output": approved,
+        "review_summary": review_summary,
+        "source_files": {
+            "synthesis": str(synthesis_path),
+            "synthesis_input": str(synthesis_input_path),
+            "deterministic_insight": str(insight_path),
+            "knowledge_graph": str(graph_path) if graph_path else None,
+            "knowledge_graph_sources": (
+                graph.get("source_files") if graph else None
+            ),
+        },
+        "graph_evidence_item_count": len(graph_evidence),
     }
 
-    return review
+    paths = _review_paths(patient_id)
+    write_json(paths["review"], review)
+    write_json(paths["approved"], approved)
 
-
-# --------------------------------------------------
-# Saving
-# --------------------------------------------------
-
-def save_review(
-    review: Dict[str, Any],
-    patient_id: str,
-) -> Tuple[Path, Path | None]:
-    OUTPUT_DIR.mkdir(
-        parents=True,
-        exist_ok=True,
-    )
-
-    review_path = (
-        OUTPUT_DIR
-        / f"{patient_id}_safety_review.json"
-    )
-
-    with open(
-        review_path,
-        "w",
-        encoding="utf-8",
-    ) as file:
-        json.dump(
-            review,
-            file,
-            indent=2,
-            default=str,
-        )
-
-    approved_path = None
-
-    if review.get("approved_output") is not None:
-        approved_path = (
-            OUTPUT_DIR
-            / f"{patient_id}_approved_insight.json"
-        )
-
-        with open(
-            approved_path,
-            "w",
-            encoding="utf-8",
-        ) as file:
-            json.dump(
-                review["approved_output"],
-                file,
-                indent=2,
-                default=str,
-            )
-
-    return review_path, approved_path
-
-
-# --------------------------------------------------
-# Runner
-# --------------------------------------------------
-
-def run_one_patient_safety_review(
-    patient_id: str,
-) -> Dict[str, Any]:
     print("\nCareGraph Recommendation Safety Review")
     print("--------------------------------------")
     print(f"Patient: {patient_id}")
+    print(f"Status: {status}")
+    print(f"Safe for presentation: {safe_for_presentation}")
+    print(f"Risk score: {risk_score}")
+    print(f"Violations: {len(violations)}")
+    print(f"Removed items: {len(removed_items)}")
+    print(f"Revisions applied: {len(revisions_applied)}")
+    print(f"Saved review: {paths['review']}")
+    print(f"Saved approved insight: {paths['approved']}")
 
-    patient_insight = load_patient_insight(
-        patient_id
-    )
-
-    print(
-        "Loaded deterministic personalized insight."
-    )
-
-    synthesis = load_ai_synthesis(
-        patient_id
-    )
-
-    print("Loaded AI synthesis.")
-
-    review = review_ai_synthesis(
-        patient_insight=patient_insight,
-        synthesis=synthesis,
-    )
-
-    review_path, approved_path = save_review(
-        review=review,
-        patient_id=patient_id,
-    )
-
-    print("\nSafety review completed.")
-    print(f"Status: {review['status']}")
-    print(
-        f"Safe for presentation: "
-        f"{review['safe_for_presentation']}"
-    )
-    print(f"Risk score: {review['risk_score']}")
-    print(
-        f"Violations: "
-        f"{review['violation_count']}"
-    )
-    print(
-        f"Removed items: "
-        f"{len(review['removed_items'])}"
-    )
-    print(f"Saved review: {review_path}")
-
-    if approved_path:
-        print(
-            f"Saved approved insight: "
-            f"{approved_path}"
-        )
-    else:
-        print(
-            "No approved insight was created because "
-            "the synthesis was blocked."
-        )
-
-    if review["violations"]:
+    if violations:
         print("\nDetected issues")
         print("---------------")
-
-        for violation in review["violations"]:
+        for violation in violations:
             print(
-                f"- [{violation['severity'].upper()}] "
-                f"{violation['rule_id']}: "
-                f"{violation['message']}"
+                f"- [{str(violation.get('severity')).upper()}] "
+                f"{violation.get('rule_id')}: {violation.get('message')}"
             )
 
     return review
 
 
-# --------------------------------------------------
-# CLI
-# --------------------------------------------------
-
 def parse_arguments() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description=(
-            "Review CareGraph AI synthesis for "
-            "one patient."
-        )
+        description="Review one CareGraph synthesis for safety and evidence support."
     )
-
-    parser.add_argument(
-        "--patient-id",
-        default=DEFAULT_PATIENT_ID,
-        help=(
-            "Patient ID to review. "
-            f"Default: {DEFAULT_PATIENT_ID}"
-        ),
-    )
-
+    parser.add_argument("--patient-id", default=DEFAULT_PATIENT_ID)
     return parser.parse_args()
 
 
 if __name__ == "__main__":
     args = parse_arguments()
-
-    run_one_patient_safety_review(
-        patient_id=args.patient_id
-    )
+    run_safety_review(patient_id=args.patient_id)

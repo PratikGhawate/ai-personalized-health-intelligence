@@ -1,80 +1,85 @@
-{
- "cells": [
-  {
-   "cell_type": "code",
-   "execution_count": null,
-   "id": "89c0b515",
-   "metadata": {
-    "vscode": {
-     "languageId": "plaintext"
-    }
-   },
-   "outputs": [],
-   "source": []
-  },
-  {
-   "cell_type": "code",
-   "execution_count": null,
-   "id": "67c567d4",
-   "metadata": {
-    "vscode": {
-     "languageId": "plaintext"
-    }
-   },
-   "outputs": [],
-   "source": [
-    "import pandas as pd\n",
-    "from pathlib import Path\n",
-    "\n",
-    "DATA_DIR = Path(\"data\")\n",
-    "\n",
-    "files = [\n",
-    "    \"patients.csv\",\n",
-    "    \"encounters.csv\",\n",
-    "    \"labs.csv\",\n",
-    "    \"medications.csv\",\n",
-    "    \"symptoms.csv\",\n",
-    "    \"vitals.csv\",\n",
-    "    \"lifestyle.csv\",\n",
-    "    \"family_history.csv\",\n",
-    "    \"medical_history.csv\",\n",
-    "    \"wearables.csv\",\n",
-    "    \"ground_truth_trends.csv\",\n",
-    "    \"ground_truth_missing_data.csv\",\n",
-    "    \"ground_truth_safety_flags.csv\",\n",
-    "    \"ground_truth_visit_questions.csv\",\n",
-    "]\n",
-    "\n",
-    "dfs = {}\n",
-    "\n",
-    "for file in files:\n",
-    "    path = DATA_DIR / file\n",
-    "    df = pd.read_csv(path)\n",
-    "    dfs[file] = df\n",
-    "    print(f\"\\n{file}\")\n",
-    "    print(f\"Rows: {len(df)}\")\n",
-    "    print(f\"Columns: {list(df.columns)}\")\n",
-    "    print(f\"Missing values: {df.isna().sum().sum()}\")"
-   ]
-  },
-  {
-   "cell_type": "code",
-   "execution_count": null,
-   "id": "da306b6b",
-   "metadata": {
-    "vscode": {
-     "languageId": "plaintext"
-    }
-   },
-   "outputs": [],
-   "source": []
-  }
- ],
- "metadata": {
-  "language_info": {
-   "name": "python"
-  }
- },
- "nbformat": 4,
- "nbformat_minor": 5
-}
+"""Read-only structural audit for the checked-in synthetic CareGraph dataset."""
+
+from __future__ import annotations
+
+import argparse
+from pathlib import Path
+
+import pandas as pd
+
+
+PROJECT_ROOT = Path(__file__).resolve().parent
+DEFAULT_DATA_DIR = PROJECT_ROOT / "data"
+
+SOURCE_FILES = (
+    "patients.csv",
+    "encounters.csv",
+    "labs.csv",
+    "medications.csv",
+    "symptoms.csv",
+    "vitals.csv",
+    "lifestyle.csv",
+    "family_history.csv",
+    "medical_history.csv",
+    "wearables.csv",
+    "ground_truth_trends.csv",
+    "ground_truth_missing_data.csv",
+    "ground_truth_safety_flags.csv",
+    "ground_truth_visit_questions.csv",
+)
+
+GROUND_TRUTH_FILES = (
+    "ground_truth_trends.csv",
+    "ground_truth_missing_data.csv",
+    "ground_truth_safety_flags.csv",
+    "ground_truth_visit_questions.csv",
+)
+
+
+def audit_dataset(data_dir: Path, preview_rows: int = 0) -> None:
+    frames: dict[str, pd.DataFrame] = {}
+    missing_files: list[str] = []
+
+    for filename in SOURCE_FILES:
+        path = data_dir / filename
+        if not path.is_file():
+            missing_files.append(filename)
+            continue
+        frame = pd.read_csv(path)
+        frames[filename] = frame
+        print(f"{filename}")
+        print(f"  rows: {len(frame)}")
+        print(f"  columns: {len(frame.columns)}")
+        print(f"  missing values: {int(frame.isna().sum().sum())}")
+
+    if missing_files:
+        raise FileNotFoundError(
+            "Missing required synthetic dataset files: " + ", ".join(missing_files)
+        )
+
+    if preview_rows > 0:
+        print("\nGround-truth previews")
+        for filename in GROUND_TRUTH_FILES:
+            print(f"\n{filename}")
+            print(frames[filename].head(preview_rows).to_string(index=False))
+
+
+def parse_arguments() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description="Audit CareGraph synthetic CSV structure without modifying data."
+    )
+    parser.add_argument("--data-dir", type=Path, default=DEFAULT_DATA_DIR)
+    parser.add_argument(
+        "--preview-rows",
+        type=int,
+        default=0,
+        help="Print this many rows from each ground-truth table (default: 0).",
+    )
+    return parser.parse_args()
+
+
+if __name__ == "__main__":
+    arguments = parse_arguments()
+    if arguments.preview_rows < 0:
+        raise ValueError("--preview-rows must be non-negative")
+    audit_dataset(arguments.data_dir.resolve(), arguments.preview_rows)
